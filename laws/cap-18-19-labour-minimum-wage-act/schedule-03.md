@@ -1,0 +1,4 @@
+FOURTH SCHEDULE
+(Section 3)
+LABOUR (MINIMUM WAGE) (DOMESTIC WORKERS) ORDER
+[Order Revoked and Replaced by SRO No. 20 of 2004]
