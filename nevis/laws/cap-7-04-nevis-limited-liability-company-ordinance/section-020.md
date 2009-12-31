@@ -1,0 +1,12 @@
+20. Limited liability company as proper party to action.
+The limited liability company shall be a proper plaintiff in a suit to assert a legal
+right of the limited liability company and a proper defendant in a suit to assert a legal right
+against the limited liability company; and the naming of a member, manager or employee
+of the limited liability company as a party to a suit in Nevis or elsewhere to represent the
+limited liability company is subject to a motion to dismiss if such party is the sole party to
+sue or defend, or subject to a motion for misjoinder if such party is joined with another
+party who is a proper party and has been joined only to represent the limited liability
+company.
+(N)
+PART V – FORMATION OF LIMITED LIABILITY COMPANIES; NAMES;
+AMENDMENT OF ARTICLES OF ORGANISATION
