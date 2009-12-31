@@ -1,0 +1,6 @@
+THE DUTY OF VIGILANCE OF EMPLOYEES
+30. All employees and in particular, all key staff are at risk of being or becoming
+involved in criminal activity if they are negligent in their duty of vigilance
+and they should be aware that they face criminal prosecution if they commit
+any of the offences under the  Proceeds of Crime Act, Cap. 4.28, the
+Financial Services Commission Act, Cap.21.10, the Financial Intelligence
