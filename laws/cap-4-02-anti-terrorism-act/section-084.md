@@ -1,11 +1,16 @@
+Tipping Off
 84.
-Search of premises.
-(1)
-A Magistrate Court may, upon the application of a police officer, issue a
-search warrant in relation to specified premises if the court is satisfied that there are
-reasonable grounds for suspecting that a person whom the police officer reasonably
-suspects to be a terrorist is to be found there.
-(2)
-A warrant issued under this section shall authorise any police officer to enter
-and search the premises specified in the warrant for the purpose of arresting the person
-referred to in subsection (1).
+(1) Where a person knows or suspects that—
+(a) an investigation into terrorist financing, any other offence specified in
+this Act or other related investigation; or
+(b) that a suspicious transaction report,
+has been, is being or is about to be made, and divulges that fact or other related
+information to another person, whereby the disclosure of the fact or other related
+information is likely to prejudice the investigation, that person commits an offence,
+and shall be liable, on conviction, to a fine not exceeding five hundred thousand
+dollars or to imprisonment for a term not exceeding three years or to both such fine
+and imprisonment.
+(Inserted by Act 38 of 2011 and following sections renumbered accordingly)
+PART VII
+*COUNTER-TERRORIST POWERS
+Suspected Terrorists

@@ -1,19 +1,21 @@
-110.
-Counter terrorism convention to be used as basis for mutual assistance in
-criminal matters.
-(1)
-Where Saint Christopher and Nevis becomes a party to a counter terrorism
-convention and there is in force an arrangement between the Government of Saint
-Christopher and Nevis and another State which is a party to that counter terrorism
-convention, for mutual assistance in criminal matters, the arrangement shall be deemed, for
-the purposes of the Mutual Assistance in Criminal Matters Act, Cap. 4.19, to include
-provision for mutual assistance in criminal matters in respect of offences falling within the
-scope of the counter terrorism convention.
-(2)
-Where Saint Christopher and Nevis becomes a party to a counter terrorism
-convention and there is no arrangement between the Government of Saint Christopher and
-Nevis and another State which is a party to that counter terrorism convention, for mutual
-assistance in criminal matters, the Minister may, by Order, treat the counter terrorism
-convention, for the purposes of the Mutual Assistance in Criminal Matters Act, to include
-provision for mutual assistance in criminal matters in respect of offences falling within the
-scope of the counter terrorism convention.
+Exchange of information on terrorism with foreign jurisdictions.
+110. (1) The Chief of Police may, upon a request made by a competent authority of
+a foreign State, disclose to that authority, any information in his or her possession or
+in the possession of any other government department or agency relating to any of the
+following matters—
+(a) the actions or movements of terrorists groups or persons suspected of
+involvement in the commission of terrorists acts;
+(b) the use of forged or falsified travel documents by persons suspected of
+being involved in the commission of terrorist acts;
+(c) traffic in weapons and sensitive materials by terrorist groups or
+persons suspected of involvement in the commission of terrorists acts;
+(d) the use of telecommunications technologies by terrorists.
+
+(2) Notwithstanding the provisions of subsection (1), the disclosure referred to
+in that subsection shall only be made if it is not prohibited by any provision of law,
+
+* NOTE: As a result of renumbering sections 79 to 102, sections 103 to 108 have been renumbered
+accordingly
+
+and if, in the view of the Chief of Police, it will not be prejudicial to national security
+or public safety.

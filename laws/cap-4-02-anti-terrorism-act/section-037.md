@@ -1,49 +1,40 @@
 37.
-Implementation of a forfeiture order.
-(1)
-Where a court grants a forfeiture order under section 34 the court may make
-such other provisions as appear to the court to be necessary for giving effect to the order,
-and may, in particular,
-(a)
-require that any of the forfeited property be paid or handed over to
-the Registrar;
-(b)
-direct that any of the forfeited property, other than money and land,
-be sold or otherwise disposed of in such manner as the court may
-direct and the proceeds of sale, if any, to be paid to the Registrar;
-(c)
-appoint a receiver to take possession, subject to such conditions and
-exceptions as may be specified by the Court, of any forfeited
-property, to realize it in such manner as the court may direct and to
-pay the proceeds to the Registrar;
-(d)
-direct that a specified part of any forfeited money, or of the proceeds
-of the sale, disposal or realization of any forfeited property, be paid to
-the Registrar.
-(2)
-A forfeiture order shall not come into force until there is no further
-possibility that the order may be varied or set aside on appeal.
-(3)
-A receiver appointed under subsection (1) shall be entitled to be paid
-remuneration and expenses by the Registrar out of the proceeds of the property realized by
-the receiver in accordance with this section.
-(4)
-A receiver appointed under subsection (1) shall not be liable to any person in
-respect of any loss or damage resulting from action
-(a)
-he or she takes in relation to property that is not forfeited property,
-but which he or she reasonably believes to be forfeited property;
-(b)
-he or she would be entitled to take if the property were forfeited
-property; and
-(c)
-he or she reasonably believes he or she is entitled to take because of
-his or her belief that the property is forfeited property.
-(5)
-Subsection (4) shall not apply in so far as the loss or damage is caused by the
-receiver’s negligence.
-(6)
-For the purposes of subsection (1)(b) and (d), a reference to the proceeds of
-sale, disposal or realization of property is a reference to the proceeds after deduction of the
-costs of sale, disposal or realization of property.
-Seizure and Detention of Terrorist Cash etc.
+(1) A court by or before which a person is convicted of an offence under
+section 12, 13, 14, 15 or Part IV of this Act may grant a forfeiture order in accordance
+with the provisions of this section.
+(Substituted by Act 3 of 2012)
+
+(2) Where a person is convicted of the offences referred to in subsection (1),
+the court may order the forfeiture of any property which—
+(a) at the time of the offence, he or she had in his or her possession or
+under his or her control; and
+(b) at that time, he or she intended should be used, or had reasonable
+cause to suspect that it might be used, for terrorist purposes.
+(Amended by Act 3 of 2012)
+
+(3) Where a person is convicted of an offence under section 12 (3), 25, 27, 28
+or 30 (3) the court may order the forfeiture of any property which—
+(a) at the time of the offence, he or she had in his or her possession or
+under his or her control; and
+(b) at that time, he or she knew or had reasonable cause to suspect that it
+would or might be used, for terrorist purposes.
+(Amended by Act 3 of 2012)
+
+(4) Where a person is convicted of an offence under section 14, the court may
+order the forfeiture of any property—
+(a) to which the arrangement in question related; and
+(b) to which at the time of the offence, he or she knew or had reasonable
+cause to suspect that it would or might be used, for terrorist purposes.
+
+(5) Where a person is convicted of an offence under section 15, the court may
+order the forfeiture of any property to which the arrangement in question related.
+
+(6) Where a person is convicted of an offence under section 12, 13, 14, 15 or
+the offences under Part IV of this Act the court may order the forfeiture of any
+property to which, wholly or partly, and directly or indirectly, is received by any
+person as a payment or other reward in connection with the offence.
+(Amended by Act 3 of 2012)
+
+(7) Where a person, other than the convicted person, claims to be the owner of
+or otherwise interested in anything which can be forfeited under this section, the court
+shall give him or her an opportunity to be heard before making the order.

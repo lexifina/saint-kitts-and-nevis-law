@@ -1,44 +1,19 @@
+Registration of freezing Orders.
 50.
-Contravention of freezing Orders.
-(1)
-A person who knowingly contravenes a freezing order by disposing of, or
-otherwise dealing with property that is subject to the freezing order commits an offence
-and is liable,
-(a)
-on summary conviction, in the case of
- (i)
-an individual, to a fine not exceeding twenty thousand dollars
-and six months imprisonment; or
-(ii)
-a body corporate, to a fine not exceeding one hundred and fifty
-thousand dollars;
-(b)
-on conviction on indictment, in the case of
- (i)
-an individual, to a fine of seventy-five thousand dollars and
-two years imprisonment; or
-(ii)
-a body corporate to a fine of one hundred and fifty thousand
-dollars.
-(2)
-Where a freezing order is made against property and
-(a)
-the property is disposed of or otherwise dealt with in contravention of
-the freezing order;
+(1) A copy of a freezing order that affects registered land in Saint Christopher
+and Nevis shall be registered with the Registrar of Titles who shall record the
+particulars of the order in the Register Book of Titles and make a notation thereof on
+the Certificate of Title.
 
-(b)
-the disposition or dealing was not sufficient consideration or not in
-favour of a person who acted in good faith and without notice;
-the Director of Public Prosecutions may apply to the Court for an order that the disposition
-or dealing be set aside.
-(3)
-The Court may, on the application of the Director of Public Prosecutions
-under subsection (2), set aside the disposition or dealing effective from the day
-(a)
-on which the disposition or dealing took place; or
-(b)
-the order is made under this subsection,
-and declare the respective rights of any persons who acquired interests in the property on
-or after the day on which the disposition or dealing took place, and before the day of the
-order made under this subsection.
-[Amended by Act 28/2005]
+(2) A freezing order is of no effect with respect to registered land unless it is
+registered.
+
+(3) Where particulars of a freezing order are registered as required by this
+section, a person who subsequently deals with the property concerned shall, for the
+purposes of section 43, be deemed to have notice of the order at the time of the
+dealing.
+
+(4) The registration of a freezing order under this section shall be exempt from
+the payment of fees under the Title By Registration Act, Cap. 10.19 and stamp duty
+under the Stamps Act, Cap. 20.40.
+(Amended by Act 28 of 2005)

@@ -1,24 +1,34 @@
-108.
-Exchange of information on terrorism with foreign jurisdictions.
-(1)
-The Chief of Police may, upon a request made by a competent authority of a
-foreign State, disclose to that authority, any information in his or her possession or in the
-possession of any other government department or agency relating to any of the following
-matters:
-(a)
-the actions or movements of terrorists groups or persons suspected of
-involvement in the commission of terrorists acts;
-(b)
-the use of forged or falsified travel documents by persons suspected
-of being involved in the commission of terrorist acts;
-(c)
-traffic in weapons and sensitive materials by terrorist groups or
-persons suspected of involvement in the commission of terrorists
-acts;
-(d)
-the use of telecommunications technologies by terrorists.
-(2)
-Notwithstanding the provisions of subsection (1), the disclosure referred to
-in that subsection shall only be made if it is not prohibited by any provision of law, and if,
-in the view of the Chief of Police, it will not be prejudicial to national security or public
-safety.
+Grounds for continued detention.
+108. (1) A police officer referred to in section 106(1) may authorise a continued
+detention only if the officer is satisfied that it is necessary—
+(a) to obtain relevant evidence whether by questioning;
+(b) to preserve relevant evidence;
+(c) pending a decision whether to apply to the Minister for a deportation
+notice to be served on the detained person;
+(d) pending the making of an application to the Minister for a deportation
+notice to be served on detained person;
+(e) pending consideration by the Minister whether to serve a deportation
+notice on the detained person;
+(f) pending a decision whether the detained person should be charged
+with an offence.
+
+(2) The police officer shall not authorise continued detention by virtue of
+subsection (1)(a) or (b) unless the officer is satisfied that the investigation in
+connection with which the person is detained is being conducted diligently and
+expeditiously.
+
+(3) The police officer shall not authorise continued detention by virtue of
+subsection (1)(c) to (f) unless the officer is satisfied that the process pending the
+completion of which detention is necessary is being conducted diligently and
+expeditiously.
+
+(4) In this section—
+(a) “relevant evidence” means evidence which—
+
+ (i) relates to the commission by the detained person of an offence
+under section 9, 10, 11, 12, 13, 14, 15, 16, 22, 23, 24, 25, 26, 27,
+28, 29, 30 or 31;
+ (ii) indicate that the detained person falls within the definition of a
+terrorist;
+(b) “deportation notice” means a notice of a decision to make a
+deportation order under the Immigration Act, Cap. 6.02.

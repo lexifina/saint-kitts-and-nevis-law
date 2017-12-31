@@ -1,32 +1,24 @@
+Parking of vehicles.
 89.
-Questioning persons who are at a port or in a border area.
-(1)
-An examining officer may, for the purpose of determining whether a person
-appears to be a terrorist, question the person
-(a)
-if the person is at a port or in a border area, and the examining officer
-believes that the person’s presence at the port or in the border area is
-connected with his or her entering or leaving Saint Christopher and
-Nevis;
-(b)
-if the person is on a ship or aircraft that arrives in Saint Christopher
-and Nevis.
-(2)
-The examining officer may exercise the powers conferred on him or her by
-subsection (1) whether or not he or she has reasonable grounds for suspecting that a person
-is a terrorist.
-(3)
-A person who is questioned under the provisions of subsection (1) shall
-(a)
-give the examining officer any information in his or her possession
-which the officer requests;
-(b)
-give the examining officer, on request, either a valid passport which
-includes a photograph or other document that establishes his or her
-identity;
-(c)
-declare whether he or she has with him or her documents of a kind
-specified by the examining officer;
-(d)
-give the examining officer, on request, any document which he or she
-has with him or her and which is of a kind specified by the officer.
+(1) A police officer of at least the rank of Inspector may, in writing, authorise
+a police officer of a lower rank to prohibit or restrict the parking of vehicles on a road
+specified in the authorisation.
+
+(2) An authorisation given under this section shall only be given if the police
+officer giving it considers it expedient for the prevention of acts of terrorism.
+
+(3) A power conferred by an authorisation given under this section shall be
+exercised by placing a traffic sign on the road concerned.
+
+(4) A police officer exercising the power conferred by an authorisation given
+under this section may suspend a parking place, and where a parking place is
+suspended under this subsection the suspension shall be treated as a restriction
+imposed under subsection (1).
+
+(5) Subject to subsection (6), an authorisation given under this section shall
+have effect during the period specified in the authorisation, except that the period
+specified in the authorisation shall not exceed twenty eight days.
+
+(6) An authorisation may be renewed, in writing, by a person who gave it or
+by a person who could have given it, and subsection (5) shall apply as if a new
+authorisation were given on each occasion on which the authorisation is renewed.
