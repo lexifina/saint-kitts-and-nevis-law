@@ -1,65 +1,31 @@
-13. Insurance and Shipping Companies.
-(1) Notwithstanding anything to the contrary contained in this Act, it
-is hereby provided that,
-(a) in the case of an insurance company (other than a life
-insurance company) where the gains or profits accrue in
-part outside the State, the gains or profits on which tax is
-payable shall be ascertained by taking the gross premiums
-and interest and other income received or receivable in the
-State (less any premiums returned to the insured and
-premiums paid on re-insurances); and deducting from the
-balance so arrived at a reserve for unexpired risks at the
-percentage adopted by the company in relation to its
-operations as a whole for such risks at the end of the basic
-year and adding thereto a reserve similarly calculated for
-unexpired risks outstanding at the commencement of the
-basic year, and from the net amount so arrived at deducting
-the actual losses (less the amount recovered in respect
-thereof under re-insurance), the agency expenses in the
-24 Cap 20.22 Income Tax Act Laws of Saint Christopher
-State and a fair proportion of the expenses of the head
-office of the company;
-(b) in the case of a life insurance company, whether mutual or
-proprietary, the gains or profits on which tax is payable
-shall be the investment income less the management
-expenses (including commission):
-Provided that where such a company received
-premiums outside the State, the gains or profits shall be the
-same proportion of the total investment income of the
-company as the premiums received in the State bore to the
-total premiums received after deducting from the amount so
-arrived at the agency expenses in the State and a fair
-proportion of the expenses of the head office of the
-company;
-(c) in the case of a ship owner, the gains or profits of his or
-her business as ship owner shall, if he or she produces or
-causes to be produced to the Commissioners the certificate
-mentioned in subsection (2) be taken to be a sum bearing
-the same ratio to the sums payable in respect of fares or
-freight for passengers, goods, or mails shipped in the State
-as his or her total profits for the relevant accounting period
-shown by that certificate bear to the gross earnings for that
-period.
-(2) The certificate referred to in subsection (1) (c) shall be a certificate
-by the Taxing Authority of the place in which the principal place of business of
-the ship owner is situated and shall state
-(a) that the ship owner has furnished to the satisfaction of that
-Authority an account of the whole of his or her business;
-and
-(b) the ratio of the gains or profits for the relevant accounting
-period as computed according to the Income Tax Law of
-that place (after deducting interest on any money borrowed
-and employed in acquiring the gains and profits) to the
-gross earnings of the ship owner’s fleet or vessel for that
-period.
-(3) If the gains or profits of a ship owner have, for the purpose of
-assessment in the State under this Act, been computed on any basis other than the
-ratio of the gains or profits shown by a certificate as provided in subsection (2)
-and an assessment has been made accordingly, the ship owner shall, upon
-production of such a certificate at any time within two years from the end of the
-year of assessment be entitled to such adjustment as may be necessary to give
-effect to the said certificate and to have any tax paid in excess refunded.
-Income Tax Act Cap 20.22 25
-(4) In subsection (1) (c), (2) and (3) the expression “ship owner”
-means an owner or charterer of ships whose principal place of business is situated
-outside the State, but in a part of the Commonwealth.
+Right to carry forward losses.
+13.
+(1) Where a person has in any trade, profession or vocation carried on by him
+or her either solely or in partnership, sustained a loss (to be computed in like manner
+as profits or gains under the provisions of this Act) in respect of which relief has not
+been wholly given under any other provision of this Act he or she may claim that any
+portion of the loss for which relief has not been so given shall be carried forward, and
+as far as may be, deducted from or set off against the amount of profits or gains on
+which he or she is assessed under this Act in respect of that particular trade,
+profession, or vocation in which the losses were incurred:
+Provided that in so far as relief of any loss has been given to any person under
+this section that person shall not be entitled to claim relief in respect of that loss
+under any other provision of this Act:
+
+Provided also that the amount of loss allowed to be set off in computing the
+chargeable income of any year shall not be set off in computing the chargeable
+income of any other year:
+and provided also that losses so carried forward shall not be taken into account later
+than five years after the basic year in which they were incurred.
+(2) On the application of this section to a loss sustained by a partner in a
+partnership “the amount of profits or gains on which he or she is assessed” shall, in
+respect of any year, be taken to mean such portion of the amount on which the
+partnership is assessed under this Act in respect of the trade, profession or vocation as
+he or she would be required under this Act to include in a return of his or her total
+income for that year.
+(3) Where under the provisions of this section a person is entitled to have the
+amounts of any loss set off in computing the chargeable income of any year the
+amount of such set off shall in no case extend so as to reduce the total income tax
+paid or payable by him or her for that year to less than one half of the amount it
+would have been if the amount of the set off had not been allowed.
+(Substituted by Act 5 of 1972)

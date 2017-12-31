@@ -1,10 +1,15 @@
-53. Penalty for late submission of returns.
-(1) If any person who is required by the foregoing provisions of this
-Act to submit a return to the Comptroller fails to do so within one month after the
-prescribed date, the Comptroller may add to the amount payable after assessment
-a fine in the sum of two and one half per centum of such amount but in any event
-such fine shall not be less than one dollar.
-(2) The provisions of the principal enactment relating to the collection
-and recovery of tax shall apply to any sum imposed by way of fine in accordance
-with the provisions of subsection (1) of this section.
-[Inserted by Act 19/1972]
+Comptroller to make assessments.
+53.
+(1) The Comptroller shall proceed to assess every person chargeable with the
+tax as soon as may be after the date prescribed for delivering the returns.
+(2) Where a person has delivered a return, the Comptroller may—
+(a) accept the return and make an assessment accordingly; or
+(b) refuse to accept the return and, to the best of his or her judgment,
+determine the amount of the chargeable income of the person and
+assess him or her accordingly.
+(3) Where a person has not delivered a return and the Comptroller is of the
+opinion that such person is liable to pay tax, he or she may, according to the best of
+his or her judgment, determine the amount of the chargeable income of such person
+and assess him or her accordingly, but such assessment shall not affect any liability
+otherwise incurred by such person by reason of his or her failure or neglect to deliver
+a return.

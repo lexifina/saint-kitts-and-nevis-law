@@ -1,30 +1,84 @@
-12. Right to carry forward losses.
-(1) Where a person has in any trade, profession or vocation carried on
-by him or her either solely or in partnership, sustained a loss (to be computed in
-like manner as profits or gains under the provisions of this Act) in respect of
-which relief has not been wholly given under any other provision of this Act he or
-Income Tax Act Cap 20.22 23
-she may claim that any portion of the loss for which relief has not been so given
-shall be carried forward, and as far as may be, deducted from or set off against the
-amount of profits or gains on which he or she is assessed under this Act in respect
-of that particular trade, profession, or vocation in which the losses were incurred:
-Provided that in so far as relief of any loss has been given to any person
-under this section that person shall not be entitled to claim relief in respect of that
-loss under any other provision of this Act:
-Provided also that the amount of loss allowed to be set off in computing
-the chargeable income of any year shall not be set off in computing the chargeable
-income of any other year:
-And provided also that losses so carried forward shall not be taken into
-account later than five years after the basic year in which they were incurred.
-(2) On the application of this section to a loss sustained by a partner in
-a partnership “the amount of profits or gains on which he or she is assessed” shall,
-in respect of any year, be taken to mean such portion of the amount on which the
-partnership is assessed under this Act in respect of the trade, profession or
-vocation as he or she would be required under this Act to include in a return of his
-or her total income for that year.
-(3) Where under the provisions of this section a person is entitled to
-have the amounts of any loss set off in computing the chargeable income of any
-year the amount of such set off shall in no case extend so as to reduce the total
-income tax paid or payable by him or her for that year to less than one half of the
-amount it would have been if the amount of the set off had not been allowed.
-[Substituted by Act 5/1972]
+12.
+(1) For the purpose of computing the assessable income of any person no
+deduction shall be allowed in respect of—
+*Section 10(1) came into force 1st day of June 2016.
+
+(a) domestic or private expenses including inter alia—
+(i) the cost of travelling between residence and place of business;
+(ii) the rent of any premises, owned and used in connection with the
+carrying on by him or her of his or her trade, profession or
+vocation;
+(iii) any remuneration, or interest on capital, paid or credited to
+himself or herself;
+(iv) the cost price of any goods taken out of the business for the use of
+the proprietor or any partner or their families;
+(b) any disbursements or expenses not being money wholly and
+exclusively laid out or expended for the purpose of acquiring the
+income;
+(c) any capital withdrawn or any sum employed or intended to be
+employed as capital, except in the case of subscriptions paid by
+persons engaged in trade to such public appeals as may be prescribed;
+(d) any capital employed in improvements;
+(e) any sum recoverable under an insurance or contract of indemnity;
+(f) rent of or cost of repairs to any premises or part of premises not paid
+or incurred for the purpose of producing the income;
+(g) any amounts paid or payable for income tax or surtax either within the
+State or without the State;
+(h) any sum recoverable under an insurance contract of indemnity;
+(Inserted by Act 5 of 1972)
+(i) any amount, paid or payable in respect of foreign income tax except in
+accordance with the provisions of this Act or of any double taxation
+arrangements entered into with the foreign country;
+(Inserted by Act 5 of 1972)
+(j) sums paid by any person by way of interest upon any money borrowed
+by that person for use in the production of income unless—
+(i) the person receiving such interest is chargeable to tax; or
+(ii) such interest is exempt in the hands of the person entitled to
+receive it by virtue of the provisions of this Act or any other
+enactment;
+(Inserted by Act 5 of 1972)
+(k) bad debts not incurred in trading;
+(Inserted by Act 5 of 1972)
+(l) any wages, salary, leave-pay, fee, commission, bonus, gratuity or any
+other perquisite or any other payment which an employee of a
+company receives in the course of his or her employment or the value
+of any benefit to such employee or to any member of his or her family
+in excess of an amount of ninety thousand dollars per annum.
+(Substituted by Act 7 of 2016)
+(m) any remuneration paid to an employee or shareholder that is in excess
+of the fair market value of the services provided to the taxpayer by the
+employee or shareholder;
+
+(n) any remuneration paid to an employee or shareholder in the tax year
+that is in excess of the amount of seventy-five thousand dollars stated
+in paragraph (1);
+(o) any expenditure where the taxpayer is unable to provide sufficient
+documentation and other proof to demonstrate that the expenditure
+was wholly and exclusively incurred in the production of taxable
+income;
+(p) any expenditure or portion of an expenditure that is incurred for the
+purpose of, or is attributable to, earning income which is exempt from
+tax;
+(q) a fine or similar penalty paid to government or any statutory body for
+breach of any law;
+(r) any provisions, impairments reserves, except for those specifically
+allowed in this Act; or
+(s) in respect of amounts paid to a related person, no amount in excess of
+the lesser of—
+(i) the amount of aggregate expense paid to the related person; or
+(ii) the fair market value of the service provided by the related person.
+(Inserted by Act 10 of 2012)
+(2) Where an employee or shareholder receives remuneration in a tax year
+from two or more associated companies, the amount deductible by way of
+remuneration for that employee in that tax year by all the associated companies shall
+not be in excess of the amount of seventy-five thousand dollars stated in paragraph
+(1) of subsection (1).
+(3) Where the total remuneration exceeds the amount stated in paragraph (1)
+of subsection (1), the amount deductible by each associated company shall be
+calculated on the following basis:
+M x A/B,
+where “M” is the maximum amount stated in paragraph (1), “A” is the amount of
+remuneration paid to the employee or shareholder by the company in question, and
+“B” is the total remuneration paid to the employee or shareholder by the associated
+companies.
+(Inserted by Act 10 of 2012)

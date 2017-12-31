@@ -1,5 +1,11 @@
-51. Manager of corporate bodies of persons.
-The manager or other principal officer of every corporate body of persons
-or society shall be answerable for doing all such acts, matters and things as are
-required to be done by virtue of this Act for the assessment of such body or
-society and for the payment of the tax.
+Returns of interest.
+51.
+(1) Every person carrying on the trade or business of banking or any other
+trade or business which pays interest on any other sums of money received or
+retained shall whenever so required by notice furnish to the Comptroller within the
+prescribed time particulars of the names and addresses of the persons to whom
+interest was paid or credited and of the amount of the interest for the period specified.
+(2) The Accountant General shall furnish the like particulars when required in
+respect of the Government Savings Bank.
+(3) No particulars shall be required to be furnished where the amount of such
+interest applicable to any person does not exceed fifty dollars.

@@ -1,28 +1,47 @@
-67. Filing of Declarations.
-(1) Subject to the provisions of this section, every person to whom any
-payment is made at any time during the Income year one thousand nine hundred
-and sixty-seven or any year thereafter of or on account of any emoluments may,
-for the purpose of enabling any deductions which may be made under section 65
-to be calculated with reference to such allowances to which such persons may be
-entitled under the rules made under section 38, file with the person making the
-payment a declaration in a form approved by the Comptroller containing such
-particulars as may be prescribed:
-Provided that a declaration shall not be filed by
-(a) a person resident outside of the State;
-(b) a married woman whose income pursuant to section 17 is
-chargeable in the name of her husband;
-(c) such persons as may be specified by, or who comply with
-any conditions required by the Comptroller by notice
-published in the manner provided by the rules made under
-section 38 unless the Comptroller in any particular case
-authorises any such person to file a declaration; and
-52 Cap 20.22 Income Tax Act Laws of Saint Christopher
-Provided further that if any person entitled by this subsection to file a
-declaration is at the time or times when required by the said rules to file a
-declaration in the employment of more than one person by whom any such
-payment is made, he or she shall file a declaration with only one of the persons by
-whom any such payment is made as he or she shall think fit.
-(2) For the purposes of this section the expression “employment”
-means the position of an individual in the service of some other person (including
-Her Majesty, the Government of this State or a foreign state or sovereign).
-[Originally section 64]
+Payment of tax by instalments.
+67.
+(1) Notwithstanding the provisions of subsection (1) of section 66, but subject
+to the provisions of this section, every person shall pay to the Comptroller on or
+before the 15th March, the 15th June, the 15th September and the 15th December
+respectively, in each year of income (in this Act otherwise referred to as “the basic
+year”), an amount equal to one quarter of the tax as estimated by him or her at the
+rates set out in section 32 on his or her estimated chargeable income for that year and,
+
+on or before the 1st July in the next year, the remainder, if any, of the tax as estimated
+by him or her under subsection (2) of section 47.
+(Amended by Act 6 of 2006)
+(2) For the purposes of subsection (1) of this section, the estimated chargeable
+income of any person for a year of income shall be taken to be the chargeable income
+as disclosed in his or her return, if any, of total income for the preceding year of
+income.
+(3) Where the estimated chargeable income of any person for the year of
+income as provided for by subsection (2) is, in the opinion of such person, likely to
+be less than the chargeable income of the preceding year, on an application by such
+person for the purpose, the Comptroller may revise the estimated chargeable income
+of that person and the amount of tax chargeable thereon, and the provisions of
+subsection (1) of this section shall apply accordingly.
+(4) The Comptroller may estimate the amount of tax payable by any person
+where—
+(a) that person fails to make the return required by section 46; or
+(b) no tax was payable in the immediately preceding year of income, and
+upon making demand therefor in writing, of such person, subsection
+(1) of this section shall apply accordingly, as if the Comptroller’s
+estimate was the estimate of such person.
+(5) Where an individual is in receipt of emoluments, within the meaning of
+section 70, in a year of income, the provisions of subsection (1) of this section shall
+not apply to that individual in respect of that part of his or her income arising or
+accruing to him or her from emoluments received by him or her in the year of
+income, but the instalment of tax payable under subsection (1) of this section shall be
+at the highest rates, as if that part of his or her income arising or accruing to him or
+her from emoluments as aforesaid was included in his or her estimated chargeable
+income for that year.
+(6) Where amounts have been deducted or withheld under section 69 from the
+emoluments received by an individual in a year of income, if the emoluments from
+which such amounts have been deducted or withheld and which he or she had
+received in that year are equal to or greater than three-quarters of his or her total
+income for that year, he or she shall, on or before the 1st July in the next year, pay to
+the Comptroller the remainder of his or her, tax for the year as estimated under
+section 47.
+(7) The provisions of this Act shall, wherever applicable, apply mutatis
+mutandis to this section.
+(Inserted by Act 12 of 1970 as section 63A)

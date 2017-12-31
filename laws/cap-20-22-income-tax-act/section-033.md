@@ -1,15 +1,23 @@
-33. Setting off of tax deducted.
-Any tax which a company has deducted or is entitled to deduct under the
-last preceding section from a dividend paid to a shareholder, any tax which a
-Trustee has deducted from any distribution paid to a beneficiary, and any tax
-applicable to the share to which any person is entitled in the income of a body of
-persons assessed under this Act, shall, when such dividend or share is included in
-the assessable income of such shareholder or person, be set off for the purposes of
-collection against the tax charged on that chargeable income:
-Income Tax Act Cap 20.22 39
-Provided that where no tax has been deducted from the dividend such
-dividend shall be deemed to have been paid out of the net profits of the company
-after tax has been paid, and shall thereupon be grossed to such a figure as, after
-the deduction of tax at the prescribed rate, would amount to the actual dividend
-paid, the shareholder being given credit for the difference as tax paid in respect of
-the dividend, and liable to return the gross sum as income in his or her return.
+Deduction of tax from dividends of companies.
+33.
+(1) Every company which is registered in the State shall be entitled to deduct
+from the amount of any dividend paid to any shareholder tax at the income tax rate of
+tax paid or payable by the company (double taxation relief being left out of account)
+on the income out of which such dividend is paid:
+Provided that where tax is not paid or payable by the company on the whole
+income out of which the dividend is paid, the deduction shall be restricted to that
+portion of the dividend which is paid out of income on which tax is paid or payable
+by the company.
+(Amended by Act 13 of 1976)
+* Originally section 30, and original section 31 repealed by Act 13 of 1976.
+
+(2) Every such company shall, upon payment of a dividend, whether tax is
+deducted therefrom or not, furnish each shareholder with a certificate setting forth the
+amount of the dividend paid to the shareholder and the amount of tax which the
+company has deducted in respect of that dividend and also, where the tax paid by the
+company is affected by double taxation relief, the rate (hereinafter in this Act referred
+to as the net Territorial rate) of the tax paid or payable by the company after taking
+double taxation relief into account.
+(3) The provisions of subsections (1) and (2) shall apply, mutatis mutandis, to
+a Trustee or other person assessed under the provisions of sections 22(2) and 23 of
+this Act.

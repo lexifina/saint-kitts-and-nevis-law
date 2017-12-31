@@ -1,27 +1,25 @@
-78. Recovery of tax in certain cases.
-(1) If in any particular case the Comptroller has reason to believe that
-a person who has been assessed to tax may leave the State before such tax
-becomes payable without having paid such tax, he or she may by notice in writing
-to such person demand payment of such tax within the time to be limited in such
-notice, and such tax shall thereupon be payable at the expiration of the time so
-limited and shall, in default of payment unless security for payment thereof be
-given to the satisfaction of the Comptroller, be recoverable forthwith in the
-manner provided by this Act.
-(2) If in any particular case the Comptroller has reason to believe that
-tax upon any chargeable income may not be recovered, he or she may at any time
-and as the case may require:
-(a) forthwith by notice in writing require any person to make a
-return and to furnish particulars of any such income within
-the time prescribed; and
-(b) make an assessment upon such person in the amount of the
-income returned, or if default is made in making such
-return or the Comptroller is dissatisfied with such return, in
-such amount as the Comptroller may think reasonable; and
-may by notice in writing to the person assessed require that
-the tax be paid forthwith or that security for the payment of
-the tax assessed be forthwith given to his satisfaction.
-(3) Nothing in this section shall affect the right of objection and appeal
-provided in this Act and if any tax has been paid in excess it shall be repaid.
-(4) The provisions of subsection (2) of this section shall not affect the
-powers conferred upon the Comptroller by section 56 of this Act.
-Income Tax Act Cap 20.22 57
+Committal to prison.
+78.
+(1) If no sufficient distress can be found whereby the tax charged upon a
+person by virtue of this Act may be levied and it be shown by the Provost Marshal or
+Collector to the satisfaction of a Magistrate that such person either has or has had
+since the date of the levy the means to pay the same, and has refused or neglected or
+refuses or neglects to pay the same the Magistrate may, by warrant under his or her
+hand, commit such person to prison without hard labour, there to be kept until
+payment be made of the tax charged or security given to his or her satisfaction for
+payment thereto together with such further sum as he or she may adjudge to be
+reasonable for the cost and expenses of apprehending and conveying such person to
+prison, where he or she shall be detained and kept according to the tenor and effect of
+the warrant:
+Provided that the order of the Magistrate committing such person aforesaid to
+prison shall be made in open Court:
+Provided also that no imprisonment under this section shall operate as an
+extinguishment of the tax charged.
+(2) Proof of the means of the person making default may be given in such
+manner as a Magistrate may think just, and such person as aforesaid and any witness
+may be summoned and examined under the Magistrate’s Code of Procedure Act.
+(3) A Magistrate may issue his or her warrant to the Keeper of Prison
+directing the liberation of any defaulter, and, on receipt thereof, the Keeper of Prison
+shall forthwith release and discharge such defaulter out of custody, unless he or she is
+under detention for some other cause than that set forth in the warrant of
+commitment.

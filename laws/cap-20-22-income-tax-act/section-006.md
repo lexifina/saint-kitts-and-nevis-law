@@ -1,6 +1,13 @@
-6. Government loans.
-The Governor-General may, by Order published in the Gazette, provide
-that the interest payable on any loan charged on the public revenue of the State
-shall be exempted from the tax, either generally or only in respect of interest
-payable to persons not resident in the State and such interest shall as from the date
-and to the extent specified in the order be exempt accordingly.
+Indirect Payments and Benefits.
+6.
+(1) For the purposes of this Act, the income of a taxpayer includes—
+(a) a payment that directly or indirectly benefits the taxpayer; and
+(b) a payment dealt with as the taxpayer directs,
+which would have been income of the taxpayer if the payment had been made
+directly to the taxpayer.
+(2) The deductions of a taxpayer include a payment made on behalf of the
+taxpayer or as the taxpayer directs which would have been a deduction of the
+taxpayer if the payment had been made directly by the taxpayer.
+(Inserted by Act 10 of 2012)
+PART III
+EXEMPTIONS
