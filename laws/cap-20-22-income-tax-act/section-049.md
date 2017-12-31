@@ -1,9 +1,9 @@
-49. Lists to be prepared by representative or agent.
-Every person who, in whatever capacity, is in receipt of any money or
-value being income arising from any of the sources mentioned in this Act of or
-belonging to any other person shall, whenever required to do so by any notice
-from the Comptroller, prepare and deliver within the time prescribed a list in a
-form approved by the Comptroller, signed by him or her, containing
-(a) a true and correct statement of all such income;
-(b) the name and address of every person to whom the same
-shall belong.
+Power of Comptroller to require accounts and returns.
+49.
+The Comptroller may by notice in writing require any person or the agent or
+attorney of any person or the secretary, attorney, manager, agent, or other principal
+officer of any company to furnish him or her within the prescribed time with—
+(a) a return of income; and
+(b) such accounts (including a balance sheet at the terminal date of such
+accounts) and particulars as may seem necessary to the Comptroller
+for the purposes of this Act.

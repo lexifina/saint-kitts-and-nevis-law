@@ -1,20 +1,27 @@
-79. Repayment of tax.
-(1) If it is proved to the satisfaction of the Comptroller that any person
-for any year of assessment has paid tax, by deduction or otherwise, in excess of
-the amount with which he or she is properly chargeable, such person shall be
-entitled to have the amount so paid in excess refunded, and every claim for
-repayment under this section shall be made within six years from the end of the
-year of assessment to which the claim relates.
-(2) Except as regards sums repayable on an objection or appeal, no
-repayment shall be made to any person in respect of any year of assessment
-provided he or she has received a notice of assessment, as regards which
-(a) that person has failed or neglected to deliver a return within
-the prescribed time, unless it is proved to the satisfaction of
-the Comptroller that such neglect or failure to deliver a true
-and correct return did not proceed from any fraud or wilful
-act or omission, or
-(b) that person has been assessed in a sum in excess of the
-amount contained in his or her return.
-(3) The Comptroller shall give a certificate of the amount to be repaid
-and upon the receipt of the certificate the Accountant General shall cause
-repayment to be made in conformity therewith.
+Recovery of tax in certain cases.
+79.
+(1) If in any particular case the Comptroller has reason to believe that a person
+who has been assessed to tax may leave the State before such tax becomes payable
+without having paid such tax, he or she may by notice in writing to such person
+demand payment of such tax within the time to be limited in such notice, and such tax
+shall thereupon be payable at the expiration of the time so limited and shall, in default
+of payment unless security for payment thereof be given to the satisfaction of the
+Comptroller, be recoverable forthwith in the manner provided by this Act.
+
+(2) If in any particular case the Comptroller has reason to believe that tax
+upon any chargeable income may not be recovered, he or she may at any time and as
+the case may require—
+(a) forthwith by notice in writing require any person to make a return and
+to furnish particulars of any such income within the time prescribed;
+and
+(b) make an assessment upon such person in the amount of the income
+returned, or if default is made in making such return or the
+Comptroller is dissatisfied with such return, in such amount as the
+Comptroller may think reasonable; and may by notice in writing to the
+person assessed require that the tax be paid forthwith or that security
+for the payment of the tax assessed be forthwith given to his
+satisfaction.
+(3) Nothing in this section shall affect the right of objection and appeal
+provided in this Act and if any tax has been paid in excess it shall be repaid.
+(4) The provisions of subsection (2) of this section shall not affect the powers
+conferred upon the Comptroller by section 58 of this Act.

@@ -1,22 +1,20 @@
-39. Making rules.
-(1) The Minister may make rules generally for carrying out the
-provisions of this Act, and may, in particular, by those rules provide
-(a) for the form of returns, claims, statements, and notices
-under this Act;
-(b) for the collection of tax by instalments or by means of
-deductions made from emoluments;
-(c) for any such matters as are authorised by this Act to be
-prescribed;
-(d) for the conditions under which persons chargeable to tax
-may leave or may be prevented from leaving the State and
-for the issue of exit certificates showing that the tax has
-been paid or that satisfactory arrangements have been made
-therefor; and
-(e) for any other matters or thing, whether similar or not to
-those abovementioned, in respect of which it may be
-expedient to make rules for the purpose of carrying this Act
-into execution.
-[Amended by Act 5/1972]
-(2) All rules purporting to be made in pursuance of this section shall
-be published in the Gazette and shall come into operation on such publication or
-at such other time as may be stated in such rules.
+Official secrecy.
+39.
+(1) Every person having an official duty or being employed in the
+administration of this Act shall regard and deal with all documents, information,
+returns, assessment lists, and copies of such lists relating to the income or items of
+income of any person, as secret and confidential, and shall make and subscribe a
+declaration in the form prescribed to that effect before a Magistrate.
+(2) Every person having possession of or control over any documents,
+information, returns or assessment lists or copies of such lists relating to the income
+or items of income of any person, who at any time communicates or attempts to
+communicate such information or anything contained in such documents, returns,
+lists or copies to any person—
+(a) other than a person to whom he is authorised by the Governor-General
+to communicate it; or
+(b) otherwise than for the purposes of this Act,
+commits an offence against this Act.
+(3) Where provision is made for the granting of double tax relief under Part
+XIII of this Act the obligation as to secrecy imposed by this section shall not prevent
+the disclosure to the authorised officers of the Government of a State of such facts as
+may be necessary to enable the proper relief to be given either there or in this State.

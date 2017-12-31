@@ -1,10 +1,11 @@
-41. Service of notices.
-Notice may be served on a person either personally or by being sent
-through the post to his or her last known business or private address, and shall in
-the latter case be deemed to have been served in the case of persons resident in
-42 Cap 20.22 Income Tax Act Laws of Saint Christopher
-Saint Christopher or Nevis not later than seven days succeeding the day when
-posted, and in the case of persons not so resident, one month succeeding the day
-on which the notice would have been received in the ordinary course of the post,
-and in proving such service it shall be sufficient to prove that the letter containing
-the notice was properly addressed and posted.
+Signature on notices.
+41.
+(1) Every notice to be given by the Comptroller under this Act shall be signed
+by him or her or by a person from time to time appointed by him or her for that
+purpose, and every such notice shall be valid if the signature of the Comptroller is
+duly printed or written thereon.
+(2) Any notice given by the Commissioners may be signed by one
+Commissioner or other person appointed by them for that purpose.
+(3) A signature attached to any notice and purporting to be the signature of
+any person so appointed shall be taken to be the signature of that person until the
+contrary be shown.

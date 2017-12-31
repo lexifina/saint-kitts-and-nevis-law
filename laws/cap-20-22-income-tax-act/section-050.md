@@ -1,11 +1,9 @@
-50. Returns of interest.
-(1) Every person carrying on the trade or business of banking or any
-other trade or business which pays interest on any other sums of money received
-or retained shall whenever so required by notice furnish to the Comptroller within
-the prescribed time particulars of the names and addresses of the persons to whom
-interest was paid or credited and of the amount of the interest for the period
-specified.
-(2) The Accountant General shall furnish the like particulars when
-required in respect of the Government Savings Bank.
-(3) No particulars shall be required to be furnished where the amount
-of such interest applicable to any person does not exceed fifty dollars.
+Lists to be prepared by representative or agent.
+50.
+Every person who, in whatever capacity, is in receipt of any money or value
+being income arising from any of the sources mentioned in this Act of or belonging to
+any other person shall, whenever required to do so by any notice from the
+Comptroller, prepare and deliver within the time prescribed a list in a form approved
+by the Comptroller, signed by him or her, containing—
+(a) a true and correct statement of all such income;
+(b) the name and address of every person to whom the same shall belong.

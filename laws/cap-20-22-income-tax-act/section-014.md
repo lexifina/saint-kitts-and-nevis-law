@@ -1,50 +1,55 @@
-14. Trading by non-residents.
-(1) Where a person not resident in the State (hereinafter in this section
-referred to as a non-resident person) carries on a business with a resident person
-and it appears to the Comptroller that owing to the close connection between the
-resident person and the non-resident person, and to the substantial control
-exercised by the non-resident person over the resident person, the course of
-business between those persons can be so arranged and is so arranged that the
-business done by the resident person in pursuance of his or her connection with
-the non-resident person produces to the resident person either no profits or less
-than the ordinary profits which might be expected to arise from that business, the
-non-resident person shall be assessable and chargeable to tax in the name of the
-resident person as if the resident person were an agent of the non-resident person.
-(2) Where it appears to the Comptroller that the true amount of the
-gains or profits of any non-resident person chargeable with tax in the name of a
-resident person cannot in any case be really ascertained, the Comptroller may, if
-he or she thinks fit, assess and charge the non-resident person on a fair and
-reasonable percentage of the turnover of the business done by the non-resident
-person through or with the resident person in whose name he or she is chargeable
-as aforesaid, and in such case the provisions of this Act relating to the delivery of
-returns or particulars by persons acting on behalf of others shall extend so as to
-require returns or particulars to be furnished by the resident person of the business
-so done by the non-resident person through or with the resident person, in the
-same manner as returns or particulars of income to be charged are to be delivered
-by persons acting for non-resident persons:
-Provided that the amount of the percentage shall in such case be
-determined having regard to the nature of the business.
-(3) Nothing in this Act shall render a non-resident person chargeable
-in the name of a broker or general commission agent, or other agent when such
-broker, general commission agent or agent is not an authorised person carrying on
-the regular agency of the non-resident person or a person chargeable as if he or
-she were an agent in pursuance of subsections (1) and (2) of this section, in
-respect of gains or profits arising from sales or transactions carried out through
-such a broker or agent.
-(4) The fact that a non-resident person executes sales or carries out
-transactions with another non-resident person in circumstances which would
-make him or her chargeable in pursuance of subsections (1) and (2) of this section
-in the name of a resident person shall not of itself make him or her chargeable in
-respect of gains or profits arising from those sales or transactions.
-26 Cap 20.22 Income Tax Act Laws of Saint Christopher
-(5) Where a non-resident person is chargeable to tax in the name of
-any attorney, factor, agent, receiver, branch, or manager, in respect of any gains
-or profits arising from the sale of goods or produce manufactured or produced out
-of the State by the non-resident person, the person in whose name the non￾resident person is so chargeable may, if he or she thinks fit, apply to the
-Comptroller to have the assessment to tax in respect of those gains or profits made
-or amended on the basis of the profits which might reasonably be expected to
-have been earned by a merchant or, where the goods are retailed by or on behalf
-of the manufacturer or producer, by a retailer of the goods sold, who had bought
-from the manufacturer or producer direct, and, on proof to the satisfaction of the
-Comptroller of the amount of the profits on the basis aforesaid, the assessment
-shall be made or amended accordingly.
+Insurance and Shipping Companies.
+14.
+(1) Notwithstanding anything to the contrary contained in this Act, it is hereby
+provided that—
+(a) in the case of an insurance company (other than a life insurance
+company) where the gains or profits accrue in part outside the State,
+the gains or profits on which tax is payable shall be ascertained by
+taking the gross premiums and interest and other income received or
+receivable in the State (less any premiums returned to the insured and
+premiums paid on re-insurances); and deducting from the balance so
+arrived at a reserve for unexpired risks at the percentage adopted by
+the company in relation to its operations as a whole for such risks at
+the end of the basic year and adding thereto a reserve similarly
+calculated for unexpired risks outstanding at the commencement of the
+basic year, and from the net amount so arrived at deducting the actual
+losses (less the amount recovered in respect thereof under re­
+insurance), the agency expenses in the State and a fair proportion of
+the expenses of the head office of the company;
+(b) in the case of a life insurance company, whether mutual or proprietary,
+the gains or profits on which tax is payable shall be the investment
+income less the management expenses (including commission):
+Provided that where such a company received premiums outside the State, the
+gains or profits shall be the same proportion of the total investment
+income of the company as the premiums received in the State bore to
+the total premiums received after deducting from the amount so
+arrived at the agency expenses in the State and a fair proportion of the
+expenses of the head office of the company;
+(c) in the case of a ship owner, the gains or profits of his or her business
+as ship owner shall, if he or she produces or causes to be produced to
+the Commissioners the certificate mentioned in subsection (2) be taken
+to be a sum bearing the same ratio to the sums payable in respect of
+fares or freight for passengers, goods, or mails shipped in the State as
+
+his or her total profits for the relevant accounting period shown by that
+certificate bear to the gross earnings for that period.
+(2) The certificate referred to in subsection (1)(c) shall be a certificate by the
+Taxing Authority of the place in which the principal place of business of the ship
+owner is situated and shall state—
+(a) that the ship owner has furnished to the satisfaction of that Authority
+an account of the whole of his or her business; and
+(b) the ratio of the gains or profits for the relevant accounting period as
+computed according to the Income Tax Law of that place (after
+deducting interest on any money borrowed and employed in acquiring
+the gains and profits) to the gross earnings of the ship owner’s fleet or
+vessel for that period.
+(3) If the gains or profits of a ship owner have, for the purpose of assessment
+in the State under this Act, been computed on any basis other than the ratio of the
+gains or profits shown by a certificate as provided in subsection (2) and an
+assessment has been made accordingly, the ship owner shall, upon production of such
+a certificate at any time within two years from the end of the year of assessment be
+entitled to such adjustment as may be necessary to give effect to the said certificate
+and to have any tax paid in excess refunded.
+(4) In subsections (1)(c), (2) and (3), the expression “ship owner” means an
+owner or charterer of ships whose principal place of business is situated outside the
+State, but in a part of the Commonwealth.

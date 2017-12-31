@@ -1,7 +1,7 @@
-73. Recovery by levy on goods.
-Where tax is in arrear the Collector may, and the Provost Marshal,
-immediately on receipt of a warrant, shall proceed to levy upon the goods,
-chattels and lands of the persons against whom the warrant is directed and to sell
-in the manner provided in section 75 of this Act so much of the same as may be
-required to satisfy the several sums due on account of the tax from the persons
-against whom the warrant is directed.
+Penalty for non-payment of tax.
+73.
+When any tax becomes in arrear a fine in the sum of five per centum shall be
+added thereto and failing payment within one month of the date of notice of such fine,
+ten per centum per annum from the due date of payment to the actual date of payment
+shall be added thereto, and the provisions of this Act, relating to the collection and
+recovery of tax shall apply to the collection and recovery of such sum.

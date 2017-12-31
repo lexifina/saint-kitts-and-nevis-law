@@ -1,7 +1,10 @@
-72. Penalty for non-payment of tax.
-When any tax becomes in arrear a fine in the sum of five per centum shall
-be added thereto and failing payment within one month of the date of notice of
-such fine, ten per centum per annum from the due date of payment to the actual
-date of payment shall be added thereto, and the provisions of this Act, relating to
-the collection and recovery of tax shall apply to the collection and recovery of
-such sum.
+Tax in arrear.
+72.
+Where the whole tax or an instalment is not paid on or before the prescribed
+date or dates then such tax shall be deemed to be in arrear and it shall be lawful for
+the Collector, in his or her official name, to sue for and recover the tax or such
+portion thereof as a civil debt in a court of competent jurisdiction or to issue a warrant
+under his or her hand directed to the Provost Marshal of the State setting out in the
+same or in a schedule thereto the several sums due on account of the tax from the
+persons against whom the warrant is directed.
+(Amended by Act 5 of 1972)

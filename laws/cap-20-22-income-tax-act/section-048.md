@@ -1,10 +1,9 @@
-48. Power of Comptroller to require accounts and returns.
-The Comptroller may by notice in writing require any person or the agent
-or attorney of any person or the secretary, attorney, manager, agent, or other
-44 Cap 20.22 Income Tax Act Laws of Saint Christopher
-principal officer of any company to furnish him or her within the prescribed time
-with
-(a) a return of income; and
-(b) such accounts (including a balance sheet at the terminal
-date of such accounts) and particulars as may seem
-necessary to the Comptroller for the purposes of this Act.
+Official information and official secrecy.
+48.
+The Comptroller may require any officer in the employment of the
+Government or any municipality or other public body to supply such particulars as
+may be required for the purposes of this Act and which may be in the possession of
+such officer:
+Provided that no such officer shall by virtue of this section be obliged to
+disclose any particulars as to which he or she is under any statutory obligation to
+observe secrecy.
