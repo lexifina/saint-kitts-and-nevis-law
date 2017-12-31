@@ -1,20 +1,14 @@
+Property earmarked as terrorist property.
 56.
-Tracing of property.
-(1)
-Where property that is obtained through terrorism, (in this subsection called
-the original property), is or has been earmarked as terrorist property, the property that
-represents the original property shall also be earmarked as terrorist property.
- (2)
-If a person enters into a transaction by which
-(a)
-he or she disposes of earmarked property, whether original property
-or property which, by virtue of subsection (1), represents the original
-property;
-(b)
-he or she obtains other property in place of it;
-the other property that is obtained represents the original property.
-(3)
-If a person disposes of earmarked property which represents the original
-property, the property disposed represents the original property, the property disposed of
-may be followed into the hands of the person who obtains the property, and the property
-shall continue to represent the original property.
+(1) For the purposes of this Part, property obtained through terrorism is
+earmarked as terrorist property.
+
+(2) Where property that is obtained through terrorism is disposed of it is
+earmarked as terrorist property only if it is held by a person into whose hands it may
+be followed.
+
+(3) Earmarked property may be followed into the hands of a person who
+obtained it on disposal—
+(a) by the person who obtained the property through terrorism; or
+(b) by a person into whose hands it may, by virtue of this subsection, be
+followed.

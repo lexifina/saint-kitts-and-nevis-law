@@ -1,30 +1,12 @@
+Duration of designation.
 62.
-Police powers in relation to a cordoned area.
-(1)
-A police officer may
-(a)
-order a person in a cordoned area to leave it immediately;
-(b)
-order a person immediately to leave premises which are wholly or
-partly in or adjacent to a cordoned area;
-(c)
-order the driver or person in charge of a vehicle in a cordoned area to
-move it from the cordoned area immediately;
-(d)
-arrange for the movement of the vehicle from a cordoned area;
-(e)
-arrange for the movement of the vehicle within a cordoned area;
-(f)
-prohibit or restrict access to a cordoned area by pedestrians or
-vehicles.
-(2)
-A person who refuses or fails to comply with an order, prohibition, or
-restriction imposed by virtue of subsection (1) commits an offence, except that it shall be a
-defence for the accused person to prove that he or she had reasonable excuse for his or her
-failure.
-(3)
-A person who is convicted of an offence under subsection (2) is liable, on
-summary conviction, to imprisonment for a term not exceeding six months or to a fine of
-four thousand dollars or both.
+(1) Subject to subsection (2), a designation made under section 61 shall have
+effect during the period beginning at the time when it is made and ending at a time
+specified in the designation, except that the time specified in the designation shall not
+exceed fourteen days.
 
-Search Warrants
+(2) The period during which a designation shall have effect may be extended,
+in writing, and it shall be specified in the extension the additional period during
+which the designation shall have effect, except that the designation shall not have
+effect after the end of a period of twenty eight days beginning with the day on which
+it was made.

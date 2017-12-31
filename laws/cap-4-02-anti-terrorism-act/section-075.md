@@ -1,28 +1,28 @@
+Grant of search warrant under section 74.
 75.
-An order for access to customer information.
-(1)
-A police officer may, for the purpose of a terrorist investigation, apply to the
-High Court for an order requiring a specified relevant business to provide to the police
-officer, named in the order, customer information relating to a customer specified in the
-order.
-(2)
-The High Court may grant the order referred to in subsection (1) if it is
-satisfied that
-(a)
-the order is sought for the purpose of a terrorist investigation;
-(b)
-the tracing of terrorist property is desirable for the purposes of the
-investigation; and
-(c)
-the order will enhance the effectiveness of the investigation.
-(3)
-The information shall be provided
-(a)
-in such manner and within such time as the police officer may
-specify; and
-(b)
-notwithstanding any restriction on the disclosure of information
-imposed by any legislation or otherwise.
-(4)
-Provision may be made by regulations made under this Act respecting the
-procedure to be followed in making an application under this section.
+(1) A court may grant a search warrant under section 74 if the court is satisfied
+that an order made under section 44 in relation to material on the premises specified
+in the application has not been complied with.
+
+(2) The court may also grant a search warrant under section 74 if the court is
+satisfied that there are reasonable grounds to believe that—
+(a) there is material on premises specified in the application which
+consists of or includes excluded material or special procedure material
+but does not include items subject to legal privilege; and
+(b) the conditions specified in subsection (3) are satisfied.
+
+(3) The conditions referred to in subsection (2)(b) are that—
+(a) the warrant is sought for the purposes of terrorist investigation, and the
+material is likely to be of substantial value, whether by itself or
+together with other material, to a terrorist investigation;
+(b) it is not appropriate to make an order under section 73 in relation to
+the material because—
+ (i) it is not practicable to communicate with any person entitled to
+produce the material;
+ (ii) it is not practicable to communicate with any person entitled to
+grant access to the material or entitled to grant entry to the
+premises on which the material is situated; or
+
+ (iii) a terrorist investigation may be seriously prejudiced unless a
+police officer can secure immediate access to the material.
+Access to Financial Information

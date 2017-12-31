@@ -1,17 +1,13 @@
+Failure to comply with sections 91, 92, 93, 94 and 95.
 98.
-Identification of detained person.
-(1)
-Subject to subsection (2), an authorised person may take any steps which are
-reasonably necessary for photographing, measuring and identifying a person detained
-under this Act.
-(2)
-Subsection (1) does not confer any power on an authorised officer to take
-(a)
-fingerprints, non-intimate samples or intimate samples; or
-(b)
-relevant physical data or samples as provided in the Police Act, Cap.
-19.07.
-(3)
-For the purposes of this section, “authorised person” means a police officer,
-a prison officer, a person authorised by the Minister and, in the case of a person detained
-under section 90, an immigration officer, a police officer and a customs officer.
+A person who—
+(a) wilfully fails or refuses to comply with a duty imposed under or by
+virtue of the provisions of section 91, 92, 93, 94, or 95;
+(b) wilfully contravenes a prohibition imposed by virtue of the provisions
+of section 91, 92, 93, 94, or 95;
+(c) wilfully obstructs, or seeks to frustrate, a search or examination
+required by virtue of the provisions of section 91, 92, 93, 94, or 95,
+commits an offence and shall be liable, on summary conviction, to imprisonment for
+a term not exceeding six months or a fine not exceeding seven thousand dollars or
+both.
+Detention and Treatment of Detainees

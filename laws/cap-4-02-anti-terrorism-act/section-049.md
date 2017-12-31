@@ -1,19 +1,14 @@
+Exemption from liability.
 49.
-Registration of freezing orders.
-(1)
-A copy of a freezing order that affects registered land in Saint Christopher
-and Nevis shall be registered with the Registrar of Titles who shall record the particulars of
-the order in the Register Book of Titles and make a notation thereof on the Certificate of
-Title.
-(2)
-A freezing order is of no effect with respect to registered land unless it is
-registered.
-(3)
-Where particulars of a freezing order are registered as required by this
-section, a person who subsequently deals with the property concerned shall, for the
-purposes of section 42, be deemed to have notice of the order at the time of the dealing.
-(4)
-The registration of a freezing order under this section shall be exempt from
-the payment of fees under the Title By Registration Act, Cap. 10.19 and stamp duty under
-the Stamps Act, Cap. 20.40.
-[Amended by Act 28/2005]
+(1) Where the court makes an order for the administration of frozen funds the
+person charged with the administration of the funds is not liable for—
+(a) any damage or loss of the funds;
+(b) the cost of proceedings taken to establish a claim to the funds or to an
+interest therein;
+unless the court in which the claim is made is of the opinion that the person is guilty
+of negligence in respect of the taking of custody, administration and control of the
+funds.
+
+(2) Subsection (1) does not derogate from the criminal culpability of any
+person charged with the administration of funds referred to in that subsection.
+(Amended by Act 28 of 2005)

@@ -1,20 +1,15 @@
-100.
-Rights of a detained person.
-(1)
-Subject to section 102, a person who is detained under section 83 or 90 at a
-police station shall be entitled, if he or she so requests, to have one of the persons specified
-in subsection (2) informed, as soon as is reasonably practicable, that he or she is being
-detained at the police station.
-(2)
-The persons referred to in subsection (1) are the following:
-(a)
-a friend of the detained person;
-(b)
-a relative; or
-(c)
-a person who is known to the detained person or who is likely to take
-an interest in his or her welfare.
-(3)
-Where a person is transferred from one police station to another, he or she
-shall be entitled to exercise the right conferred on him or her by this section in respect of
-the police station to which he or she is transferred.
+Identification of detained person.
+100. (1) Subject to subsection (2), an authorised person may take any steps which
+are reasonably necessary for photographing, measuring and identifying a person
+detained under this Act.
+
+(2) Subsection (1) does not confer any power on an authorised officer to
+take—
+(a) fingerprints, non-intimate samples or intimate samples; or
+(b) relevant physical data or samples as provided in the Police Act, Cap.
+19.07.
+
+(3) For the purposes of this section, “authorised person” means a police
+officer, a prison officer, a person authorised by the Minister and, in the case of a
+person detained under section 92, an immigration officer, a police officer and a
+customs officer.

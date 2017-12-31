@@ -1,21 +1,37 @@
+Searching premises in a cordoned area.
 66.
-Prevention etc. of electronic crimes.
-(1)
-The Chief of Police shall, after consultation with the Minister responsible for
-National Security and the Attorney-General, take appropriate action to develop a National
-Network of Electronic Crime Task Force for the purpose of preventing, detecting, and
+(1) Subject to subsection (2), a police officer of at least the rank of
+superintendent may, by a written authority signed by him or her, authorise a search of
+specified premises which are wholly or partly within a cordoned area.
 
-investigating various forms of electronic crimes, including potential terrorist attacks
-against critical infrastructure and financial payment systems.
-(2)
-For the purposes of subsection (1), the Electronic Crimes Task Force may, in
-accordance with regulations made in that behalf under this Act, intercept wire, oral, or
-electronic communications relating to terrorism.
-(3)
-For the purpose of enabling the law enforcement officers to investigate
-terrorist offences efficiently, a wiretap authorisation referred to in subsection (2) shall be
-valid for a period of one year.
-(4)
-Notwithstanding subsections (2) and (3), the use of electronic surveillance
-against any criminal organization or group shall be subject to the approval of the High
-Court.
+(2) A police officer below the rank referred to in subsection (1) may give an
+authorisation under this section if he or she considers it necessary by reason of
+urgency.
+
+(3) An authorisation given under this section shall authorise any police
+officer—
+(a) to enter the premises specified in the authorisation;
+(b) to search the premises and any person found on the premises; and
+(c) to seize and retain any relevant material, within the meaning of section
+64, which is found as a result of the search carried out under paragraph
+(b).
+
+(4) The powers conferred by subsection (3)(a) and (b) may be exercised on
+one or more occasions, and at any time during the period when the designation of the
+cordoned area under this Act is still in force.
+
+(5) An authorisation given under this section shall not authorise—
+(a) the seizure and retention of items which are subject to legal privilege;
+(b) a police officer to require a person to remove any clothing in public
+except for headgear, footwear, an outer coat, a jacket, or gloves.
+
+(6) An authorisation required to be given under this section shall not be given
+unless the officer giving it has reasonable grounds for believing that there is material
+to be found on the premises which is likely to be of substantial value, whether by
+itself or together with other material, to a terrorist investigation.
+
+(7) A person who wilfully obstructs a search required to be carried out under
+this section commits an offence, and is liable, on summary conviction, to
+imprisonment for a term not exceeding six months or a fine not exceeding five
+thousand dollars, or both.
+Interception of Communications and Collection of Information

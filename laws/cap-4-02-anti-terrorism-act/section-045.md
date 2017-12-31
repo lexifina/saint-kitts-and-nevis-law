@@ -1,8 +1,7 @@
+Application of forfeited cash.
 45.
-Seizure of instrumentalities.
-The provisions of sections 38 to 44 in relation to the seizure, detention of and
-disposal of terrorist cash shall apply equally to instrumentalities used in or intended for use
-in the commission of an offence under this Act.
-
-[Inserted in as section 42A by Act 13/2009]
-Freezing Orders
+Cash that is forfeited under the provisions of this Part, and any accrued interest
+on it, shall be paid into Consolidated Fund after—
+(a) a period of seven days, if an appeal is not made under section 44; or
+(b) the appeal is determined or otherwise disposed of, in case of an appeal
+made under section 44.

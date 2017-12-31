@@ -1,22 +1,48 @@
+Offence of unauthorised disclosure of information.
 83.
-Arrest without warrant.
-(1)
-A police officer may, without a warrant, arrest a person whom he or she
-reasonably suspects to be a terrorist.
-(2)
-Where a person is arrested under this section the provisions of sections 97,
-98, 99, 100, 101, 102, 103, 104, 105, 106 and 107 shall apply.
-(3)
-Subject to subsection (4), a person detained by virtue of the provisions of
-this section shall, unless detained under some other power, be released not later than forty
-eight hours beginning
-(a)
-with the time of his or her arrest under this section;
-(b)
-if he or she was being detained under section 90 when he or she was
-arrested under this section, with the time when his or her examination
-under that section began.
-(4)
-If on a review of a person’s detention under sections 104, 105, 106 and 107,
-the police officer does not authorise continued detention, the person shall, unless detained
-under some other power, be released.
+(1) A person who knows or has reasonable cause to suspect that a police
+officer is conducting or proposes to conduct a terrorist investigation commits an
+offence if the person—
+(a) discloses to another person anything which is likely to prejudice the
+investigation; or
+(b) interferes with material which is likely to be relevant to the
+investigation.
+
+(2) A person who knows or has reasonable cause to suspect that a disclosure
+of information has been or will be made under section 17, 18, or 20 commits an
+offence if the person—
+(a) discloses to another person anything which is likely to prejudice an
+investigation resulting from the disclosure under that section; or
+(b) interferes with material which is likely to be relevant to an
+investigation resulting from the disclosure under that section.
+
+(3) It shall be a defence for a person charged with an offence under subsection
+(1) or (2) to prove that—
+(a) he or she did not know and had no reasonable cause to suspect that the
+disclosure or interference was likely to affect a terrorist investigation;
+or
+(b) he or she had reasonable excuse for the disclosure or interference.
+
+(4) Subsections (1) and (2) shall not apply to a disclosure made by a
+professional legal adviser—
+(a) to his or her client or to his or her client’s representative in connection
+with the provision of legal advice by the adviser to the client and not
+with a view to furthering a criminal purpose; or
+(b) to any person for the purpose of actual or contemplated legal
+proceedings and not with a view to furthering a criminal purpose.
+
+(5) A person who is convicted of an offence under this section shall be
+liable—
+(a) on summary conviction, to imprisonment for a term not exceeding two
+years or a fine not exceeding seventy-five thousand dollars;
+(b) on conviction on indictment, to imprisonment for a term not exceeding
+five years or a fine not exceeding one hundred thousand dollars or
+both.
+(Amended by Acts 13 of 2009 and 38 of 2011)
+
+(6) For the purposes of this section—
+(a) a reference to conducting a terrorist investigation includes a reference
+to taking part in the conduct of, or assisting, a terrorist investigation;
+(b) a person interferes with a material if he or she falsifies it, conceals it,
+destroys or disposes of it, or he or she causes or permits another
+person to do any of those things.

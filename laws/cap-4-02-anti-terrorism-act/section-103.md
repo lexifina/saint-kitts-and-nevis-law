@@ -1,15 +1,7 @@
-103.
-Directions in relation to the exercise of the rights conferred by section 100.
-(1)
-Subject to subsection (2), a police officer of at least the rank of
-Superintendent may give a direction to the effect that a detained person who wishes to
-exercise the right conferred by section 101 may consult a solicitor only in the presence and
-hearing of a police officer designated by the Chief of Police for that purpose.
-(2)
-A direction referred to in subsection (1) may only be given if the police
-officer has reasonable grounds to believe that, unless the direction is given, the exercise of
-the right by the detained person may have any of the consequences specified in section
-102.(4) or section 102.(5)(c).
-(3)
-A direction given under subsection (1) shall cease to have effect when the
-reason for giving it ceases to subsist.
+Right to a solicitor.
+103. (1) Subject to sections 104 and 105, a person who is detained under section 85
+or 92 at a police station shall be entitled, if he or she so requests, to consult a
+solicitor, as soon as reasonably practicable, privately and at any time.
+
+(2) Where a request is made under subsection (1), the request and the time at
+which it was made shall be recorded.

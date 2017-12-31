@@ -1,17 +1,22 @@
-109.
-Counter terrorism convention to be used as basis for extradition.
-(1)
-Where Saint Christopher and Nevis becomes a party to a counter terrorism
-convention and there is in force an extradition arrangement between the Government of
-Saint Christopher and Nevis and another State which is a party to that counter terrorism
-convention, the extradition arrangement shall be deemed, for the purposes of the
-Extradition Act, Cap. 4.08 to include provision for extradition in respect of offences falling
-within the scope of the counter terrorism convention.
-(2)
-Where Saint Christopher and Nevis becomes a party to a counter terrorism
-convention and there is no extradition arrangement between the Government of Saint
-Christopher and Nevis and another State which is a party to that counter terrorism
-convention, the Minister may, by Order, treat the counter terrorism convention, for the
-purposes of the Extradition Act, as an extradition arrangement between the Government of
-Saint Christopher and Nevis and that State, providing for extradition in respect of offences
-falling within the scope of the counter terrorism convention.
+Representations.
+109. (1) A police officer referred to in section 106(1) shall, before determining
+whether to authorise a person’s continued detention, give the detained person, or a
+solicitor representing the detained person who is available at the time of the review,
+an opportunity to make representations about the detention.
+
+(2) The representations referred to in subsection (1) may be made orally or in
+writing.
+
+(3) The police officer may refuse to hear oral representations from the
+detained person if the officer considers that the person is unfit to make
+representations because of his or her condition or behaviour.
+
+(4) Where the police officer authorises continued detention the officer shall
+inform the detained person—
+(a) of any of his or her rights under sections 102 and 103 which he or she
+has not yet exercised; and
+(b) if the exercise of any of his or her rights under section 102 or 103 is
+being delayed in accordance with the provisions of section 104, of the
+fact that it is being so delayed.
+PART VIII
+*MISCELLANEOUS PROVISIONS

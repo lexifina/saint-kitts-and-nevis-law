@@ -1,8 +1,5 @@
-113.
-Regulations.
-(1)
-The Minister may generally make regulations to give effect to the provisions
-of this Act, and without prejudice to the generality of the foregoing, the Minister may, in
-particular, make regulations providing for the contents of freezing orders and related
-matters.
-[Amended by Act 33/3009]
+Offences under this Act not to be of a political character.
+113. Notwithstanding anything contained in the Extradition Act, an offence under
+this Act shall, for the purposes of the Extradition Act, Cap. 4.08, be deemed not to be
+an offence of a political character or an offence connected with a political offence or
+an offence inspired by political motives.

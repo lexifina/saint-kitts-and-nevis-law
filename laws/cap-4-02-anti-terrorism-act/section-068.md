@@ -1,37 +1,43 @@
+Investigation of terrorist offences.
 68.
-An order for production and access to material.
-(1)
-A police officer may, for the purpose of a terrorist investigation, apply to a
-court for an order requiring a specified person
-(a)
-to produce to the police officer, within a specified period, for seizure
-and retention any material which he or she has in his or her
-possession, custody or power and to which the application relates;
-(b)
-to give the police officer access to any material referred to in
-paragraph (a), within a specified period;
-(c)
-to state, to the best of his or her knowledge and belief, the location of
-material to which the application relates if it is not in, and it will not
-come into, his or her possession, custody or power within the period
-specified under paragraph (a) or (b).
-(2)
-An application for an order under this section shall relate to a particular
-material or a material of a particular description, which consists of or includes excluded
-material or special procedure material.
-(3)
-For the purposes of this section,
-(a)
-an order may specify a person only if it appears to the court that the
-person may be having in his or her possession, custody or power any
-of the material to which the application relates; and
-(b)
-a period specified in the order shall be the period of seven days
-beginning with the date of the order unless it appears to the court that
-a different period would be appropriate in the particular
-circumstances of the application.
-(4)
-Where the court makes an order under subsection (1)(b) in relation to a
-material on any premises, the court may, on the application of the police officer, order any
-person who appears to the court to be entitled to grant entry to the premises to allow the
-police officer to enter the premises to obtain access to the material.
+(1) Where a police officer is of the opinion that there is a person with
+information relevant to an on going investigation of a terrorist offence he or she may,
+with the approval of the Attorney-General, apply to the court, in chambers, to
+summon that person to appear before a judge and give the information.
+
+(2) A police officer may, for the purpose of investigating a terrorist offence
+and with the consent of the Attorney-General, apply ex parte to the High Court for an
+order to gather information.
+
+(3) A judge to whom an application is made under this section may grant the
+relevant order if he or she is satisfied that the approval or consent of the Attorney-
+General has been obtained under subsection (1) or (2), as the case may be, and—
+(a) that there are reasonable grounds to believe that—
+ (i) an offence under this Act has been committed; and
+ (ii) information concerning the offence, or information that may
+reveal the whereabouts of a person suspected of having
+committed the offence, is likely to be obtained as a result of the
+order; or
+(b) that—
+ (i) there are reasonable grounds to believe that an offence under this
+Act will be committed;
+ (ii) there are reasonable grounds to believe that a person has direct
+and material information that relates to an offence referred to in
+sub-paragraph (i), or that may reveal the whereabouts of a person
+who the police officer suspects will commit the offence referred
+to in this paragraph;
+ (iii) reasonable attempts have been made to obtain the information
+referred to in sub-paragraph (ii) from the person referred to in that
+sub-paragraph.
+
+(4) An order made under subsection (3) may—
+(a) order the examination, on oath or not, of a person named in the order;
+(b) order the person to attend at a place named in the order;
+(c) order the person to bring to the examination any document or thing in
+his or her possession or control, and produce it to the court;
+(d) include any other terms and conditions as the judge sees fit, including
+terms and conditions for the protection of the interests of the person
+named in the order and of third parties or for the protection of any on
+going investigation.
+
+Production of, and Access to, Certain Materials
