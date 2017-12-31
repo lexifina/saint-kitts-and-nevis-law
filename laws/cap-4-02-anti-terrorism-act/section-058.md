@@ -1,5 +1,7 @@
+Mixing of property.
 58.
-Property consisting of profits.
-Where a person who has property earmarked as terrorist property obtains other
-property consisting of profits accruing in respect of the earmarked property, that other
-property shall be treated as representing the property obtained through terrorism.
+For the purposes of this Part, if a person’s property which is earmarked as
+terrorist property is mixed with other property, whether the person’s property or
+another person’s property, the portion of the mixed property that is attributable to the
+property earmarked as terrorist property shall represent the property obtained through
+terrorism.

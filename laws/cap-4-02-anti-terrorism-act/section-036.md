@@ -1,44 +1,12 @@
+Seizure of property subject to a restraint order.
 36.
-Forfeiture order in relation to offences under sections 12, 13, 14 and 15.
-(1)
-A court by or before which a person is convicted of an offence under section
-12, 13, 14, or 15 may grant a forfeiture order in accordance with the provisions of this
-section.
-(2)
-Where a person is convicted of an offence under section 12.(1) or (2), or 13,
-the court may order the forfeiture of any property which,
-(a)
-at the time of the offence, he or she had in his or her possession or
-under his or her control; and
-(b)
-at that time, he or she intended should be used, or had reasonable
-cause to suspect that it might be used, for terrorist purposes.
-(3)
-Where a person is convicted of an offence under section 12. (3), the court
-may order the forfeiture of any property which,
-(a)
-at the time of the offence, he or she had in his or her possession or
-under his or her control; and
-(b)
-at that time, he or she knew or had reasonable cause to suspect that it
-would or might be used, for terrorist purposes.
-(4)
-Where a person is convicted of an offence under section 14, the court may
-order the forfeiture of any property
-(a)
-to which the arrangement in question related; and
-(b)
-to which at the time of the offence, he or she knew or had reasonable
-cause to suspect that it would or might be used, for terrorist purposes.
-(5)
-Where a person is convicted of an offence under section 15, the court may
-order the forfeiture of any property to which the arrangement in question related.
-(6)
-Where a person is convicted of an offence under section 12, 13, 14, or 15 the
-court may order the forfeiture of any property to which, wholly or partly, and directly or
-indirectly, is received by any person as a payment or other reward in connection with the
-offence.
-(7)
-Where a person, other than the convicted person, claims to be the owner of
-or otherwise interested in anything which can be forfeited under this section, the court
-shall give him or her an opportunity to be heard before making the order.
+(1) A police officer shall seize without delay any property which is subject to
+a restraint order for the purpose of preventing the property from being removed from
+Saint Christopher and Nevis.
+(Substituted by Act 3 of 2012)
+
+(2) Property seized under this section shall be dealt with in accordance with
+the directions of the High Court.
+Forfeiture Orders
+Forfeiture order in relation to offences under sections 12, 13, 14 and 15 or Part IV of
+this Act.

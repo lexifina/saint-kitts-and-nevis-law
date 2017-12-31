@@ -1,18 +1,19 @@
+Arrest without warrant.
 85.
-Search of persons.
-(1)
-A police officer may stop and search a person whom he or she reasonably
-suspects to be a terrorist to discover whether he or she has in his or her possession
-anything which may constitute evidence that he or she is a terrorist.
-(2)
-A police officer may search a person arrested under section 83 to discover
-whether he or she has in his or her possession anything which may constitute evidence that
-he or she is a terrorist.
+(1) A police officer may, without a warrant, arrest a person whom he or she
+reasonably suspects to be a terrorist.
 
-(3)
-A search of a person under this section shall be carried out by someone of
-the same sex.
-(4)
-A police officer may seize and retain anything which he or she discovers in
-the course of a search of a person under subsection (1) or (2) and which he or she
-reasonably suspects may constitute evidence that the person is a terrorist.
+(2) Where a person is arrested under this section the provisions of sections 99,
+100, 101, 102, 103, 104, 105, 106, 107, 108 and 109 shall apply.
+
+(3) Subject to subsection (4), a person detained by virtue of the provisions of
+this section shall, unless detained under some other power, be released not later than
+forty eight hours beginning—
+(a) with the time of his or her arrest under this section;
+(b) if he or she was being detained under section 92 when he or she was
+arrested under this section, with the time when his or her examination
+under that section began.
+
+(4) If on a review of a person’s detention under sections 106, 107, 108 and
+109, the police officer does not authorise continued detention, the person shall, unless
+detained under some other power, be released.

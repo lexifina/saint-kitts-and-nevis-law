@@ -1,17 +1,12 @@
+Undertakings by Crown.
 48.
-Exemption from liability.
-(1)
-Where the court makes an order for the administration of frozen funds the
-person charged with the administration of the funds is not liable for
+(1) Before making an order under section 47, the Court may require the Crown
+to give such undertakings as the Court considers appropriate with respect to the
+payment of damages or costs, or both, in relation to the making and execution of the
+order.
 
-(a)
-any damage or loss of the funds;
-(b)
-the cost of proceedings taken to establish a claim to the funds or to an
-interest therein;
-unless the court in which the claim is made is of the opinion that the person is guilty of
-negligence in respect of the taking of custody, administration and control of the funds.
-(2)
-Subsection (1) does not derogate from the criminal culpability of any person
-charged with the administration of funds referred to in that subsection.
-[Amended by Act 28/2005]
+(2) For the purposes of this section, the Director of Public Prosecutions may,
+after consultation with the Attorney-General, on behalf of the Crown, give to the
+court such undertakings with respect to the payment of damages or costs, or both, as
+are required by the court.
+(Amended by Act 28 of 2005)

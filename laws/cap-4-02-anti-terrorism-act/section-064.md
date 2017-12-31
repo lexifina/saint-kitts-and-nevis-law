@@ -1,26 +1,29 @@
+Searches.
 64.
-Grant of warrant on other grounds.
-(1)
-This section shall apply where an application is made under section 59 and
-the
-(a)
-application for the warrant is made by a police officer of at least the
-rank of inspector;
-(b)
-application for the warrant does not relate to residential premises;
-(c)
-court to which the application for the warrant is made is not satisfied
-of the matter referred to in section 63.(4)(c).
-(2)
-The Court may grant the warrant if it is satisfied of the matters referred to in
-section 63.(4)(a) and (b).
+(1) A police officer may, for the purpose of a terrorist investigation, apply to a
+court for the issue of a warrant authorising the police officer—
+(a) to enter the premises specified in the warrant;
+(b) to search the premises and any person found on the premises; and
+(c) to seize and retain any relevant material which is found as a result of
+the search carried out under paragraph (b).
 
-(3)
-Where an application for the issue of a warrant made under section 59 is
-granted under this section, the powers conferred by section 63. 1)(a) and (b) shall be
-exercised within a period of twenty four hours beginning from the time when the warrant
-is issued or granted.
-(4)
-For the purposes of subsection (1), “residential premises” mean any
-premises which the police officer making the application has reasonable grounds to believe
-that they are used wholly or mainly as a dwelling.
+(2) For the purposes of subsection (1)(c), material is relevant if the police
+officer has reasonable grounds to believe that—
+(a) it is likely to be of substantial value, whether by itself or together with
+other material, to a terrorist investigation; and
+(b) it must be seized in order to prevent it from being concealed, lost,
+damaged, altered, or destroyed.
+
+(3) A warrant granted under this section shall not authorise—
+(a) the seizure and retention of items which are subject to legal privilege;
+(b) a police officer to require a person to remove any clothing in public
+except for headgear, footwear, an outer coat, a jacket, or gloves.
+
+(4) Subject to section 65, the court may grant a warrant if it satisfied that—
+(a) the warrant is sought for the purposes of a terrorist investigation;
+(b) there are reasonable grounds for believing that there is material on
+premises specified in the application which is likely to be of
+substantial value, whether by itself or together with other material, to a
+terrorist investigation;
+(c) the issue of a warrant is likely to be necessary in the circumstances of
+the case.

@@ -1,25 +1,12 @@
+Detained cash to be kept on account.
 41.
-Release of detained cash.
-(1)
-This section applies while any cash is detained under this Part.
-(2)
-A Magistrates’ Court may direct the release of the whole or part of the cash
-if the court is satisfied, on an application by a person from whom the cash was seized, that
-the conditions set out in section 39. (4) for the detention of the cash are no longer met in
-relation to the cash to be released.
-(3)
-An authorised officer may, after notifying the Magistrates’ Court under
-whose order cash is being detained, release the whole or part of the cash if the officer is
-satisfied that the detention of the cash to be released is no longer justified.
- (4)
-Notwithstanding subsections (2) and (3), cash shall not be released if
-(a)
-an application for the forfeiture of the cash is made in accordance
-with the provisions of section 39 or an application for the release of
-the cash is made in accordance with the provisions of section 42, until
-proceedings in respect of the application, including proceedings on
-appeal, are concluded;
-(b)
-proceedings, in Saint Christopher and Nevis or elsewhere, are
-commenced against any person for an offence with which the cash is
-connected, until the proceedings are concluded.
+(1) Where cash is detained under this Part for more than forty eight hours, the
+cash shall be deposited and held on an interest-bearing account, and the interest
+accruing on it shall be added to it on its forfeiture or release.
+
+(2) Where cash is seized by virtue of the provisions of section 39(2), the
+authorised officer shall, on paying it into the account, release so much of the cash
+then held in the account as is not attributable to terrorist cash.
+
+(3) Subsection (1) shall not apply where the cash is required as evidence of an
+offence or evidence in proceedings under this Part.

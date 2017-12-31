@@ -1,30 +1,22 @@
+Factors to be taken into account by the court before making an order.
 70.
-Production order in relation to a material etc.
-(1)
-An order made under section 68 may be made in relation to
-(a)
-material consisting of or including excluded or special procedure
-material which is expected to come into existence within a period of
-twenty eight days beginning with the date of the order;
-(b)
-a person whom the court thinks is likely to have any of the material,
-to which the application relates, in his or her possession, custody or
-power.
-(2)
-Where an order made under section 68 is made in compliance with the
-provisions of subsection (1), section 68.(2) shall apply with the following modifications:
-(a)
-the order shall require the specified person to notify a named police
-officer as soon as is reasonably practicable after any material to
-which the application relates comes into his or her possession,
-custody or power;
-(b)
-the reference in section 68.(2)(a) to material which the specified
-person has in his or her possession, custody or power shall be taken
-as reference to the material referred to in paragraph (a) of this
-subsection which comes into his or her possession, custody or power;
-and
-(c)
-the reference in section 68.(2)(c) to the specified period shall be taken
-as reference to the period of twenty eight days beginning with the
-date of the order.
+(1) The court may grant an order under section 69 if it is satisfied that—
+(a) the material to which the application relates consists of or includes
+excluded material or special procedure material;
+(b) it does not include items subject to legal privilege;
+(c) the conditions specified in subsection (2) are satisfied in respect of that
+material.
+
+(2) The conditions referred to in subsection (1) are that—
+(a) the order is sought for the purposes of a terrorist investigation, and
+there are reasonable grounds for believing that the material is likely to
+be of substantial value, whether by itself or together with other
+material, to the terrorist investigation;
+(b) there are reasonable grounds for believing that it is in the public
+interest that the material should be produced or access to it should be
+given having regard—
+
+ (i) to the benefit likely to accrue to the terrorist investigation if the
+material is obtained; and
+ (ii) to the circumstances under which the person concerned has any of
+the material in his or her possession, custody or power.
