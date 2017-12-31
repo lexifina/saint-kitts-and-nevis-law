@@ -1,5 +1,5 @@
-143. Power for Minister to apply to Court.
-If in the case of a company
+Power for Minister to apply to Court.
+143. If in the case of a company—
 (a) the Minister has received a report under section 136; and
 (b) it appears to the Minister that the company’s affairs are being or have
 been conducted in a manner which is unfairly prejudicial to the

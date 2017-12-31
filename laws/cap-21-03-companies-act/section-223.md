@@ -1,51 +1,30 @@
-223. Repeals, amendments and saving.
-(1) The following Acts are repealed:
-(a) the Companies Act (Cap. 335); and
-(b) the International Business Companies Act.
-(2) Every existing company shall register under this Act within eighteen months
-from the day subsection (1) comes into force and the provisions of this Act shall apply to
-such companies accordingly except that no registration fee shall be payable by them for
-their registration under this Act.
-(3) Notwithstanding the provisions of subsection (2) of this section, where any
-existing company, prior to the commencement of this Act, has not complied with
-subsection (2), then the provisions of the repealed Acts shall continue to apply to the
-company until such company complies with subsection (2).
-[Inserted by Act 11/1997]
-(4) Where on the day subsection (1) comes into force an existing company has
-been dissolved pursuant to any of the Acts repealed by that subsection but the winding up
-and liquidation of its affairs have not been completed, the winding up and liquidation shall
-proceed in the same manner and with the same incidents as if this Act had not been
-enacted.
-(5) Any order or permission in respect of any existing company in force or
-effect immediately before the commencement of this Act made under any other Act shall
-be deemed to have been made under the provision of this Act and shall, except to the
-extent that it is inconsistent with the provisions of this Act, continue in force and effect
-until amended, repealed or replaced under this Act.
-(6) The Minister may, by Order, make provision for any other transitional
-matter connected with the coming into force of this Act.
-126 Cap 21.03 Companies Act Laws of Saint Christopher
-(7) The Registrar shall strike off the register of companies the name of an
-existing company which fails to register under this Act as required under subsection (2) of
-this section.
-[Inserted by Act 13/1998]
-(8) Where a name of an existing company is struck off the register in
-accordance with subsection (6) of this section, then the Registrar shall publish in the
-official Gazette a notice to that effect.
-[Inserted by Act 13/1998]
-(9) Where an existing company is struck off the register in accordance with the
-provisions of subsection (6) of this section, then the company shall stand dissolved.
-[Inserted by Act 13/1998]
-(10) The liability, if any, of every director and member of a company which is
-dissolved pursuant to subsection (8) of this section shall continue and be enforceable as if
-the company had not been dissolved.
-[Inserted by Act 13/1998]
-(11) A person who carries on business in the name of a company which was
-struck off pursuant to subsection (6) of this section commits an offence, and is liable, upon
-conviction,
-(a) to a fine not exceeding five thousand four hundred dollars and, in the
-case of an individual, to imprisonment for a term not exceeding two
-years, or both; and
-(b) in the case of a continuing offence, under this section, to an additional
-fine of five hundred and forty dollars for each day on which the
-offence continues.
-[Inserted by Act 13/1998]
+Registrar may strike defunct company off register.
+223. (1) If the Registrar has reason to believe that a company is not carrying on
+business or is not in operation, he or she may send to the company by post a letter
+inquiring whether the company is carrying on business or is in operation.
+(2) If the Registrar receives an answer to the effect that the company is not
+carrying on business or is not in operation, or does not within one month after
+sending the letter receive an answer, he or she may publish in the Gazette, and send to
+the company by post, a notice that at the end of three months from the date of that
+notice the name of the company mentioned in it will, unless reason is shown to the
+contrary, be struck off the register and the company will be dissolved.
+(3) If, where a company is being wound-up in a creditors’ winding-up, the
+Registrar has reason to believe either that no liquidator is acting, or that the affairs of
+the company are fully wound-up, and the returns required to be made by the
+liquidator have not been made for a period of six consecutive months, the Registrar
+shall publish in the Gazette and send to the company or the liquidator (if any) a notice
+similar to that provided for in subsection (2).
+(4) If the Registrar has reason to believe that a company which is being
+wound-up summarily has, for a period of six months failed to comply with subsection
+(4) of section 151, he or she shall publish in the Gazette and send to the company or
+the liquidator (if any) a notice similar to that provided for in subsection (2).
+(5) At the end of the period mentioned in the notice the Registrar may, unless
+reason to the contrary is previously shown by the company or a member, creditor or
+liquidator of the company, strike its name off the register, and shall publish notice of
+this in the Gazette; and on the striking off the company is dissolved, but the liability
+(if any) of every director and member of the company continues and may be enforced
+as if the company had not been dissolved.
+(6) A notice to be sent under this section to a liquidator may be addressed to
+him or her at his or her last known place of business.
+PART XXVIII*
+TAXES AND STAMP DUTIES

@@ -1,7 +1,12 @@
-205. Destruction of old records.
-(1) The Registrar may destroy any records delivered under this Act or the Acts
-repealed by section 223 which have been kept for over thirty years and which were, or
-were comprised in or annexed or attached to, the accounts or annual returns of a company.
-(2) Where a company has been dissolved, whether under this Act or otherwise,
-the Registrar may, at any time after thirty years from the date of the dissolution, destroy
-any records relating to that company in his or her possession or under his or her control.
+Segregation of assets.
+205. Segregated portfolio assets shall—
+(a) only be available and used to meet liabilities to the creditors of the
+segregated portfolio company who are creditors in respect of that
+segregated portfolio, and who shall thereby be entitled to have
+recourse to the segregated portfolio assets attributable to that
+segregated portfolio for such purposes; and
+(b) not be available or used to meet liabilities to the creditors of the
+segregated portfolio company who are not creditors in respect of that
+segregated portfolio, and who accordingly, shall not be entitled to
+have recourse to the segregated portfolio assets attributable to that
+segregated portfolio.

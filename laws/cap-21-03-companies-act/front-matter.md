@@ -1,322 +1,673 @@
-Companies Act Cap 21.03 1
-
-ST CHRISTOPHER AND NEVIS
+ST. CHRISTOPHER AND NEVIS
 CHAPTER 21.03
 COMPANIES ACT
 and Subsidiary Legislation
 Revised Edition
-showing the law as at 31 December 2002
-This is a revised edition of the law, prepared by the Law Revision Commissioner under the
-authority of the Law Revision Act, No. 9 of 1986
-This edition contains a consolidation of the following laws:
-Companies Act
-Act 22 of 1996 in force 2nd April, 1997
- Amended by Act 11 of 1997
- Act 13 of 1998
- Act 16 of 1999
- Act 14 of 2001
-Companies (Standard Tables) Order – Sections 7 and 222 – SRO 17 of 1997
-Companies (Fees) Order – Sections 202 and 222 – SRO 18 of 1997
-Companies (Application of Share Premium) Order – Sections 3, 39 and 222 –
- SRO 19 of 1997
-2 Cap 21.03 Companies Act Laws of Saint Christopher
-Companies (Overseas Branch Register) Order – Sections 49 and 222 –
-SRO 20 of 1997
-Companies (Purchase of Own Shares) Order – Section 60 and 222 –
- SRO 21 of 1997
-Companies (Winding up Provisions) Order – Sections 189 and 222 –
- SRO 22 of 1997
-Financial Services Regulations Order – Sections 222 and 226 – SRO 25 of 1997 –
- Amended by SROs 45 and 47 of 1997
-Financial Service (Fees) Order – Sections 222 and 226 – SRO 26 of 1997
-Financial Service (Business Names) Order – Sections 13, 222 and 226 –
-SRO 27 of 1997 – Amended by SRO 46 of 1997
-Financial Service (Prospectuses) Order – Sections 29 and 222 – SRO 28 of 1997
-Financial Services (Professional Bodies) Order – SRO 29 of 1997
-Companies Act Cap 21.03 3
+showing the law as at 31 December 2017
+This is a revised edition of the law, prepared by the Law Commission under the authority of the
+Law Commission Act, Cap. 1.03.
+This edition contains a consolidation of the following laws—
+Page
+COMPANIES ACT
+3
+Act 22 of 1996 … in force 2nd April 1997
+Amended by:
+Act 11 of 1997
+Act 13 of 1998
+Act 16 of 1999
+Act 14 of 2001
+Act 3 of 2003
+Act 2 of 2004
+Act 24 of 2005
+Act 11 of 2010
+Act 4 of 2011
+Act 11 of 2016
+Amended by:
+S.R.O. 27/2001 and corrected by S.R.O. 15/2016
+COMPANIES (STANDARD TABLES) ORDER – Sections 7 and 240
+129
+Amended by:
+S.R.O. 17/1997
+COMPANIES (FEES) ORDER – Sections 219 and 240
+Amended by:
+S.R.O. 18/1997
+S.R.O. 21 of 2007
+Printed under Authority by
+The Regional Law Revision Centre Inc.
+ANGUILLA
+
+COMPANIES (APPLICATION OF SHARE PREMIUM) ORDER
+– Sections 3, 39 and 240
+Amended by:
+S.R.O. 19/1997
+COMPANIES (OVERSEAS BRANCH REGISTER) ORDER – Sections 49 and 240
+161
+Amended by:
+S.R.O. 20/1997
+COMPANIES (PURCHASE OF OWN SHARES) ORDER – Sections 59 and 240
+162
+Amended by:
+S.R.O. 21/1997
+COMPANIES (WINDING-UP PROVISIONS) ORDER – Sections 189 and 240
+163
+Amended by:
+S.R.O. 22/1997
+FINANCIAL (SERVICES REGULATIONS) ORDER – Sections 240 and 244
+164
+Amended by:
+S.R.O. 25/1997
+S.R.O.s 45 and 47/1997
+FINANCIAL SERVICES (FEES) ORDER – Sections 240 and 244
+209
+Amended by:
+S.R.O. 26/1997
+S.R.O. 1/2014
+FINANCIAL SERVICES (BUSINESS NAMES) ORDER – Sections 13, 240 and 244
+211
+Amended by:
+S.R.O. 27/1997
+S.R.O. 46/1997
+FINANCIAL SERVICES (PROSPECTUSES) ORDER – Sections 29 and 240
+215
+Amended by:
+S.R.O. 28/1997
+FINANCIAL SERVICES (PROFESSIONAL BODIES) ORDER – Sections 240 and 244
+Amended by:
+S.R.O. 29/1997
+COMPANIES (RE-DOMICILIATION) REGULATIONS – Section 227(2)
+S.R.O. 15/2016
+
 CHAPTER 21.03
 COMPANIES ACT
 ARRANGEMENT OF SECTIONS
-PART I – PRELIMINARY ................................................................................................. 11
-1. Short Title ............................................................................................................. 11
-2. Interpretation......................................................................................................... 11
-3. Meaning of “holding company”, “subsidiary” and “wholly-owned
-subsidiary” ............................................................................................................ 14
-PART II – FORMATION OF COMPANIES AND REGISTRATION .............................. 15
-4. Method of formation ............................................................................................. 15
-5. Memorandum of association ................................................................................. 16
-6. Articles of association ........................................................................................... 16
-7. Standard Tables .................................................................................................... 17
-8. Documents to be delivered to the Registrar .......................................................... 17
-9. Registration ........................................................................................................... 18
-10. Effect of memorandum and articles ...................................................................... 18
-11. Alteration of memorandum and articles ................................................................ 19
-12. Copies of memorandum and articles for members ............................................... 19
-PART III – NAMES ........................................................................................................... 19
-13. Requirements as to names ..................................................................................... 19
-14. Change of name .................................................................................................... 20
-15. Power to require change of name .......................................................................... 20
-PART IV – TYPES OF COMPANIES ............................................................................... 20
-16. Public companies and private companies ............................................................. 20
-17. Consequences of certain actions of private company ........................................... 21
-PART V – CORPORATE CAPACITY AND TRANSACTIONS ..................................... 22
-18. Capacity of company ............................................................................................ 22
-19. No implied notice of public records ...................................................................... 22
-20. Form of contracts .................................................................................................. 22
-21. Transactions entered into prior to corporate existence ......................................... 23
-22. Common seal ........................................................................................................ 23
-23. Official seal for use abroad ................................................................................... 23
-24. Official seal for share certificates, etc. .................................................................. 23
-PART VI – MEMBERSHIP ............................................................................................... 24
-25. Definition of “member” ........................................................................................ 24
-26. Membership of holding company ......................................................................... 24
-4 Cap 21.03 Companies Act Laws of Saint Christopher
-27. Company without members ................................................................................. 24
-28. Prohibition of minors and interdicts ..................................................................... 25
-PART VII – PROSPECTUSES .......................................................................................... 25
-29. Prospectuses ......................................................................................................... 25
-30. Compensation for misleading statements in prospectus ....................................... 26
-31. Exemption from liability to pay compensation .................................................... 26
-32. Recovery of compensation ................................................................................... 27
-33. Criminal liability in relation to prospectuses ....................................................... 27
-PART VIII – SHARE CAPITAL ....................................................................................... 27
-34. Nature, transfer and numbering of shares ............................................................ 27
-35. Commissions and discounts barred ...................................................................... 28
-36. Commissions ........................................................................................................ 28
-37. Provision for different amounts to be paid on shares ........................................... 29
-38. Alteration of share capital .................................................................................... 29
-39. Application of share premiums ............................................................................ 30
-40. Power to issue fractions of shares ........................................................................ 30
-PART IX – REGISTER OF MEMBERS AND CERTIFICATES ..................................... 31
-41. Register of members ............................................................................................ 31
-42. Transfer of shares and registration ....................................................................... 32
-43. Certification of transfers ...................................................................................... 32
-44. Location of register .............................................................................................. 33
-45. Inspection of register ............................................................................................ 34
-46. Declaration ........................................................................................................... 34
-47. Rectification of register ........................................................................................ 35
-48. Trusts not to be entered on register ...................................................................... 35
-49. Branch registers .................................................................................................... 35
-50. Share certificates .................................................................................................. 35
-51. Certificates issued to bearer ................................................................................. 37
-52. Deposit of bearer share certificate ........................................................................ 39
-PART X – CLASS RIGHTS .............................................................................................. 40
-53. Variation of class rights ....................................................................................... 40
-54. Shareholders’ right to object to variation ............................................................. 40
-55. Registration of particulars of special rights .......................................................... 41
-PART XI – REDEMPTION AND PURCHASE OF SHARES ......................................... 41
-56. Power to issue redeemable shares ........................................................................ 41
-57. Financial requirements on redemption ................................................................. 43
-58. Power of company to purchase own shares .......................................................... 43
-59. Financial assistance by company for purchase of own shares .............................. 44
-60. Power of the Minister to extend or modify sections 56 to 59 ............................... 45
-Companies Act Cap 21.03 5
-PART XII – REDUCTION OF CAPITAL ......................................................................... 45
-61. Forfeiture of shares ............................................................................................... 45
-62. Special resolution for reduction of share capital ................................................... 45
-63. Application to the Court for order of confirmation ............................................... 46
-64. Court order confirming reduction ......................................................................... 47
-65. Registration of act and minute of reduction .......................................................... 47
-66. Liability of members on reduced shares ............................................................... 48
-67. Penalty for concealing name of creditor, etc. ........................................................ 48
-PART XIII – ADMINISTRATION .................................................................................... 48
-68. Registered office ................................................................................................... 48
-69. Company’s name to be displayed at its registered office ...................................... 49
-70. Company’s name to appear in its correspondence ................................................ 49
-71. Particulars in correspondence ............................................................................... 50
-72. Annual return ........................................................................................................ 50
-73. Service of documents ............................................................................................ 52
-PART XIV – DIRECTORS AND SECRETARY .............................................................. 52
-74. Directors ............................................................................................................... 52
-75. Duties of directors ................................................................................................. 53
-76. Duty of directors to disclose interests ................................................................... 53
-77. Consequences of failure to comply with section 76 .............................................. 53
-78. Indemnity of officers and secretary ...................................................................... 54
-79. Disqualification orders .......................................................................................... 55
-80. Personal responsibility for liabilities where person acts while disqualified.......... 55
-81. Validity of acts of director .................................................................................... 55
-82. Secretary ............................................................................................................... 55
-83. Qualifications of secretary .................................................................................... 56
-84. Register of directors and secretaries ..................................................................... 56
-85. Particulars of directors .......................................................................................... 57
-86. Particulars of secretaries ....................................................................................... 57
-PART XV – MEETINGS.................................................................................................... 58
-87. Participation in meetings ...................................................................................... 58
-88. Annual general meeting ........................................................................................ 58
-89. Minister’s power to call meeting in default .......................................................... 59
-90. Requisition of meetings ........................................................................................ 59
-91. Definition of special resolution ............................................................................. 60
-92. Notice of meetings ................................................................................................ 61
-93. General provisions as to meetings and votes ........................................................ 62
-94. Representation of body corporate at meetings ...................................................... 63
-95. Power of court to order meetings .......................................................................... 63
-6 Cap 21.03 Companies Act Laws of Saint Christopher
-96. Resolutions in writing .......................................................................................... 63
-97. Proxies .................................................................................................................. 64
-98. Demand for poll ................................................................................................... 65
-99. Minutes ................................................................................................................ 65
-100. Inspection of minute books .................................................................................. 66
-101. Filing of resolutions ............................................................................................. 66
-102. Resolution passed at adjourned meeting .............................................................. 67
-PART XVI – ACCOUNTS AND AUDITS ....................................................................... 67
-103. Accounting records .............................................................................................. 67
-104. Register of mortgages and charges ....................................................................... 68
-105. Accounts .............................................................................................................. 68
-106. Copies of accounts ............................................................................................... 69
-107. Delivery of accounts to the Registrar ................................................................... 69
-108. Failure to comply with section 103, 105 or 107 ................................................... 70
-109. Power to make Order as to accounts .................................................................... 70
-110. Appointment and removal of auditors .................................................................. 71
-111. Auditors’ report .................................................................................................... 72
-112. Auditors’ duties and powers ................................................................................. 72
-113. False statements to auditors ................................................................................. 73
-114. Qualification for appointment as auditor .............................................................. 73
-PART XVII – DISTRIBUTIONS ...................................................................................... 74
-115. Restrictions on distributions ................................................................................. 74
-116. Consequences of unlawful distribution ................................................................ 76
-PART XVIII – AMALGAMATION AND ARRANGEMENTS ...................................... 76
-117. Takeover offers .................................................................................................... 76
-118. Right of offeror to buy out minority shareholders ................................................ 77
-119. Effect of notice under section 118 ........................................................................ 78
-120. Right of minority shareholder to be bought out by offeror .................................. 79
-121. Effect of requirement under section 120 .............................................................. 80
-122. Applications to the Court ..................................................................................... 81
-123. Joint offers............................................................................................................ 81
-124. Associates ............................................................................................................ 82
-125. Convertible securities ........................................................................................... 83
-126. Power of company to compromise with creditors and members .......................... 83
-127. Information as to compromise to be circulated .................................................... 84
-128. Provisions for facilitating company reconstruction or amalgamation .................. 85
-PART XIX – INVESTIGATIONS ..................................................................................... 86
-129. Appointment of inspectors by Minister ................................................................ 86
-130. Powers of inspectors ............................................................................................ 86
-Companies Act Cap 21.03 7
-131. Production of records and evidence to inspectors ................................................. 87
-132. Power of inspectors to call for directors’ bank accounts ...................................... 87
-133. Authority for search .............................................................................................. 87
-134. Obstruction ........................................................................................................... 88
-135. Failure to co-operate with inspectors .................................................................... 88
-136. Inspectors’ reports ................................................................................................ 88
-137. Power to bring civil proceedings on behalf of body corporate ............................. 89
-138. Expenses of investigating a company’s affairs ..................................................... 89
-139. Inspectors’ report to be evidence .......................................................................... 90
-140. Privileged information .......................................................................................... 90
-141. Investigation of external companies ..................................................................... 90
-PART XX – UNFAIR PREJUDICE ................................................................................... 91
-142. Power for member to apply to Court .................................................................... 91
-143. Power for Minister to apply to Court .................................................................... 91
-144. Powers of Court .................................................................................................... 91
-PART XXI – SUMMARY WINDING UP ......................................................................... 92
-145. Application of this Part ......................................................................................... 92
-146. Procedure for summary winding up at end of period of existence ........................ 92
-147. Procedure for any other summary winding up ...................................................... 92
-148. Commencement of winding up ............................................................................. 93
-149. Effect on status of company .................................................................................. 93
-150. Appointment of liquidator .................................................................................... 93
-151. Application of assets and dissolution .................................................................... 93
-152. Effect of insolvency .............................................................................................. 94
-153. Liability of past directors and others .................................................................... 95
-154. Remuneration of liquidator ................................................................................... 95
-155. Cesser of office by liquidator ................................................................................ 96
-PART XXII – WINDING UP BY THE COURT ............................................................... 96
-156. Power for Court to wind up .................................................................................. 96
-PART XXIII – CREDITORS’ WINDING UP ................................................................... 96
-157. Application of this Part ......................................................................................... 96
-158. Procedure for creditors’ winding up at end of period of existence ....................... 96
-159. Procedure for any other creditors’ winding up ..................................................... 97
-160. Commencement and effects of creditors’ winding up .......................................... 97
-161. Meeting of creditors in creditors’ winding up ...................................................... 97
-162. Appointment of liquidator .................................................................................... 98
-163. Appointment of liquidation committee ................................................................. 99
-164. Remuneration of liquidator, cesser of directors’ powers, and vacancy in
-office of liquidator ................................................................................................ 99
-8 Cap 21.03 Companies Act Laws of Saint Christopher
-165. No liquidator appointed ...................................................................................... 100
-166. Costs of creditors’ winding up ........................................................................... 100
-167. Payment of interest on debts .............................................................................. 100
-168. Arrangement when binding on creditors ............................................................ 100
-169. Meeting of company and creditors ..................................................................... 100
-170. Final meeting and dissolution ............................................................................ 101
-171. Powers and duties of liquidator .......................................................................... 102
-172. Power to disclaim onerous property ................................................................... 102
-173. Powers of Court in respect of disclaimed property ............................................ 103
-174. Unenforceability of liens on records .................................................................. 103
-175. Reference of questions and powers to the Court ................................................ 103
-176. Appointment or removal of liquidator by the Court ........................................... 104
-177. Transactions at an undervalue and preferences .................................................. 104
-178. Responsibility of persons for wrongful trading .................................................. 105
-179. Responsibility for fraudulent trading ................................................................. 106
-180. Extortionate credit transactions .......................................................................... 106
-181. Deliver and seizure of property .......................................................................... 107
-182. Liability in respect of purchase or redemption of shares .................................... 107
-183. Resolutions passed at adjourned meetings ......................................................... 108
-184. Duty to co-operate with liquidator ..................................................................... 108
-185. Liquidator to report possible criminal offences.................................................. 109
-186. Obligations arising under section 185 ................................................................ 109
-PART XXIV – GENERAL PROVISIONS IN WINDING UP ........................................ 110
-187. Distribution of company’s property ................................................................... 110
-188. Enforcement of liquidator’s duty to make returns, etc. ...................................... 110
-189. Qualifications of liquidator ................................................................................ 110
-190. Corrupt inducement affecting appointment of liquidator ................................... 110
-191. Notification by liquidator of resignation, etc. .................................................... 111
-192. Notification that company is in liquidation ........................................................ 111
-193. Liability as contributories of present and past members .................................... 111
-194. Bar against other proceedings ............................................................................ 112
-195. Disposal of records ............................................................................................. 112
-PART XXV – EXTERNAL COMPANIES ..................................................................... 112
-196. Power to make Order as to external companies ................................................. 112
-PART XXVI – REGISTRAR ........................................................................................... 116
-197. Registrar and other officers ................................................................................ 116
-198. Registrar’s seal ................................................................................................... 116
-199. Registration numbers ......................................................................................... 116
-200. Size, durability, etc. of documents delivered to the Registrar ............................ 116
-Companies Act Cap 21.03 9
-201. Form of documents to be delivered to the Registrar ........................................... 117
-202. Fees and forms .................................................................................................... 117
-203. Inspection and production of documents kept by the Registrar .......................... 118
-204. Enforcement of company’s duty to make returns ............................................... 118
-205. Destruction of old records ................................................................................... 119
-206. Registrar may strike defunct company off register ............................................. 119
-PART XXVII – TAXES AND STAMP DUTIES ............................................................ 119
-207. Exemption from taxes ......................................................................................... 119
-208. Exemption from stamp duties ............................................................................. 121
-PART XXVIII – RE-DOMICILIATION OF COMPANY INCORPORATED
-OUTSIDE OF SAINT CHRISTOPHER AND NEVIS .................................................... 121
-209. Companies to which Part XXVIII applies .......................................................... 121
-PART XXIX – MISCELLANEOUS AND FINAL PROVISIONS .................................. 122
-210. Form of company’s records ................................................................................ 122
-211. Examination of records and admissibility of evidence ....................................... 122
-212. Production and inspection of records where offence is suspected ...................... 122
-213. Legal professional privilege ................................................................................ 122
-214. Right to refuse to answer questions .................................................................... 123
-215. Relief for private companies ............................................................................... 123
-216. Power of Court to grant relief in certain cases .................................................... 123
-217. Power of Court to declare dissolution of company void ..................................... 123
-218. Punishment of offences ....................................................................................... 124
-219. General Penalty ................................................................................................... 124
-220. Accessories and abettors ..................................................................................... 124
-221. General powers of the Court ............................................................................... 124
-222. Orders ................................................................................................................. 124
-223. Repeals, amendments and saving ....................................................................... 125
-224. Registration of dissolved companies .................................................................. 126
-225. Use of names....................................................................................................... 127
-226. Regulation of finance business ........................................................................... 127
-227. Application of this Act ........................................................................................ 127
-FIRST SCHEDULE .................................................................................................. 129
-SECOND SCHEDULE ............................................................................................. 158
-THIRD SCHEDULE ................................................................................................. 160
-FOURTH SCHEDULE ............................................................................................. 161
-FIFTH SCHEDULE .................................................................................................. 162
-SIXTH SCHEDULE ................................................................................................. 163
-SEVENTH SCHEDULE ........................................................................................... 164
-EIGHTH SCHEDULE .............................................................................................. 213
-10 Cap 21.03 Companies Act Laws of Saint Christopher
-NINTH SCHEDULE ................................................................................................ 215
-TENTH SCHEDULE ............................................................................................... 219
-ELEVENTH SCHEDULE ....................................................................................... 223
-Companies Act Cap 21.03 11
+PART I
+PRELIMINARY
+1.
+Short title
+2.
+Interpretation
+3.
+Meaning of “holding company”, “subsidiary” and “wholly-owned subsidiary”
+PART II
+FORMATION OF COMPANIES AND REGISTRATION
+4.
+Method of formation
+5.
+Memorandum of association
+6.
+Articles of association
+7.
+Standard Tables
+8.
+Documents to be delivered to the Registrar
+9.
+Registration
+10.
+Effect of memorandum and articles
+11.
+Alteration of memorandum and articles
+12.
+Copies of memorandum and articles for members
+PART III
+NAMES
+13.
+Requirements as to names
+14.
+Change of name
+15.
+Power to require change of name
+PART IV
+TYPES OF COMPANIES
+16.
+Public companies and private companies
+17.
+Consequences of certain actions of private company
+PART V
+CORPORATE CAPACITY AND TRANSACTIONS
+18.
+Capacity of company
+19.
+No implied notice of public records
+20.
+Form of contracts
+21.
+Transactions entered into prior to corporate existence
+22.
+Common seal
+23.
+Official seal for use abroad
+24.
+Official seal for share certificates, etc.
+
+PART VI
+MEMBERSHIP
+25.
+Definition of “member”
+26.
+Membership of holding company
+27.
+Company without members
+28.
+Prohibition of minors and interdicts
+PART VII
+PROSPECTUSES
+29.
+Prospectuses
+30.
+Compensation for misleading statements in prospectus
+31.
+Exemption from liability to pay compensation
+32.
+Recovery of compensation
+33.
+Criminal liability in relation to prospectuses
+PART VIII
+SHARE CAPITAL
+34.
+Nature, transfer and numbering of shares
+35.
+Commissions and discounts barred
+36.
+Commissions
+37.
+Provision for different amounts to be paid on shares
+38.
+Alteration of share capital
+39.
+Application of share premiums
+40.
+Power to issue fractions of shares
+PART IX
+REGISTER OF MEMBERS AND CERTIFICATES
+41.
+Register of members
+42.
+Transfer of shares and registration
+43.
+Certification of transfers
+44.
+Location of register
+45.
+Inspection of register
+46.
+Declaration
+47.
+Rectification of register
+48.
+Trusts not to be entered on register
+49.
+Branch registers
+50.
+Share certificates
+51.
+Certificates issued to bearer
+52.
+Deposit of bearer share certificate
+PART X
+CLASS RIGHTS
+53.
+Variation of class rights
+54.
+Shareholders’ right to object to variation
+
+55.
+Registration of particulars of special rights
+PART XI
+REDEMPTION AND PURCHASE OF SHARES
+56.
+Power to issue redeemable shares
+57.
+Financial requirements on redemption
+58.
+Power of company to purchase own shares
+59.
+Financial assistance by company for purchase of own shares
+60.
+Power of the Minister to extend or modify sections 56 to 59
+PART XII
+REDUCTION OF CAPITAL
+61.
+Forfeiture of shares
+62.
+Special resolution for reduction of share capital
+63.
+Application to the Court for order of confirmation
+64.
+Court order confirming reduction
+65.
+Registration of act and minute of reduction
+66.
+Liability of members on reduced shares
+67.
+Penalty for concealing name of creditor, etc.
+PART XIII
+ADMINISTRATION
+68.
+Registered office
+69.
+Company’s name to be displayed at its registered office
+70.
+Company’s name to appear in its correspondence
+71.
+Particulars in correspondence
+72.
+Annual return
+73.
+Service of documents
+PART XIV
+DIRECTORS AND SECRETARY
+74.
+Directors
+75.
+Duties of directors
+76.
+Duty of directors to disclose interests
+77.
+Consequences of failure to comply with section 76
+78.
+Indemnity of officers and secretary
+79.
+Disqualification orders
+80.
+Personal responsibility for liabilities where person acts while disqualified
+81.
+Validity of acts of director
+82.
+Secretary
+83.
+Qualifications of secretary
+84.
+Register of directors and secretaries
+85.
+Particulars of directors
+86.
+Particulars of secretaries
+
+PART XV
+MEETINGS
+87.
+Participation in meetings
+88.
+Annual general meeting
+89.
+Minister’s power to call meeting in default
+90.
+Requisition of meetings
+91.
+Definition of special resolution
+92.
+Notice of meetings
+93.
+General provisions as to meetings and votes
+94.
+Representation of body corporate at meetings
+95.
+Power of court to order meetings
+96.
+Resolutions in writing
+97.
+Proxies
+98.
+Demand for poll
+99.
+Minutes
+100.
+Inspection of minute books
+101.
+Filing of resolutions
+102.
+Resolution passed at adjourned meeting
+PART XVI
+ACCOUNTS AND AUDITS
+103.
+Accounting records
+104.
+Register of mortgages and charges
+105.
+Accounts
+106.
+Copies of accounts
+107.
+Delivery of accounts to the Registrar
+108.
+Failure to comply with section 103, 105 or 107
+109.
+Power to make Order as to accounts
+110.
+Appointment and removal of auditors
+111.
+Auditors’ report
+112.
+Auditors’ duties and powers
+113.
+False statements to auditors
+114.
+Qualification for appointment as auditor
+PART XVII
+DISTRIBUTIONS
+115.
+Restrictions on distributions
+116.
+Consequences of unlawful distribution
+PART XVIII
+AMALGAMATION AND ARRANGEMENTS
+117.
+Takeover offers
+118.
+Right of offeror to buy out minority shareholders
+119.
+Effect of notice under section 118
+120.
+Right of minority shareholder to be bought out by offeror
+
+121.
+Effect of requirement under section 120
+122.
+Applications to the Court
+123.
+Joint offers
+124.
+Associates
+125.
+Convertible securities
+126.
+Power of company to compromise with creditors and members
+127.
+Information as to compromise to be circulated
+128.
+Provisions for facilitating company reconstruction or amalgamation
+PART XIX
+INVESTIGATIONS
+129.
+Appointment of inspectors by Minister
+130.
+Powers of inspectors
+131.
+Production of records and evidence to inspectors
+132.
+Power of inspectors to call for directors’ bank accounts
+133.
+Authority for search
+134.
+Obstruction
+135.
+Failure to co-operate with inspectors
+136.
+Inspectors’ reports
+137.
+Power to bring civil proceedings on behalf of body corporate
+138.
+Expenses of investigating a company’s affairs
+139.
+Inspectors’ report to be evidence
+140.
+Privileged information
+141.
+Investigation of external companies
+PART XX
+UNFAIR PREJUDICE
+142.
+Power for member to apply to Court
+143.
+Power for Minister to apply to Court
+144.
+Powers of Court
+PART XXI
+SUMMARY WINDING-UP
+145.
+Application of this Part
+146.
+Procedure for summary winding-up at end of period of existence
+147.
+Procedure for any other summary winding-up
+148.
+Commencement of winding-up
+149.
+Effect on status of company
+150.
+Appointment of liquidator
+151.
+Application of assets and dissolution
+152.
+Effect of insolvency
+153.
+Liability of past directors and others
+154.
+Remuneration of liquidator
+155.
+Cesser of office by liquidator
+
+PART XXII
+WINDING-UP BY THE COURT
+156.
+Power for Court to wind-up
+PART XXIII
+CREDITORS’ WINDING-UP
+157.
+Application of this Part
+158.
+Procedure for creditors’ winding-up at end of period of existence
+159.
+Procedure for any other creditors’ winding-up
+160.
+Commencement and effects of creditors’ winding-up
+161.
+Meeting of creditors in creditors’ winding-up
+162.
+Appointment of liquidator
+163.
+Appointment of liquidation committee
+164.
+Remuneration of liquidator, cesser of directors’ powers, and vacancy in office
+of liquidator
+165.
+No liquidator appointed
+166.
+Costs of creditors’ winding-up
+167.
+Payment of interest on debts
+168.
+Arrangement when binding on creditors
+169.
+Meeting of company and creditors
+170.
+Final meeting and dissolution
+171.
+Powers and duties of liquidator
+172.
+Power to disclaim onerous property
+173.
+Powers of Court in respect of disclaimed property
+174.
+Unenforceability of liens on records
+175.
+Reference of questions and powers to the Court
+176.
+Appointment or removal of liquidator by the Court
+177.
+Transactions at an undervalue and preferences
+178.
+Responsibility of persons for wrongful trading
+179.
+Responsibility for fraudulent trading
+180.
+Extortionate credit transactions
+181.
+Deliver and seizure of property
+182.
+Liability in respect of purchase or redemption of shares
+183.
+Resolutions passed at adjourned meetings
+184.
+Duty to co-operate with liquidator
+185.
+Liquidator to report possible criminal offences
+186.
+Obligations arising under section 185
+PART XXIV
+GENERAL PROVISIONS IN WINDING-UP
+187.
+Distribution of company’s property
+188.
+Enforcement of liquidator’s duty to make returns, etc.
+189.
+Qualifications of liquidator
+190.
+Corrupt inducement affecting appointment of liquidator
+191.
+Notification by liquidator of resignation, etc.
+
+192.
+Notification that company is in liquidation
+193.
+Liability as contributories of present and past members
+194.
+Bar against other proceedings
+195.
+Disposal of records
+PART XXV
+EXTERNAL COMPANIES
+196.
+Power to make Order as to external companies
+PART XXVI
+SEGREGATED PORTFOLIO COMPANIES
+197.
+Interpretation for Part XXVI
+198.
+Applications for registration
+199.
+Conversions of existing company
+200.
+Designation
+201.
+Segregated portfolio
+202.
+Shares and dividends
+203.
+Company to act on behalf of portfolio
+204.
+Assets
+205.
+Segregation of assets
+206.
+Segregation of liabilities
+207.
+General liabilities and assets
+208.
+Winding-up of company
+209.
+Receivership Orders
+210.
+Application for Receivership Orders
+211.
+Powers and functions of receiver
+212.
+Discharge of receivership orders
+213.
+Remuneration of Receiver
+PART XXVII
+REGISTRAR
+214.
+Registrar and other officers
+215.
+Registrar’s seal
+216.
+Registration numbers
+217.
+Size, durability, etc. of documents delivered to the Registrar
+218.
+Form of documents to be delivered to the Registrar
+219.
+Fees and forms
+220.
+Inspection and production of documents kept by the Registrar
+221.
+Enforcement of company’s duty to make returns
+222.
+Destruction of old records
+223.
+Registrar may strike defunct company off register
+PART XXVIII
+TAXES AND STAMP DUTIES
+224.
+Exemption from taxes
+
+225.
+Exemption from stamp duties
+226.
+Exempt company may elect to pay income tax
+PART XXIX
+RE-DOMICILIATION OF COMPANY INCORPORATED OUTSIDE OF SAINT CHRISTOPHER
+227.
+Companies to which Part XXVIII applies
+PART XXX
+MISCELLANEOUS AND FINAL PROVISIONS
+228.
+Form of company’s records
+229.
+Examination of records and admissibility of evidence
+230.
+Production and inspection of records where offence is suspected
+231.
+Legal professional privilege
+232.
+Right to refuse to answer questions
+233.
+Relief for private companies
+234.
+Power of Court to grant relief in certain cases
+235.
+Power of Court to declare dissolution of company void
+236.
+Punishment of offences
+237.
+General Penalty
+238.
+Accessories and abettors
+239.
+General powers of the Court
+240.
+Orders
+241.
+Repeals, amendments and saving
+242.
+Registration of dissolved companies
+243.
+Use of names
+244.
+Regulation of finance business
+245.
+Application of this Act
+FIRST SCHEDULE:
+Companies (Standard Tables) Order
+SECOND SCHEDULE:
+Companies (Fees) Order
+THIRD SCHEDULE:
+Companies (Application of Share Premium)
+Order
+FOURTH SCHEDULE:
+Companies (Overseas Branch Register) Order
+FIFTH SCHEDULE:
+Companies (Purchase of Own Shares) Order
+SIXTH SCHEDULE:
+Companies (Winding-Up Provisions) Order
+SEVENTH SCHEDULE:
+Financial Services (Regulations) Order
+EIGHTH SCHEDULE:
+Financial Services (Fees) Order
+NINTH SCHEDULE:
+Financial Services (Business Names) Order
+TENTH SCHEDULE:
+Financial Services (Prospectuses) Order
+ELEVENTH SCHEDULE:
+Financial Services (Professional Bodies) Order
+TWELFTH SCHEDULE:
+Companies (Re-domiciliation) Regulations
+
 CHAPTER 21.03
 COMPANIES ACT
-AN ACT to provide for the incorporation, regulation and winding up of
-limited liability companies; and to provide for related or incidental matters.
-PART I – PRELIMINARY
+AN ACT TO PROVIDE FOR THE INCORPORATION, REGULATION AND WINDING-UP OF
+LIMITED LIABILITY COMPANIES; AND TO PROVIDE FOR RELATED OR INCIDENTAL
+MATTERS.
+PART I
+PRELIMINARY

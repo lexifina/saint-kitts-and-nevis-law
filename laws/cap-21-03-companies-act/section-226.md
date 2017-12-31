@@ -1,18 +1,18 @@
-226. Regulation of finance business.
-(1) The Minister may, by Order, provide that companies, which intend to carry
-on or which are carrying on any business specified in the Order as being finance business,
-shall be subject to such regulations as the Minister may prescribe.
-(2) An Order under this section may provide for the payment of annual and
-other fees and for the imposition of fines and daily default fines for breaches of the matters
-specified in the Order.
-(3) Where a company is to be incorporated for the purpose of carrying on
-business that falls within the provisions of subsection (1) of this section, then the
-subscribers to the Memorandum and Articles of Association shall, before delivering the
-Memorandum and Articles of Association to the Registrar pursuant to subsection (1) of
-section 5 of this Act, obtain the authorisation that is required to carry on finance business.
-[Inserted by Act 13/1998]
-(4) An existing company or external company which intends or wishes, as the
-case may be, to carry on finance business that falls within the provisions of subsection (1)
-of this section shall, before carrying on such finance business, obtain the authorisation that
-is required to carry on finance business.
-[Inserted by Act 13/1998]
+Exempt company may elect to pay income tax.
+226. (1) Notwithstanding the provisions of section 224, an exempted segregated
+portfolio company which raises or generates from outside the Federation not less than
+2/3 of its own aggregate funds (including debt and equity and not less than 2/3 of the
+aggregate funds held by it on behalf of investors may elect to pay income tax at the
+rate of 1% of its net profit.
+(2) Notwithstanding anything to the contrary in subsection (2)(a) of section
+224, any investment by the segregated portfolio company in debt instruments of the
+Government of Saint Christopher and Nevis or in the equity or debt of companies or
+other entities listed on the Eastern Caribbean Securities Exchange or any combination
+thereof shall not cause the segregated portfolio company to lose its exempt status or
+in any way affect the election of the company to pay income tax at the rate of 1% of
+its net profits.
+(3) Once an exempted segregated portfolio company elects to pay income tax
+in accordance with the provisions of this section, the election shall not be reversed.
+(Inserted by Act 2 of 2004)
+PART XXIX*
+RE-DOMICILIATION OF COMPANY INCORPORATED OUTSIDE OF SAINT CHRISTOPHER

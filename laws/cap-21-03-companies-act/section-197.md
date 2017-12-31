@@ -1,7 +1,13 @@
-197. Registrar and other officers.
-(1) For the purposes of the registration of companies under this Act, there shall
-be appointed a person known as the Registrar of companies and such other officers as may
-be necessary to assist the Registrar in the exercise of his or her functions under this Act.
-(2) Any functions of the Registrar under this Act may, to the extent authorised
-by him or her, be exercised by any of his or her officers.
-(3) In this section, “officer” means a person on the staff of the Registrar.
+Interpretation for Part XXVI.
+197. In this Part—
+* PART XXVA inserted by Act 2 of 2004 has been renumbered as PART XXVI
+
+“receiver” means the person specified in a receivership order for the purposes
+specified in section 209(3);
+“receivership order” means an order made under section 209(1);
+“segregated portfolio company” means an exempted company which is registered
+under section 198(1);
+“segregated portfolio share capital” means the proceeds of the issue of segregated
+portfolio shares;
+“segregated portfolio shares” means shares issued under section 201(1); and
+“segregated portfolio share dividend” means a dividend paid under section 201(3).

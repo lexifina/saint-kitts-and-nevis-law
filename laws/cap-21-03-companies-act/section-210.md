@@ -1,13 +1,18 @@
-210. Form of company’s records.
-(1) The records, which a company is required by this Act to keep, may be kept
-in the form of a bound or loose-leaf book, or photographic film, or may be entered or
-recorded by a system of mechanical or electronic data processing or any other information
-storage device that is capable of reproducing any required information in intelligible
-written form within a reasonable time.
-(2) A company shall take reasonable precautions
-(a) to prevent loss or destruction of;
-(b) to prevent falsification of entries in; and
-(c) to facilitate detection and correction of inaccuracies in;
-the records required by this Act to be kept, and a company which fails to comply with the
-provisions of this subsection commits an offence and liable to a fine not exceeding two
-thousand five hundred dollars.
+Application for Receivership Orders.
+210. (1) An application for a Receivership Order in respect of a segregated
+portfolio of a segregated portfolio company may be made by—
+(a) the company;
+(b) the directors of the company;
+(c) any creditor of the company in respect of the segregated portfolio; or
+(d) any holder of segregated portfolio shares in respect of that segregated
+portfolio.
+(2) A Court, upon hearing an application—
+(a) for a Receivership Order; or
+(b) for leave, pursuant to section 209(5), for a resolution for voluntary
+winding-up,
+may make an interim order or adjourn the hearing with or without conditions.
+(3) Notice of an application to a Court for a Receivership Order in respect of a
+segregated portfolio of a segregated portfolio company shall be served upon—
+(a) the company; and
+(b) such other persons, if any, as the court may direct,
+each of whom shall be given an opportunity to be heard before the order is made.

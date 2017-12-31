@@ -1,19 +1,32 @@
-209. Companies to which Part XXVIII applies.
-(1) This Part shall apply to a company incorporated outside Saint Christopher
-and Nevis which opt to re-domicile in Saint Christopher.
-(2) The Minister may make regulations
-(a) providing for eligibility of a company to re-domicile in Saint
-Christopher;
-(b) prescribing the form of application for registration as a company re￾domiciled in Saint Christopher;
-(c) providing for the evidence to be submitted in support of an
-application for registration in accordance with paragraph (b) of this
-subsection;
-(d) providing for the form and effect of registration as a company re￾domiciled in Saint Christopher.
-[Inserted by Act 16/1999]
-(3) Where a company is to be re-domiciled for the purpose of carrying on
-finance business then before delivering the application to be re-domiciled to the Registrar
-the applicant shall obtain the authorisation that is required to carry on such finance
-business.
-[Substituted by Act 14/2001]
-122 Cap 21.03 Companies Act Laws of Saint Christopher
-PART XXIX – MISCELLANEOUS AND FINAL PROVISIONS
+Receivership Orders.
+209. (1) Subject to subsections (2), (3), (4) and (5) of this section, if in relation to a
+segregated portfolio company, a court is satisfied—
+(a) that the segregated portfolio assets attributable to a particular
+segregated portfolio of the company (when account is taken of the
+company's general assets, unless there are no creditors in respect of
+that segregated portfolio entitled to have recourse to the company’s
+general assets) are or are likely to be insufficient to discharge the
+claims of creditors in respect of that segregated portfolio; and
+(b) that the making of an order under this section would achieve the
+purposes set out in subsection (3),
+the court may make a Receivership Order under this section in respect of that
+segregated portfolio.
+(2) A Receivership Order may be made in respect of one or more segregated
+portfolios.
+
+(3) A Receivership Order shall direct that the business and segregated
+portfolio assets of or attributable to a segregated portfolio shall be managed by a
+Receiver specified in the order for the purposes of—
+(a) the orderly closing down of the business of or attributable to the
+segregated portfolio; and
+(b) the distribution of the segregated portfolio assets attributable to the
+segregated portfolio to those entitled to have recourse to them.
+(4) A Receivership Order—
+(a) shall not be made if the segregated portfolio company is winding-up;
+and
+(b) shall cease to be of effect upon commencement of the winding-up of
+the segregated portfolio company, but without prejudice to prior acts
+of the Receiver or his or her agents.
+(5) A resolution for the voluntary winding-up of a segregated portfolio
+company of which any segregated portfolio is subject to a receivership order shall not
+be effective without leave of the court.

@@ -1,6 +1,6 @@
-104. Register of mortgages and charges.
-(1) Every company shall keep a register of all mortgages and charges and enter
-in it in respect of each mortgage or charge
+Register of mortgages and charges.
+104. (1) Every company shall keep a register of all mortgages and charges and
+enter in it in respect of each mortgage or charge—
 (a) a short description of the property mortgaged or charged;
 (b) the amount of charge created; and
 (c) the names of the mortgagees or persons entitled to such charge.

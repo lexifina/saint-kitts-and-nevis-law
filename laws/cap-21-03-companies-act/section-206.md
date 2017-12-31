@@ -1,29 +1,22 @@
-206. Registrar may strike defunct company off register.
-(1) If the Registrar has reason to believe that a company is not carrying on
-business or is not in operation, he or she may send to the company by post a letter
-inquiring whether the company is carrying on business or is in operation.
-(2) If the Registrar receives an answer to the effect that the company is not
-carrying on business or is not in operation, or does not within one month after sending the
-letter receive an answer, he or she may publish in the Gazette, and send to the company by
-post, a notice that at the end of three months from the date of that notice the name of the
-company mentioned in it will, unless reason is shown to the contrary, be struck off the
-register and the company will be dissolved.
-(3) If, where a company is being wound up in a creditors’ winding up, the
-Registrar has reason to believe either that no liquidator is acting, or that the affairs of the
-company are fully wound up, and the returns required to be made by the liquidator have
-not been made for a period of six consecutive months, the Registrar shall publish in the
-Gazette and send to the company or the liquidator (if any) a notice similar to that provided
-for in subsection (2).
-(4) If the Registrar has reason to believe that a company which is being wound
-up summarily has, for a period of six months failed to comply with subsection (4) of
-section 151, he or she shall publish in the Gazette and send to the company or the
-liquidator (if any) a notice similar to that provided for in subsection (2).
-(5) At the end of the period mentioned in the notice the Registrar may, unless
-reason to the contrary is previously shown by the company or a member, creditor or
-liquidator of the company, strike its name off the register, and shall publish notice of this
-in the Gazette; and on the striking off the company is dissolved, but the liability (if any) of
-every director and member of the company continues and may be enforced as if the
-company had not been dissolved.
-(6) A notice to be sent under this section to a liquidator may be addressed to him
-or her at his or her last known place of business.
-PART XXVII – TAXES AND STAMP DUTIES
+Segregation of liabilities.
+206. (1) Where a liability of a segregated portfolio company to a person arises from
+a matter, or is otherwise imposed, in respect of or attributable to a particular
+segregated portfolio—
+(a) such liability shall extend only to, and that person shall, in respect of
+that liability, be entitled to have recourse only to—
+
+(i) the segregated portfolio assets attributable to such segregated
+portfolio; and
+(ii) unless specifically prohibited by the Articles of Association, the
+segregated portfolio company’s general assets to the extent that
+the segregated portfolio assets are insufficient to satisfy the
+liability, and to the extent that the segregated portfolio company’s
+general assets exceed any minimum capital amounts lawfully
+required by a regulatory body in the Federation; and
+(b) such liability shall not extend to, and that person shall not, in respect
+of that liability, be entitled to have recourse to the segregated portfolio
+assets attributable to any other segregated portfolio.
+(2) Where a liability of a segregated portfolio company to a person arises or is
+imposed otherwise than from a matter in respect of a particular segregated portfolio
+or portfolios, such liability shall extend only to, and that person shall, in respect of
+that liability, be entitled to have recourse only to the company’s general assets.

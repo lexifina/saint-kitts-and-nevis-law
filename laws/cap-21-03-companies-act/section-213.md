@@ -1,6 +1,6 @@
-213. Legal professional privilege.
-Where any proceedings are instituted under this Act against any person, nothing in
-this Act is to be taken to require any person to disclose any information which he or she is
-Companies Act Cap 21.03 123
-entitled to refuse to disclose on grounds of legal professional privilege in proceedings in
-the Court.
+213. The remuneration of a Receiver and any expenses properly incurred by him or
+her shall be payable, in priority to all other claims, from the segregated portfolio
+assets attributable to the segregated portfolio in respect of which the Receiver was
+appointed and not from any other assets of the segregated portfolio company.
+PART XXVII†
+REGISTRAR

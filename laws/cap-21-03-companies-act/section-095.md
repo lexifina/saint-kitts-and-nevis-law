@@ -1,8 +1,9 @@
-95. Power of court to order meetings.
-(1) If for any reason it is impracticable to call a meeting of a company, or of the
-holders of a class of shares in a company, in a manner in which those meetings may be
-called, or to conduct the meeting in the manner specified in the articles or this Act, the
-Court may, either of its own motion or on the application
+Power of court to order meetings.
+95.
+(1) If for any reason it is impracticable to call a meeting of a company, or of
+the holders of a class of shares in a company, in a manner in which those meetings
+may be called, or to conduct the meeting in the manner specified in the articles or this
+Act, the Court may, either of its own motion or on the application—
 (a) of a director of the company; or
 (b) of a member of the company who would be entitled to vote at the
 meeting,

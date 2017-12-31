@@ -1,5 +1,3 @@
-215. Relief for private companies.
-The Minister may, by Order, provide that private companies, or private companies
-satisfying conditions specified in the Order, shall be exempt from compliance with any
-provision of this Act so specified or that any such provision shall apply to such companies
-with such modifications as may be so specified.
+Registrar’s seal.
+215. The Minister may direct a seal or seals to be prepared for the authentication of
+documents required for or in connection with the registration of companies.
