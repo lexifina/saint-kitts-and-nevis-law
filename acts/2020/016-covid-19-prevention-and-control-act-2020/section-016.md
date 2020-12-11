@@ -1,0 +1,5 @@
+16. Restriction on visitation.
+No person shall visit or be permitted to visit
+(a) any place of quarantine or isolation station;
+(b) a patient in a hospital or residential care establishment, including an elderly
+nursing home.
