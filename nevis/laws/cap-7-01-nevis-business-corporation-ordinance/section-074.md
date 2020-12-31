@@ -1,44 +1,27 @@
-74. Preemptive rights.
-(1) Except as otherwise provided in the articles of incorporation or in this section,
-in the event of:
-(a) the proposed issuance by the corporation of shares, whether or not
-of the same class as those previously held, which would adversely
-affect the voting rights or rights to current and liquidating dividends
-of such holders:
-(b) the proposed issuance by the corporation of securities convertible into
-or carrying an option to purchase shares referred to in subsection (i)
-of this subsection; or
-(c) the granting by the corporation of any options or rights to purchase
-shares or securities referred to in paragraphs (a) or (b) of this
-subsection,
-the holders of shares of any class shall have the right, during a reasonable time and on
-reasonable terms to be determined by the board, to purchase such shares or other securities,
-as nearly as practicable, in such proportion as would, if such preemptive right were
-exercised, preserve the relative rights to current and liquidating dividends and voting rights
-of such holders and at a price or prices no less favourable than the price at which such
-shares, securities, options or rights are to be offered to other holders.
-(2) The holders of shares entitled to the preemptive right, and the number of shares
-for which they have a preemptive right, shall be determined by fixing a record date in
-accordance with section 64 of this Ordinance.
-(3) Except as otherwise provided in the articles of incorporation, shareholders shall
-have no preemptive right to purchase:
-(a) shares or other securities issued to effect a merger or consolidation:
-(b) shares or other securities issued or optioned to directors, officers, or
-employees of the corporation as an incentive to service or continued
-service with the corporation pursuant to an authorization given by the
-shareholders, and by the vote of the holders of the shares entitled to
-exercise preemptive rights with respect to such shares:
-(c) shares issued to satisfy conversion or option rights previously granted
-by the corporation;
-(d) treasury shares; or
-(e) shares or securities which are part of the shares or securities of the
-corporation authorized in the original articles of incorporation and are
-issued, sold or optioned within two years from the date of filing such
-articles.
-(4) The holders of shares entitled to the preemptive right shall be given prompt
-notice setting forth the period within which and the terms and conditions upon which such
-shareholders may exercise their preemptive right.
-(5) Such notice shall be given personally or by mail at least fifteen days prior to the
-expiration of the period during which the right may be exercised.
-46 Cap 7.01
-(N)
+Removal of directors.
+74.
+(1) Any or all of the directors may be removed for cause by vote of the
+shareholders.
+
+(2) The Articles of Incorporation or the specific provisions of a bylaw may
+provide for such removal by action of the board of directors, except in the case of any
+director elected by cumulative voting, or by the holders of the shares of any class or
+series when so entitled, or by provisions of the Articles of Incorporation.
+
+(3) If the Articles of Incorporation or the Bylaws so provide, any or all of the
+directors may be removed without cause by vote of the shareholders.
+
+(4) The removal of directors, with or without cause, as provided in subsections
+(l) and (2) is subject to the following—
+(a) in the case of a corporation having cumulative voting, no director may
+be removed when the votes cast against his removal would be
+sufficient to elect him if voted cumulatively at an election at which the
+same total number of votes were cast and the entire board of directors,
+or the entire class of directors of which he is a member, were then
+being elected; and
+
+(b) when by the terms of the Articles of Incorporation the holders of the
+shares of any class or series, or holders of bonds, voting as a class, are
+entitled to elect one or more directors, any director so elected may be
+removed only by the applicable vote of the holders of the shares of
+that class or series, or the holders of such bonds, voting as a class.

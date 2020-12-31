@@ -1,25 +1,28 @@
-58. Officers.
-(1) Every corporation shall have a president and treasurer, or a managing director,
-and, a secretary, who shall each be appointed by the board or in the manner directed by the
-articles of incorporation or the bylaws.
-(N)
-(2) Such other officers shall be appointed as are required by the articles or the
-bylaws or as the board may determine are desirable or necessary to carry on the business of
-the corporation. All officers shall be natural persons except the secretary which may be a
-corporation.
-(3) The articles of incorporation may provide that all officers or that specified
-officers shall be elected by the shareholders instead of by the board.
-(4) Unless otherwise provided in the articles of incorporation or bylaws, all officers
-shall be elected or appointed to hold office until the meeting of the board following the
-next annual meeting of shareholders, or in the case of officers elected by the shareholders,
-until the next annual meeting of the shareholders.
-(5) Each officer shall hold office for the term for which he is elected or appointed,
-and until his successor has been elected or appointed and qualified.
-(6) Any two or more offices may be held by the same person unless the articles of
-incorporation or bylaws otherwise provide.
-(7) The board may require any officer to give security for the faithful performance
-of his duties.
-(8) All officers as between themselves and the corporation shall have such authority
-and perform such duties with respect to the management of the corporation as may be
-provided in the bylaws or, to the extent not so provided, by the board.
-(9) Officers may be of any nationality and need not be residents of Nevic.
+Registration of satisfaction of a registered charge.
+58.
+(1) Where a charge which was registered under section 56 ceases to affect the
+shares or property of a corporation, the corporation, the chargee or any person who is
+authorised to act on behalf of the corporation or chargee, may file with the Registrar
+of Corporations, through the corporation’s registered agent, a satisfaction of
+registered charge which is signed by or on behalf of the chargee and specifies that the
+corporation’s shares or property has ceased to be affected by the charge.
+
+(2) If a satisfaction of registered charge is not drafted in the English language,
+then an authenticated translation of such satisfaction of registered charge shall also be
+filed with the application.
+
+(3) Upon registration of the satisfaction of registered charge, and an
+authenticated translation, if applicable, the Registrar of Corporations shall issue a
+Certificate of Registration of Satisfaction of Registered Charge to the corporation’s
+registered agent.
+
+(4) The Certificate of Registration of Satisfaction of Registered Charge shall
+state the date and time that the corporation’s shares or property has ceased to be
+affected by the charge.
+
+(5) Effective as of the date and time stated in the Certificate of Registration of
+Satisfaction of Registered Charge, the charge is deemed to be no longer registered.
+
+(6) A Certificate of Satisfaction of Registered Charge is conclusive proof that
+the requirements of the satisfaction of charge have been complied with and the charge
+was no longer registered as of the date and time stated in the certificate.

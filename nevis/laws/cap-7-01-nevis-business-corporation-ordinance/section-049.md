@@ -1,15 +1,19 @@
-49. Newly created directorships and vacancies.
-(1) Newly created directorships resulting from an increase in the number of
-directors and vacancies occurring in the board for any reason except the removal of
-directors without cause may be filled by vote of a majority of the directors then in office,
-32 Cap 7.01
-(N)
-although less than a quorum exists, unless the articles of incorporation or the bylaws
-provide that such newly created directorships or vacancies shall be filled by vote of the
-shareholders.
-(2) Unless the articles of incorporation or the specific provisions of a bylaw adopted
-by the shareholders provide that the board shall fill vacancies occurring in the board by
-reason of the removal of directors without cause, such vacancies may be filled only by vote
-of the shareholders.
-(3) A director elected to fill a vacancy shall be elected to hold office for the
-unexpired term of his predecessor.
+Dividends in cash, shares or other property.
+49.
+(1) A corporation may declare and pay dividends in cash, shares or other
+property on its outstanding shares, except when currently the corporation is insolvent
+or would thereby be made insolvent or when the declaration or payment would be
+contrary to any restrictions contained in the Articles of Incorporation.
+
+(2) Dividends may be declared and paid out of surplus only, but in case there
+is no surplus, dividends may be declared or paid out of the net profits for the fiscal
+year in which the dividend is declared and for the preceding fiscal year.
+
+(3) A corporation engaged in the exploitation of natural resources or other
+wasting assets, including patents, or incorporated primarily for the liquidation of
+specific assets, may declare and pay dividends regardless of any surplus from the net
+profits derived from the liquidation or exploitation of such assets without making any
+deduction for the depletion of such assets resulting from lapse of time, consumption,
+liquidation or exploitation of such assets if the net assets remaining after such
+dividends are sufficient to cover the liquidation preferences of shares having such
+preferences in involuntary liquidation.

@@ -1,60 +1,223 @@
-SECOND SCHEDULE
-(Sections 6, 7 & 99)
-NEVIS BUSINESS CORRPORATION (FEES) REGULATIONS
-1. Short title.
-These regulations may be cited as the Nevis Business Corporation (Fees)
-Regulations.
-2. Fees.
-The fees to be paid under the Nevis Business Corporation Ordinance shall be as set
-forth in the Schedule.
-SCHEDULE TO THE REGULATIONS
-(Regulation 2)
-1. The following fees shall be paid for the filing and issuance of documents:-
-Type of Document ECS US$
-A. Articles of
- Incorporation (includes Certificate of Incorporation) 608.00 225.00
-B. Certificate of Endorsement 27.00 10.00
-C. Articles of Amendment 405.00 150.00
-D. Articles of Merger or Consolidation 810.00 300.00
-E. Re-stated Articles of Incorporation 270.00 100.00
-F. Articles of Dissolution 405.00 150.00
-G. Certificate of Renewal 14.00 5.00
-H. Certificate of Correction 270.00 100.00
-I. Certificate of Good Standing 80.00 30.00
-J. Voluntary filings 80.00 30.00
-K. Name Reservation 68.00 25.00
-L. Renewal of Name Reservation 68.00 25.00
-M. Certified True Copies of Filed Documents (including first three
-pages page)
-14.00 5.00
-each additional page 1.00 .50
-N. Certificate certifying true copy 68.00 25.00
-O. Filing Notice of change of Registered Agent and Registerd
-Office
-100.00 37.00
-P. Apostille 55.00 20.00
-Q. Transfer of Domicile 608.00 225.00
-R. Certificate of Departure 608.00 225.00
-S. Emergency Transfer of Domicile 810.00 300.00
-96 Cap 7.01
-(N)
-T. Tax Exemption Letter 135.00 50.00
-U. Any other certificate 68.00 25.00
-2. Every corporation shall pay an annual renewal fee of Five Hundred and Ninety￾Four Eastern Caribbean Dollars (EC$594.00) or Two Hundred and Twenty United
-States Dollars (US$220.00) by or before the anniversary of its date of registration.
-3 Any corporation that fails to pay the annual fee by or before the due date shall be
-subject to an additional charge
-(a) of two Hundred and seventy Eastern Caribbean Dollars (EC$270.00) or one
-hundred United States dollars (US$100.00) if the annual fee is paid after one
-month but before the expiration of six months from the due date:
-(b) of five hundred and ninety-four Eastern Caribbean dollars (EC$594.00) or
-two hundred and twenty United States dollars (US$220.00) if the annual fee
-is paid after six months but before the expiration of one year from the due
-date.
-4. The Registrar shall not permit any person to conduct any search unless that person
-first pays a fee of twenty-seven Eastern Caribbean dollars (EC$27.00) or ten United
-States dollars (US$10.00).
-5. A corporation that is removed from the register shall pay a fee of two hundred and
-seventy Eastern Caribbean dollars (EC$270.00) or one hundred United States
-dollars (US$100.00) in addition to all outstanding fees and charges before that
-corporation may be re-instated on the Register.
+SCHEDULE 1
+(Regulation 3)
+SCHEDULE OF FEES
+Type of Document or Service
+EC$
+US$
+1. Articles of Incorporation
+   675.00
+   250.00
+2. Articles of Incorporation with Bylaws
+   810.00
+   300.00
+3. Certificate of Incorporation
+     27.00
+     10.00
+4. Endorsement Certificate
+     27.00
+     10.00
+5. Articles of Amendment
+   432.00
+   160.00
+6. Articles of Merger
+   932.00
+   345.00
+7. Articles of Consolidation
+   932.00
+   345.00
+8. Articles of Conversion
+   932.00
+   345.00
+9. Restated Articles of Incorporation
+   311.00
+   115.00
+10. Articles of Dissolution
+   405.00
+   150.00
+11. Certificate of Dissolution
+     27.00
+     10.00
+12. Annual Renewal Fee
+   675.00
+   250.00
+13. Certificate of Renewal
+     27.00
+     10.00
+14. Reinstatement/Restoration Fee
+   540.00
+   200.00
+15. Certificate of Good Standing
+     95.00
+     35.00
+16. Certificate of Correction
+   270.00
+   100.00
+17. Voluntary Filings
+   108.00
+     40.00
+18. Application for Registration of a Charge
+   540.00
+   200.00
+19. Application for Variation of a Registered Charge
+   432.00
+   160.00
+20. Registration of Satisfaction of a Registered Charge
+   270.00
+   100.00
+21. Name Reservation
+     80.00
+     30.00
+22. Renewal of Name Reservation
+     80.00
+     30.00
+23. Certified True Copies of Filed Documents
+(including first 3 pages)
+     27.00
+     10.00
+(each additional page after first 3 pages)
+       2.00
+       0.75
+24. Copies of Filed Documents (per page)
+       2.00
+       0.75
+25. Certificate Certifying True Copy of filed documents
+     68.00
+     25.00
+26. Filing Notice of Resignation of Registered Agent
+   100.00
+     37.00
+27. Filing Notice of Change of Registered Agent
+   100.00
+     37.00
+28. Filing Notice of Change of Registered Office
+   100.00
+     37.00
+29. Apostille
+     68.00
+     25.00
+30. Transfer of Domicile to Nevis
+   702.00
+   260.00
+31. Certificate of Continuation
+     27.00
+     10.00
+32. Certificate of Departure
+   702.00
+   260.00
+33. Emergency Transfer of Domicile to Nevis
+   932.00
+   345.00
+34. Corporation Search (includes inspection only)
+     27.00
+     10.00
+35. Corporation Search Report
+     55.00
+     20.00
+
+36. Tax Exemption Letter
+   176.00
+     65.00
+37. Miscellaneous Letter
+   135.00
+     50.00
+38. Issuing a Statement/Declaration of Involuntary Dissolution
+     27.00
+     10.00
+39. Any Other Certificate
+     68.00
+     25.00
+40. Acceptance of Service of Process by the Registrar
+   162.00
+     60.00
+41. Application fee for licence for administrative office
+5,400.00
+2,000.00
+42. Annual renewal of licence for administrative office
+5,400.00
+2,000.00
+43. Application for tax resident certificate
+4,050.00
+1,500.00
+44. Annual renewal of tax resident certificate
+4,050.00
+1,500.00
+45. Administrative Fee
+(rush requests, re-application of fees request etc.)
+     80.00
+     30.00
+
+FINES AND PENALTIES
+The matter in respect of which the
+penalty shall be payable
+Amount of fee in
+Enabling and referred to sections/
+paragraphs of the
+Ordinance/Regulations
+EC$
+US$
+For late filing of annual fee:
+(first six months)
+(after six months)
+For failing to obtain and designate
+a new registered agent
+For failing to maintain register of
+charges
+*For maintaining an
+administrative office without
+licence
+For failure to maintain evidence
+of beneficial owners of bearer
+shares
+General penalty for default of one
+or more provisions of the
+Ordinance for which no specific
+penalty is applicable
+Return cheque charge
+(payable in addition to any bank
+charges)
+
+            311.00
+            675.00
+
+         1,350.00
+
+         5,000.00
+
+     $30,000.00
+
+Not exceeding
+EC$30,000.00
+
+Not exceeding
+EC$10,000.00
+
+            100.00
+
+       115.00
+       250.00
+
+       500.00
+
+    1,852.00
+
+$11,112.00
+
+        37.00
+
+Regulation 4(3) of the
+Regulations
+
+Section 15(6) of the Ordinance
+
+Section 60(8) of the Ordinance
+
+Section 137(5) of the Ordinance
+
+Section 102(4) of the Ordinance
+
+Section 142 of the Ordinance
+
+Section 141 of the Ordinance
+__________
+
+* Section 137(5) has been repealed by Ordinance 6 of 2018

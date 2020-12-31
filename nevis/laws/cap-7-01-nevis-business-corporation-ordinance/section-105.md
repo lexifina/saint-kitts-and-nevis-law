@@ -1,18 +1,7 @@
-105. Contents of Application for Certificate of Permission to Transfer Domicile.
-The Application referred to in section 104 must contain the following information:
-(a) the date on which and the jurisdiction where the corporation was
-formed, incorporated, created or otherwise came into existence; and
-(b) the name of the corporation;
-(c) the foreign jurisdiction that constitutes the domicile;
-(d) a declaration that the transfer of domicile has been approved by all
-necessary corporate action;
-(e) a declaration that the transfer of domicile is made in good faith and
-will not serve to hinder, delay or defraud existing shareholders,
-creditors, claimants or other parties in interest;
-(f) the name and address of the corporation’s registered agent in Nevis;
-(g) any other pertinent information required to be set forth in articles of
-incorporation under Section 25 of the Ordinance; and
-(h) the amendment of its Articles of Incorporation or their equivalent,
-that are to be effective upon filing the application to transfer
-domicile.
-[Amended by Ordinance 6/1985]
+Directors’ right of inspection.
+105. (1) A director shall have the absolute right at any reasonable time to inspect all
+books and records and instruments of every kind, and the physical properties of the
+corporation of which he is a director, and also of its subsidiary corporations.
+
+(2) An inspection by a director may be made in person or by agent or attorney,
+and the right of inspection includes the right to make extracts.

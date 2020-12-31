@@ -1,4 +1,6 @@
-7. Annual registration fee.
-Every corporation shall pay to the Minister of Finance an annual fee as prescribed
-in the schedule required to be promulgated by the Minister of Finance under this
-Ordinance.
+Annual registration fee.
+7.
+A corporation shall pay to the Office of the Registrar of Corporations an
+annual fee as prescribed in the Schedule of Fees required to be prescribed by the
+Minister under section 6 and that annual fee shall be paid on behalf of the corporation
+by its registered agent.

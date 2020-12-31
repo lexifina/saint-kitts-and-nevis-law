@@ -1,21 +1,25 @@
-37. Determination of stated capital.
-(1) Upon issue by a corporation of shares with a par value not in excess of the
-authorized shares, the consideration received therefor shall constitute stated capital to the
-extent of the par value of such shares, and the excess, if any, of such consideration shall
-constitute surplus.
-(2) Upon issue by a corporation of shares without par value not in excess of the
-authorized shares, the entire consideration received therefor shall constitute stated capital
-unless the board within a period of sixty days after issue allocates to surplus a portion, but
-not all, of the consideration received for such shares.
-(3) No such allocation shall be made of any portion of the consideration received
-for shares without par value having a preference in the assets of the corporation upon
-involuntary liquidation except all or part of the amount, if any, of such consideration in
-excess of such preference, nor shall such allocation be made of any portion of the
-consideration for the issue of shares without par value which is fixed by the shareholders
-pursuant to a right reserved in the articles of incorporation unless such allocation is
-authorized by vote of the shareholders.
-26 Cap 7.01
-(N)
-(4) The stated capital of a corporation may be increased from time to time by
-resolution of the board of directors transferring all or part of surplus of the corporation to
-stated capital.
+Articles of amendment.
+37.
+(1) The Articles of Amendment shall be executed for the corporation and
+acknowledged in accordance with the provisions of section 4 and shall set forth—
+
+(a) the name of the corporation, and if it has been changed, the name
+under which it was incorporated;
+(b) the date its Articles of Incorporation were filed with the Registrar of
+Corporations and the date of filing of any amendments to the Articles
+of Incorporation;
+(c) each section affected by the amendment;
+(d) a statement of the manner in which any amendment relating to a
+change or elimination of issued shares shall be effected;
+(e) a statement of the manner in which any amendment relating to a
+reduction in stated capital shall be effected and the amounts from
+which and to which the stated capital is reduced; and
+(f) the manner in which the amendment of the Articles of Incorporation
+was authorised.
+
+(2) The Articles of Amendment shall be filed with the Registrar of
+Corporations in accordance with the provisions of section 4.
+
+(3) Upon filing Articles of Amendment with the Registrar of Corporations, the
+amendment shall become effective as of the filing date stated thereon and the Articles
+of Incorporation shall be deemed to be amended accordingly.

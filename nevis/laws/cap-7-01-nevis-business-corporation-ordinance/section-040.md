@@ -1,27 +1,24 @@
-40. Share dividends.
-(1) A corporation may make pro rata distribution of its authorized but unissued
-shares to holders of any class or series of its outstanding shares subject to the following
-conditions:
-(a) if a distribution of shares having a par value is made, such shares
-shall be issued at not less than the par value thereof and there shall be
-transferred to stated capital at the time of such distribution an amount
-of surplus equal to the aggregate par value of such shares; and
-(b) if a distribution of shares without par value is made, the amount of
-stated capital to be represented by each such share shall be fixed by
-the board, unless the articles of incorporation reserved to the
-shareholders the right to fix the consideration for the issue of such
-shares;
-and there shall be transferred to stated capital at the time of such distribution an amount of
-surplus equal to the aggregate stated capital represented by such shares.
-(2) Unrealized appreciation of assets, if any, shall not be included in the
-computation of surplus available for a share dividend.
-(3) Upon the payment of a dividend payable in shares, notice shall be given to the
-shareholders of the amount per share transferred from surplus.
-(4) No dividend payable in shares of any class shall be paid unless the share
-dividend is specifically authorized by the vote of two-thirds of the shares of each class that
-might be adversely affected by such a share dividend.
-28 Cap 7.01
-(N)
-(5) A split-up or division of the issued shares of any class into a greater number of
-shares of the same class without increasing the stated capital of the corporation shall not be
-construed to be a share dividend within the meaning of this section.
+Restated Articles of Incorporation.
+40.
+(1) At any time after its Articles of Incorporation have been amended, a
+corporation may by action of its board of directors, without necessity of vote of the
+shareholders, prepare an instrument entitled “Restated Articles of Incorporation”,
+
+which shall integrate into one (1) instrument, its original Articles of Incorporation (or
+articles of consolidation) and all amendments thereto, including those effected by
+Articles of Merger.
+
+(2) The restated Articles of Incorporation shall also set forth that this
+instrument purports merely to restate but not to change the provisions of the original
+Articles of Incorporation as amended and that there is no discrepancy between the
+said provisions and the provisions of the restated Articles of Incorporation.
+
+(3) The restated Articles of Incorporation shall be executed, acknowledged
+and filed as provided in section 4.
+
+(4) A restated Articles of Incorporation filed with the Registrar of
+Corporations in the manner provided in section 4 shall be presumed, until otherwise
+shown, to be the full and true Articles of Incorporation as in effect on the date filed.
+
+PART VI
+CORPORATE FINANCE

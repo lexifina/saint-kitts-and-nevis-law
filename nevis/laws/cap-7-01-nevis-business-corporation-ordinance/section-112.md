@@ -1,29 +1,42 @@
-112. Certificate of Departure.
-(1) Any corporation described in section 111 of this ordinance shall submit for
-filing with the Registrar of Companies a certificate of departure which shall be executed in
-the same manner as an application to transfer domicile.
-(2) The Certificate of Departure shall set forth
-66 Cap 7.01
-(N)
-(a) the names and addresses of the corporation’s creditors and the total
-amount of its indebtedness to such creditors, and the names and
-addresses of all persons or entities which have notified the
-corporation in writing of a claim in excess of one thousand dollars
-and the total amount of such claims;
-(b) that the intended departure from Nevis and transfer of domicile to a
-foreign jurisdiction is unlikely to be detrimental to the rights or
-property interests of any creditor of or claimant against the
+Effect of merger or consolidation.
+112. (1) The merger or consolidation shall be effective upon the filing of the
+Articles of Merger or Articles of Consolidation with the Registrar of Corporations or
+on such date subsequent thereto, not to exceed thirty (30) days, as shall be set forth in
+such articles of merger or articles of consolidation.
+
+(2) When such merger or consolidation has been effected—
+(a) a surviving or consolidated corporation shall thereafter, consistent with
+its Articles of Incorporation as altered or established by the merger or
+consolidation, possess all the rights, privileges, immunities, powers
+and purposes of each constituent corporation;
+(b) all the property, real and personal, including subscriptions to shares,
+causes of action and every other asset of each constituent corporation
+shall vest in such surviving or consolidated corporation without further
+act or deed;
+(c) the surviving or consolidated corporation shall assume and be liable
+for all the liabilities, obligations and penalties of each constituent
 corporation;
-(c) that the corporation at the time of application to the foreign
-jurisdiction is not in breach of any duty or obligation imposed upon it
-by this Ordinance or any other law of Nevis; and
-(d) that the transfer of domicile to the foreign jurisdiction is made in
-good faith and will not serve to hinder, delay or defraud existing
-shareholders or other parties in interest; and
-(e) a consent and agreement by the corporation that it may be served with
-process in Nevis in any proceeding arising out of actions or omissions
-occurring prior to its departure from Nevis, which agreement shall
-include the appointment of the Registrar of Companies as the agent of
-the corporation to accept such service of process and shall set forth an
-address to which a copy of such process shall be forwarded by mail.
-[Amended by Ordinances 2/1989 and 2/1994]
+(d) no liability or obligation due or to become due, claim or demand for
+any cause existing against any such constituent corporation, or any
+shareholder, officer or director thereof, shall be released or impaired
+by such merger or consolidation.
+(e) no legal action then pending by or against any such constituent
+corporation, or any shareholder, officer or director thereof, shall abate
+or be discontinued by such merger or consolidation, but may be
+enforced, prosecuted, settled or compromised as if such merger or
+consolidation had not occurred, or such surviving or consolidated
+corporation may be substituted in such action or special proceeding in
+place of any constituent corporation;
+
+(f) in the case of a merger, the Articles of Incorporation of the surviving
+corporation shall be automatically amended to the extent, if any, that
+changes in its Articles of Incorporation are set forth in the plan of
+merger;
+(g) in the case of a consolidation, the statements set forth in the Articles of
+Consolidation and which are required or permitted to be set forth in
+the Articles of Incorporation of a corporation incorporated under this
+Ordinance, shall be its Articles of Incorporation; and
+(h) unless otherwise provided in the Articles of Merger or Articles of
+Consolidation, a constituent corporation which is not the surviving
+corporation or the consolidated corporation, ceases to exist and is
+dissolved.

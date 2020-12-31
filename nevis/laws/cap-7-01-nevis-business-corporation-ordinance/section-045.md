@@ -1,8 +1,13 @@
-45. Qualification of directors.
-(1) The articles of incorporation may prescribe special qualifications for directors,
-and unless otherwise provided in the articles of incorporation, directors may be natural
-persons, or corporations, of any nationality and need not be residents of Nevis or
-shareholders of the corporation.
-(2) Alternate or substitute directors may be appointed provided that the terms and
-conditions under which such appointments shall be made are set forth in the articles of
-incorporation or bylaws.
+Payment for shares.
+45.
+(1) Neither obligations of the subscriber for future payments nor future service
+shall constitute payment or part payment for shares of a corporation.
+
+(2) Certificates for shares may not be issued until the full amount of
+consideration therefor has been paid.
+
+(3) When the consideration for shares has been paid in full and the name of
+such subscriber has been entered in the register of shareholders, that subscriber shall
+be entitled to all rights and privileges of a holder of such shares and to a certificate
+representing his shares and such shares shall be deemed fully paid and non-
+assessable.

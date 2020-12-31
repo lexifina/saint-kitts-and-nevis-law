@@ -1,10 +1,16 @@
-3. Application of the Ordinance.
-(1) Any corporation or company created prior to the effective date of this Ordinance
-may at any time subject itself to the provisions of this Ordinance by amending its articles
-of incorporation in accordance with the manner prescribed by Part IX.
-(2) Any corporation formed or subject to this Ordinance which does business in
-Nevis shall be subject to and comply with all requirements of the Companies Act (Cap.
-21.03) in the same manner as a company formed thereunder.
-(3) A corporation to which the Banking Law or Insurance Law is applicable shall
-also be subject to this Ordinance, but the Banking Law or Insurance Law, as the case may
-be, shall prevail over any conflicting provisions of this Ordinance.
+Application of the Ordinance.
+3.
+(1) A corporation incorporated or subject to this Ordinance which does
+business in Saint Christopher and Nevis shall be subject to and comply with all
+requirements of the Companies Ordinance, Cap. 7.06 (N) in the same manner as a
+Nevis Company.
+
+(2) A corporation to which the Nevis International Insurance Ordinance,
+Cap.7.07 (N) is applicable shall also be subject to this Ordinance, but the provisions
+of the Nevis International Insurance Ordinance, Cap.7.07 (N), shall prevail where
+those provisions conflict with the provisions of this Ordinance.
+
+(3) In construing this Ordinance, any part or section hereof, the High Court,
+any court of competent jurisdiction and any other person shall refer to the common
+law, the Regulations to this Ordinance or to the construction of similar laws in other
+jurisdictions.

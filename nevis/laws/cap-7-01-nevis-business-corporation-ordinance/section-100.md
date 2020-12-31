@@ -1,32 +1,54 @@
-100. Winding up affairs of corporation after dissolution.
-(1) All corporations, whether they expire by their own limitations or are otherwise
-dissolved, shall nevertheless be continued for the term of three years from such expiration
-or dissolution as bodies corporate for the purpose of prosecuting and defending suits by or
-against them, and of enabling them gradually to settle and close their business, to dispose
-of and convey their property, to discharge their liabilities, and to distribute to the
-62 Cap 7.01
-(N)
-shareholders any remaining assets, but not for the purpose of continuing the business for
-which the corporation was organized.
-(2) With respect to any action, suit, or proceeding begun by or against the
-corporation either prior to or within three years after the date of its expiration or
-dissolution, and not concluded within such period, the corporation shall be continued as a
-body corporate beyond that period for the purpose of concluding such action, suit or
-proceeding and until any judgment, order, or decree therein shall be fully executed.
-(3) Upon the dissolution of any corporation, or upon the expiration of the period of
-its corporate existence, the directors shall be trustees thereof, with full power to settle the
-affairs, collect the outstanding debts, sell and convey the property, real and personal, as
-may be required by the laws of the jurisdiction where situated, prosecute and defend all
-such suits as may be necessary or proper for the purposes aforesaid, distribute the money
-and other property among the shareholders after paying or adequately providing for
-payment of its liabilities and obligations, and do all other acts which might be done by the
-corporation, before dissolution, that may be necessary for the final settlement of the
-unfinished business of the corporation.
-(4) At any time within three years after the filing of the articles of dissolution, the
-High Court, in a special proceeding instituted under this section, upon the petition of the
-corporation, or of a creditor, claimant, director, officer, shareholder, subscriber for shares,
-or incorporator or any other person in interest, may continue the liquidation of the
-corporation under the supervision of the court in Nevis and may make all such orders as it
-may deem proper in all matters in connection with the dissolution or in winding up the
-affairs of the corporation, including the appointment or removal of a receiver, who may be
-a director, officer or shareholder of the corporation.
+Shareholders’ derivative actions.
+100. (1) An action may be brought in the right of a corporation to procure a
+judgment in its favour, by a holder of shares or holder of voting trust certificates of
+the corporation or holder of a beneficial interest in such shares or certificates.
+
+(2) In any such action, it shall be made to appear that the plaintiff is such a
+holder at the time of bringing the action and that he was such a holder at the time of
+the transaction of which he complains, or that his shares or his interest therein
+devolved upon him by operation of law.
+
+(3) In any such action, the complaint shall set forth with particularity the
+efforts of the plaintiff to secure the initiation of such action by the board of directors
+or the reasons for not making such effort.
+
+(4) Such action shall not be discontinued, compromised or settled, without the
+approval of the court having jurisdiction of the action.
+
+(5) If the court shall determine that the interests of the shareholders or any
+class thereof will be substantially affected by such discontinuance, compromise, or
+settlement, the court, in its discretion, may direct that notice, by publication or
+otherwise, shall be given to the shareholders or class thereof whose interests it
+determines will be so affected; if notice is so directed to be given, the court may
+determine which one (1) or more of the parties to the action shall bear the expense of
+giving such notice, in such amount as the court shall determine and find to be
+reasonable in the circumstances, and the amount of such expense shall be awarded as
+special costs of the action and recoverable in the same manner as statutory taxable
+costs.
+
+(6) If the action on behalf of the corporation was successful, in whole or in
+part, or if anything was received by the plaintiff or claimant as a result of a judgment,
+compromise or settlement of the action or claim, the court may award the plaintiff or
+claimant reasonable expenses, including reasonable attorneys’ fees, and shall direct
+him to account to the corporation for the remainder of the proceeds so received by
+him.
+
+(7) In any action authorised by this section, if the plaintiff holds less than five
+percent (5%) of any class of the outstanding shares or holds voting trust certificates or
+a beneficial interest in shares representing less than five percent (5%) of any class of
+such shares, then unless the shares, voting trust certificates or beneficial interest of
+such plaintiff has a fair value in excess of One Hundred and Thirty Five Thousand
+dollars ($135,000.00) or Fifty Thousand Dollars United States Currency (US
+$50,000)), the corporation in whose right such action is brought shall be entitled at
+any stage of the legal action before final judgment to require the plaintiff to give
+security for the reasonable expenses, including attorneys’ fees, which may be
+incurred by it in connection with such action, in such amount as the court having
+jurisdiction of such action shall determine upon the termination of such action.
+
+(8) The amount of such security which may be required to be given by the
+plaintiff under subsection (7) may from time to time be increased or decreased in the
+discretion of the court having jurisdiction of such action, upon showing that the
+security provided has or may become inadequate or excessive.
+
+PART X
+CORPORATE RECORDS AND REPORTS

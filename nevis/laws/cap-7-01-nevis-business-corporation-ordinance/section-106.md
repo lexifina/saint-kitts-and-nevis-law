@@ -1,10 +1,19 @@
-106. Certificate of Permission to Transfer Domicile.
-The Application to Transfer shall be submitted to the Registrar of Companies
-together with
-(a) a certificate of good standing issued by an authorised officer of the
-Foreign Domicile such certificate to be issued no earlier than sixty
-days prior to its submission to the Registrar of Companies; and
-(b) a certified copy of the Articles of Incorporation, with amendments, if
-any, and if said documents are not in English, an English translation
-thereof under oath of the translator.
-[Amended by Ordinances 61985, 2/1989 & 3/2009]
+Enforcement of right of inspection.
+106. (1) Upon refusal of a lawful demand for inspection of books and records
+required to be maintained under this Ordinance, the person making the demand may
+apply to the High Court for an order directing the corporation to show cause why an
+order should not be granted permitting such inspection by the applicant.
+
+(2) Upon the return day of the order to show cause, the High Court shall hear
+the parties summarily, by affidavit or otherwise, and if it appears that the applicant is
+qualified and entitled to such inspection, the High Court shall grant an order
+compelling such inspection and awarding such further relief as the High Court may
+deem just and proper.
+
+(3) On order of the High Court issued under this section, all officers and
+agents of the corporation shall produce such records ordered to be produced in their
+custody or power, under penalty of punishment for contempt of court.
+
+(4) All expenses incurred as a result of the production of records in
+accordance with subsection (3) shall be defrayed by the applicant, unless the High
+Court orders them to be paid or shared by the corporation.

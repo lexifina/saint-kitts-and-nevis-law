@@ -1,26 +1,47 @@
-94. Sale, lease, exchange or other disposition of assets.
-(1) A sale, lease, exchange or other disposition of all or substantially all the assets
-of a corporation, if not made in the usual or regular course of the business actually
-conducted by such corporation, shall be authorized only in accordance with the following
-procedure:
-(a) the board of directors shall approve the proposed sale, lease,
-exchange or other disposition and direct its submission to a vote of
-shareholders;
-56 Cap 7.01
-(N)
-(b) notice of meeting shall be given to each shareholder, whether or not,
-entitled to vote; and
-(c) at such meeting the shareholders may authorize such sale, lease,
-exchange or other disposition and may fix or may authorize the board
-to fix any or all terms and conditions thereof and the consideration to
-be received by the corporation therefor.
-(2) Such authorization shall require the affirmative vote of the holders of two-thirds
-of the shares of the corporation entitled to vote thereon unless any class of shares is
-entitled to vote thereon as a class, in which event such authorization shall require the
-affirmative vote of the holders of a majority of the shares of each class of shares entitled to
-vote as a class thereon and of the total shares entitled to vote thereon.
-(3) The board of directors may authorize any mortgage or pledge of, or the creation
-of a security interest in, all or any part of the corporate property, or any interest therein,
-wherever situated.
-(4) Unless the articles of incorporation provide otherwise, no vote or consent of
-shareholders shall be required to authorize such action by the board of directors.
+Qualification of voters.
+94.
+(1) Every registered shareholder as of the record date and every holder of
+bearer shares who, as of the record date, has qualified for voting, shall be entitled at
+every meeting of shareholders to one (1) vote for every share standing in their name,
+unless otherwise provided in the Articles of Incorporation.
+
+(2) Treasury shares are not shares entitled to vote or to be counted in
+determining the total number of outstanding shares.
+
+(3) Shares of a parent corporation held by a subsidiary corporation are not
+shares entitled to vote or to be counted in determining the total number of outstanding
+shares.
+
+(4) Shares held by an administrator, executor, guardian, conservator,
+committee, or other fiduciary, except a trustee, may be voted by him, either in person
+or by proxy, without transfer of such shares into his name.
+
+(5) Shares held by a trustee may be voted by him, either in person or by proxy,
+only after the shares have been transferred into his name as trustee or into the name of
+his nominee.
+
+(6) Shares by or under the control of a receiver may be voted by him without
+the transfer thereof into his name if authority to act is contained in an order of the
+court by which such receiver was appointed.
+
+(7) A shareholder whose shares are pledged shall be entitled to vote such
+shares until the shares have been transferred into the name of the pledgee, or a
+nominee of the pledgee.
+
+(8) Unless otherwise provided in, and subject to, a written agreement or the
+Bylaws or Articles of Incorporation, a bearer shareholder whose shares are pledged
+shall be entitled to vote such shares until they are delivered to the pledgee, or a
+nominee of the pledgee.
+
+(9) Shares in the name of another corporation of any type or kind may be
+voted by such officer, agent or proxy as the Bylaws of such other corporation may
+provide, or, in the absence of such provision, as the board of directors of such other
+corporation may determine.
+
+(10) The Articles of Incorporation may provide, except as limited by section
+36, either absolutely or conditionally, that the holder of any designated class or series
+of shares shall not be entitled to vote, or it may otherwise limit or define the
+respective voting powers of the several classes or series of shares, and, except as
+otherwise provided in this Ordinance, such provisions of such Articles shall prevail,
+according to their tenor in all elections and in all proceedings, over the provisions of
+this Ordinance which authorise any action by the shareholders.

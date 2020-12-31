@@ -1,5 +1,6 @@
-126. Savings Provision.
-This Ordinance shall not affect any cause of action, liability, penalty, or action or
-special proceeding which on the effective date of this Ordinance is accrued, existing,
-incurred or pending, but the same may be asserted, enforced, prosecuted, or defended as if
-this Ordinance had not been enacted.
+Execution of Application to Transfer Domicile to Nevis.
+126. The Application to Transfer Domicile to Nevis shall be in the English
+language and notwithstanding the requirements of section 4, shall be signed by any
+person performing functions equivalent to those of any officer or director, however
+named or described and who is authorised to sign such Application to Transfer
+Domicile to Nevis on behalf of the corporation.

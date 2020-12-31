@@ -1,14 +1,29 @@
-76. Requirement for keeping books of account, minutes and records of
-shareholders.
-(1) Every corporation formed under this Ordinance shall keep correct and complete
-books and records of account and shall keep minutes of all meetings of shareholders, of
-actions taken on consent by shareholders, of all meetings of the board of directors, of
-actions taken on consent by directors and of meetings of the executive committee, if any.
-(2) Every corporation formed under this Ordinance shall keep a record containing
-the names and addresses of all registered shareholders, the number and class of shares held
-by each and the dates when they respectively became the owners of record thereof.
-(3) In addition, any such corporation which issues bearer shares shall maintain a
-record of all certificates issued in bearer form, including the number, class and dates of
-issuance of such certificates.
-(4) Any of the foregoing books, minutes or records may be in written form or in any
-other form capable of being converted into written form within a reasonable time.
+Meetings of the board of directors.
+76.
+(1) Meetings of the board of directors, regular or special, may be held at any
+place within or outside of Nevis, unless otherwise provided by the Articles of
+Incorporation or by the Bylaws.
+
+(2) The time and place for holding meetings of the board of directors may be
+fixed by or under the Bylaws, or if not so fixed, by the board of directors.
+
+(3) Unless otherwise provided by the Bylaws, regular meetings of the board of
+directors may be held without notice if the time and place of such meetings are fixed
+by the Bylaws or the board of directors.
+
+(4) Special meetings of the board of directors may be called in the manner
+provided in the Bylaws and shall be held upon notice to the directors.
+
+(5) The Bylaws may prescribe what shall constitute notice of meeting of the
+board of directors and a notice or waiver of notice need not specify the purpose of
+any regular or special meeting of the board of directors, unless required by the
+Bylaws.
+
+(6) Notice of a meeting need not be given to any director who submits a
+signed waiver of notice whether before or after the meeting, or who attends the
+meeting without protesting the lack of notice.
+
+(7) Where there is a single director of a corporation, then any requirement in
+this Ordinance or in the Articles of Incorporation or Bylaws for a meeting of directors
+for any purpose shall be satisfied where such single director passes a resolution in
+lieu of such meeting.

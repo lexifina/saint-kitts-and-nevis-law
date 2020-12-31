@@ -1,9 +1,8 @@
-86. Effectiveness of amendment.
-(1) Upon filing of the articles of amendment with the Registrar of Companies, the
-amendment shall become effective as of the filing date stated thereon and the articles of
-incorporation shall be deemed to be amended accordingly.
-(2) No amendment shall affect any existing cause of action in favor of or against the
-corporation, or any pending suit to which it shall be a party, or the existing rights of
-persons other than shareholders, and in the event the corporation name shall be changed,
-no suit brought by or against the corporation under its former name shall abate for that
-reason.
+Waiver of notice.
+86.
+(1) A shareholder who submits a signed waiver of notice in person or by
+proxy shall not be entitled to receive notice whether before or after a meeting.
+
+(2) The attendance of a shareholder at a meeting in person or by proxy without
+protesting the lack of notice of such meeting, prior to the conclusion of the meeting,
+shall constitute a waiver of notice by him of that meeting.

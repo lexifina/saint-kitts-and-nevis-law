@@ -1,24 +1,16 @@
-73. Conduct of shareholders’ meetings.
-(1) Unless otherwise provided in the bylaws, the board, in advance of any
-shareholders’ meeting, may appoint one or more inspectors to act at the meeting or any
-adjournment thereof.
-(2) If inspectors are not so appointed, the person presiding at a shareholders’
-meeting may, and on the request of any shareholder entitled to vote thereat shall, appoint
-one or more inspectors.
-(3) In case any person appointed fails to appear or act, the vacancy may be filled by
-appointment made by the board in advance of the meeting or at the meeting by the person
-presiding thereat.
-(4) Each inspector, before entering upon the discharge of his duties, shall take an
-oath faithfully to execute the duties of inspector at such meetings.
-(5) Unless otherwise provided in the bylaws, the inspectors shall determine the
-number of shares outstanding and the voting power of each, the shares represented at the
-meeting, the existence of a quorum, the validity and effect of proxies, and shall receive
-votes, ballots, or consents, hear and determine all challenges and questions arising in
-connection with the right to vote, count and tabulate all votes, ballots or consents,
-determine the results, and do such acts as are proper to conduct the election or vote with
-fairness to all shareholders entitled to vote.
-(6) Unless waived by vote of the shareholders, the inspectors shall make a report in
-writing of any challenge, question or matter determined by them and execute a sworn
-certificate of any fact found by them, and any report or certificates made by them shall be
-prima facie evidence of the facts stated and of the vote as certified by them.
-(N)
+Newly created directorships and vacancies.
+73.
+(1) Newly created directorships resulting from an increase in the number of
+directors and vacancies occurring in the board of directors for any reason except the
+removal of directors without cause may be filled by vote of a majority of the directors
+then in office, although less than a quorum exists, unless the Articles of Incorporation
+or the Bylaws provide that such newly created directorships or vacancies shall be
+filled by vote of the shareholders.
+
+(2) Unless the Articles of Incorporation or the specific provisions of a bylaw
+adopted by the shareholders provide that the board of directors shall fill vacancies
+occurring in the board of directors by reason of the removal of directors without
+cause, such vacancies may be filled only by vote of the shareholders.
+
+(3) A director elected to fill a vacancy shall be elected to hold office for the
+unexpired term of his predecessor.

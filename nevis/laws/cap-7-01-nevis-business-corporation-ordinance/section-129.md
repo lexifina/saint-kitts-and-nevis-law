@@ -1,8 +1,10 @@
-129. Certificate of good standing.
-The Registrar of Companies shall, upon request by any registered agent, issue a
-certificate of good standing under his hand and seal certifying, that a company subject to
-this Ordinance is of good standing if he is satisfied that
-(a) the name of the company is on the Register;
-(b) the company has paid all fees required under this Ordinance; and
-(c) the company is not in contravention of any of the provisions of this
-Ordinance or is in the process of being wound-up and dissolved.
+Departure and jurisdiction of courts after departure.
+129. (1) A corporation incorporated or otherwise existing under or subject to this
+Ordinance may become domiciled in any foreign domicile upon compliance with this
+Ordinance and the laws of the jurisdiction into which the corporation seeks to become
+domiciled.
+
+(2) The transfer of domicile of any corporation from Nevis shall not affect the
+jurisdiction of the High Court to hear and determine any legal action, by or against
+the corporation which occurred before the corporation ceased to be domiciled in
+Nevis.

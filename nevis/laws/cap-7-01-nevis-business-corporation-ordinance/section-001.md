@@ -1,2 +1,3 @@
-1. Short Title.
-This Ordinance shall be known as the Nevis Business Corporation Ordinance.
+Short title.
+1.
+This Ordinance may be cited as the Nevis Business Corporation Ordinance.

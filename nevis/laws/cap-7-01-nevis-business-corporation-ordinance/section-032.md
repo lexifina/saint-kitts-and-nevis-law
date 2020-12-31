@@ -1,27 +1,26 @@
-32. Restrictions on transfer of shares.
-(1) A restriction on the transfer of shares of a corporation may be imposed either by
-the articles of incorporation or by the bylaws or by an agreement among any number of
-shareholders or among such shareholders and the corporation. No restriction so imposed
-shall be binding with respect to shares issued prior to the adoption of the restriction unless
-the holders of such shares are parties to an agreement or voted in favour of the restriction.
-Any restriction which absolutely prohibits the transfer of shares shall be null and void.
-(2) Restrictions on the transfer of shares include those which
-(a) obligate the holder of the restricted shares to offer to the corporation
-or to any other holders of securities of the corporation or to any
-person or to any combination of the foregoing, a prior opportunity, to
-be exercised within a reasonable time, to acquire the restricted shares;
-or
-(b) obligate the corporation or any holder of shares of the corporation or
-any other person or any combination of the foregoing, to purchase at
-a specified price the shares which are the subject of an agreement
-respecting the purchase and sale of the restricted securities.
-(3) Any transfer restriction adopted under this section shall be noted on the face or
-the back of the stock certificate.
-(4) Any person becoming entitled by operation of law or otherwise to a share or
-shares in consequence of the death, insanity or bankruptcy of any shareholder of a
-corporation incorporated under this Ordinance may be registered as a shareholder upon
-such evidence being produced as may reasonably be required by the directors.
-(5) An application by any such person to be registered as a shareholder shall for all
-purposes be deemed a transfer of shares of the deceased, insane or bankrupt shareholder
-and the directors shall treat it as such.
-[Subsections (4)$(5) inserted by Ordinance 2/1994]
+Bylaws.
+32.
+(1) A corporation incorporated under this Ordinance shall have Bylaws.
+
+(2) The initial Bylaws of a corporation may be adopted by the incorporator or
+by its board of directors.
+
+(3) Except as otherwise provided in the Articles of Incorporation, Bylaws may
+be amended, repealed or adopted by vote of the shareholders. If so provided in the
+Articles of Incorporation or in the Bylaws which have been adopted by the
+shareholders, Bylaws may also be amended, repealed or adopted by the board of
+directors, but any Bylaws which have been adopted by the directors may be amended
+or repealed by shareholders entitled to vote thereon.
+
+(4) The Bylaws shall contain appropriate procedural provisions respecting the
+rights and obligations of bearer shareholders as set forth in section 24, in the event
+the Articles of Incorporation do not contain such provisions.
+
+(5) The Bylaws may contain any provision relating to the business of the
+corporation, the conduct of its affairs, its rights or powers or the rights or powers of
+its shareholders, directors or officers, not inconsistent with this Ordinance, any other
+Ordinance of Nevis, any Act of Saint Christopher and Nevis or the Articles of
+Incorporation.
+
+PART V
+AMENDMENTS TO ARTICLES OF INCORPORATION

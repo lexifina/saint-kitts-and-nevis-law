@@ -1,29 +1,48 @@
-43. Reduction of stated capital by action of the board.
-(1) Except as otherwise provided in the articles of incorporation, the board may at
-any time reduce the stated capital of a corporation by
-(a) eliminating from stated capital amounts previously transferred by the
-board from surplus to stated capital and not allocated to any
-designated class or series of shares;
-(b) eliminating any amount of stated capital represented by issued shares
-having a par value to the extent that the stated capital exceeds the
-aggregate par value of such shares; or
-(c) reducing the amount of stated capital represented by issued shares
-without par value.
-(2) If, however, the consideration for the issue of shares without par value was fixed
-by the shareholders under this Part, the board shall not reduce the stated capital represented
-by such shares except to the extent, if any, that the board was authorized by the
-shareholders to allocate any portion of such consideration to surplus.
-(3) No reduction of stated capital shall be made under this section unless after such
-reduction the stated capital exceeds the aggregate preferential amounts payable upon
-involuntary liquidation upon all issued shares having preferential rights in the assets plus
-the par value of all other issued shares with par value.
-(4) When a reduction of stated capital has been effected under this section, the
-amount of such reduction shall be disclosed in the next financial statement covering the
-period in which such reduction is made that is furnished by the corporation to all its
-shareholders, or, if practicable, in the first notice of dividend or share distribution that is
-furnished to the holder of each class or series of its shares between the date of such
-reduction and the next such financial statement, and in any event to all its shareholders
-within six months of the date of such reduction.
-30 Cap 7.01
-(N)
-PART VI — DIRECTORS AND MANAGEMENT
+Subscription for shares.
+43.
+(1) A subscription for shares of a corporation to be incorporated shall be
+irrevocable for a period of six (6) months from its date unless otherwise provided by
+the terms of the subscription agreement or unless all of the subscribers consent to the
+revocation of such subscription.
+
+(2) A subscription, whether made before or after the incorporation of a
+corporation, shall not be enforceable unless in writing and signed by the subscriber.
+
+(3) Unless otherwise provided in the subscription agreement, subscriptions for
+shares, whether made before or after the incorporation of a corporation, shall be paid
+in full at such time, or in such instalments and at such times, as shall be determined
+by the board of directors.
+
+(4) A call made by the board of directors for payment on subscriptions shall
+be uniform as to all shares of the class or as to all shares of the same series, as the
+case may be.
+
+(5) In case of default in the payment of any instalment or call when such
+payment is due, the corporation may proceed to collect the amount due in the same
+manner as any debt due the corporation.
+
+(6) The Bylaws may prescribe a penalty for failure to pay instalments or calls
+that may become due, but no penalty working a forfeiture of a subscription, or of the
+amounts paid thereon, shall be declared as against any subscriber unless the amount
+due thereon shall remain unpaid for a period of thirty (30) days after written demand
+has been made therefor.
+
+(7) A written demand under subsection (6) shall be deemed to be made when
+sent via registered mail addressed to the subscriber at the subscriber ’s last known
+address.
+
+(8) In the event of the sale of any shares by reason of any forfeiture, the excess
+of proceeds realised over the amount due and unpaid on such shares shall be paid to
+the delinquent subscriber or to his legal representative.
+
+(9) If a prospective purchaser does not offer a cash price sufficient to pay the
+full balance owed by the delinquent subscriber plus the expenses incidental to such
+sale, the shares subscribed for shall be cancelled and restored to the status of
+authorised but unissued shares and all previous payments thereon shall be forfeited to
+the corporation and transferred to surplus.
+
+(10) Subscriptions for shares are transferable unless otherwise provided in a
+subscription agreement.
+
+(11) On incorporation of a corporation, an incorporator may subscribe to a
+minimum of one (1) share of the authorised share capital of the corporation.

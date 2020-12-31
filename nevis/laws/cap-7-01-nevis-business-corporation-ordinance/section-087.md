@@ -1,14 +1,11 @@
-87. Right of dissenting shareholders to payment.
-A holder of any adversely affected shares who does not vote on or consent in
-writing to an amendment to the articles of incorporation shall, subject to and by complying
-with the provisions of section 96, have the right to dissent and to receive payment for such
-shares, if the articles of amendment
-(a) alter or abolish any preferential right of any outstanding shares
-having preferences;
-(b) create, alter, or abolish any provision or right in respect of the
-redemption of any outstanding shares;
-(c) alter or abolish any preemptive right of such holder to acquire shares
-or other securities; or
-(d) exclude or limit the right of such holder to vote on any matter, except
-as such right may be limited by the voting rights given to new shares
-then being authorized of any existing or new class.
+Action by shareholders without a meeting.
+87.
+(1) Any action required by this Ordinance to be taken at a meeting of
+shareholders of a corporation, or any action which may be taken at a meeting of the
+shareholders, may be taken without a meeting if a consent in writing, setting forth the
+action so taken, is signed by all the shareholders entitled to vote with respect to the
+subject matter thereof.
+
+(2) The written consent of the shareholders under subsection (1) shall have the
+same effect as a unanimous vote of shareholders, and may be stated as such in any
+instruments which are filed with the Registrar of Corporations under this Ordinance.

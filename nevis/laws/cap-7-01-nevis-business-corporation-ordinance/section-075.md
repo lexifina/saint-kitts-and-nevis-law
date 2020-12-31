@@ -1,42 +1,52 @@
-75. Shareholders’ derivative actions.
-(1) An action may be brought in the right of a corporation to procure a judgment in
-its favor, by a holder of shares or holder of voting trust certificates of the corporation or
-holder of a beneficial interest in such shares or certificates.
-(2) In any such action, it shall be made to appear that the plaintiff is such a
-holder at the time of bringing the action and that he or she was such a holder at the time of
-the transaction of which he or she complains, or that his or her shares or his or her interest
-therein devolved upon him or her by operation of law.
-(3) In any such action, the complaint shall set forth with particularity the efforts of
-the plaintiff to secure the initiation of such action by the board of directors or the reasons
-for not making such effort.
-(4) Such action shall not be discontinued, compromised or settled, without the
-approval of the court having jurisdiction of the action.
-(5) If the court shall determine that the interests of the shareholders or any class
-thereof will be substantially affected by such discontinuance, compromise, or settlement,
-the court, in its discretion, may direct that notice, by publication or otherwise, shall be
-given to the shareholders or class thereof whose interests it determines will be so affected;
-if notice is so directed to be given, the court may determine which one or more of the
-parties to the action shall bear the expense of giving such notice, in such amount as the
-court shall determine and find to be reasonable in the circumstances, and the amount of
-such expense shall be awarded as special costs of the action and recoverable in the same
-manner as statutory taxable costs.
-(6) If the action on behalf of the corporation was successful, in whole or in part, or
-if anything was received by the plaintiff or claimant as a result of a judgment, compromise
-or settlement of the action or claim, the court may award the plaintiff or claimant
-reasonable expenses, including reasonable attorneys’ fees, and shall direct him to account
-to the corporation for the remainder of the proceeds so received by him.
-(7) In any action authorized by this section, if the plaintiff holds less than five
-percent of any class of the outstanding shares or holds voting trust certificates or a
-beneficial interest in shares representing less than five percent of any class of such shares,
-then unless the shares, voting trust certificates or beneficial interest of such plaintiff has a
-fair value in excess of one hundred thirty-five thousand dollars, the corporation in whose
-right such action is brought shall be entitled at any stage of the proceedings before final
-judgment to require the plaintiff to give security for the reasonable expenses, including
-attorneys’ fees, which may be incurred by it in connection with such action, in such
-amount as the court having jurisdiction of such action shall determine upon the termination
-of such action.
-(8) The amount of such security may thereafter from time to time be increased or
-decreased in the discretion of the court having jurisdiction of such action upon showing
-that the security provided has or may become inadequate or excessive.
-(N)
-PART VIII — CORPORATE RECORDS AND REPORTS
+Quorum of the board of directors.
+75.
+(1) Unless a greater proportion is required by the Articles of Incorporation, a
+majority of the entire board of directors present, in person or by proxy, at a meeting
+duly assembled, shall constitute a quorum for the transaction of business or of any
+specified item of business, except that the Articles of Incorporation or the Bylaws
+shall not require unanimity and may fix the quorum at less than a majority of the
+entire board of directors but not less than one-third thereof.
+
+(2) The vote of the majority of the directors present in person or by proxy at a
+meeting at which a quorum is present shall be the act of the board of directors, unless
+the Articles of Incorporation require the vote of a greater number.
+
+(3) A proxy shall be given in an instrument in writing by any mechanical,
+electronic or digital form of communication now known or hereinafter invented or
+adopted.
+
+(4) Unless otherwise restricted by the Articles of Incorporation or Bylaws, any
+action required or permitted to be taken at any meeting of the board of directors or of
+any committee thereof may be taken without a meeting if all of the board of directors
+or the members of the committee, as the case may be, consent thereto in writing and
+the writing or writings are filed with the minutes of the proceedings of the board of
+directors or any committee.
+
+(5) Unless restricted by the Articles of Incorporation or Bylaws, the board of
+directors or any committee thereof may participate in a meeting of the board of
+directors or any committee by means of any methods of instantaneous oral
+communication now known or hereinafter invented or adopted by means of which all
+persons participating in the meeting can hear each other, and participation in a
+meeting pursuant to this section shall constitute presence in person at such meeting.
+
+(6) The Articles of Incorporation may contain provisions specifying either or
+both of the following—
+(a) that the proportion of directors that shall constitute a quorum for the
+transaction of business or of any specified item of business shall be
+greater than the proportion prescribed by subsection (1) in the absence
+of such provision but less than the total number of directors; and
+(b) that the proportion of votes of directors that shall be necessary for the
+transaction of business or of any specified item of business shall be
+greater than the proportion prescribed by subsection (2) in the absence
+of such provision but less than the total number of directors.
+
+(7) An amendment of the Articles of Incorporation which adds a provision
+permitted by subsection (6) or which changes or strikes out such a provision, shall be
+authorised at a meeting of shareholders by vote of the holders of two-thirds of all
+outstanding shares entitled to vote thereon, or of such greater proportion of shares, or
+class or series of shares, as may be provided specifically in the Articles of
+Incorporation for adding, changing, or striking out a provision permitted by
+subsection (6).
+
+(8) This section shall not be applicable in the case where there is one (1)
+director of a corporation which is subject to this Ordinance.

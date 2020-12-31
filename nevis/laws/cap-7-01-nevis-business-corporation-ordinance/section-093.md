@@ -1,34 +1,13 @@
-93. Merger or consolidation of domestic and foreign corporations.
-(1) One or more foreign corporations may be merged or consolidated with one or
-more domestic corporations in the following manner, if such merger or consolidation is
-permitted by the laws of the jurisdiction under which each such foreign corporation is
-established,
-(a) each domestic corporation shall comply with the provisions of this
-Ordinance with respect to the merger or consolidation, as the case
-may be, of domestic corporations and each foreign corporation shall
-comply with the applicable provisions of the laws of the jurisdiction
-under which it is organized;
-(b) if the surviving or consolidated corporation is to be governed by the
-laws of any jurisdiction, other than Nevis, it shall file with the
-Registrar of Companies
-(i) an agreement that it will promptly pay to the dissenting
-shareholders of any such domestic corporation the amount, if
-any, to which they shall be entitled under the provisions of this
-Ordinance with respect to the rights of dissenting shareholders;
-(ii) a certificate of merger or consolidation issued by the appropriate
-official of the foreign jurisdiction.
-(2) The effect of such merger or consolidation shall be the same as in the case of the
-merger or consolidation of domestic corporations if the surviving or consolidated
-corporation is to be governed by the laws of this jurisdiction.
-(3) If the surviving consolidated corporation is to be governed by the laws of any
-jurisdiction, other than Nevis, the effect of such merger or consolidation shall be the same
-as in the case of the merger or consolidation of domestic corporations except insofar as the
-laws of such other jurisdiction provide otherwise.
-(4) The effective date of a merger or consolidation in cases where the surviving or
-consolidated corporation is to be governed by the laws of any jurisdiction, other than
-Nevis, shall be determined by the filing requirements and laws of such other jurisdiction.
-(5) The procedure for the merger of a sudsidiary corporation or corporation under
-section 91 shall be available where either a subsidiary corporation or the corporation
-owning at least ninety percent of the outstanding shares of each class of a subsidiary is a
-foreign corporation, and such merger is permitted by the laws of the jurisdiction under
-which such foreign corporation is incorporated.
+Register of shareholders at meetings.
+93.
+(1) A register of registered shareholders as of the record date, and of holders
+of bearer shares who as of the record date have qualified for voting, certified by the
+officer responsible for its preparation or by a transfer agent, shall be produced at any
+meeting of shareholders upon request of any shareholder at the meeting or prior
+thereto.
+
+(2) If the right to vote at any meeting is challenged, the inspector of election,
+or person presiding thereat, shall require such register of shareholders to be produced
+as evidence of the right of the persons challenged to vote at such meeting, and all
+persons who appear from such register to be shareholders entitled to vote thereat may
+vote at such meeting.

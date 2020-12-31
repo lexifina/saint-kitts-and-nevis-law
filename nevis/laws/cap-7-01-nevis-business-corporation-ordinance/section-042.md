@@ -1,30 +1,35 @@
-42. Reacquired shares.
-(1) Shares that have been issued and have been purchased, redeemed or otherwise
-reacquired by a corporation shall be cancelled if they are reacquired out of stated capital,
-or if they are converted shares, or if the articles of incorporation require that such shares be
-cancelled upon reacquisition.
-(2) Any shares reacquired by the corporation and not required to be cancelled may
-be either retained as treasury shares or cancelled by the board at the time of reacquisition
-or at any time thereafter.
-(3) Neither the retention of reacquired shares as treasury shares, nor their
-subsequent distribution to shareholders or disposition for a consideration shall change the
-stated capital, and treasury shares may be disposed of for such consideration as the
-directors may fix.
-(4) When treasury shares are disposed of for a consideration, the surplus shall be
-increased by the full amount of the consideration received.
-(N)
-(5) When reacquired shares other than converted shares are cancelled, the stated
-capital of the corporation shall be reduced by the amount of stated capital then represented
-by the shares so cancelled.
-(6) The amount by which stated capital has been reduced by cancellation of
-reacquired shares during a stated period of time shall be disclosed in the next financial
-statement covering such period that is furnished by the corporation to all its shareholders,
-or if practicable, in the first notice of dividend or share distribution that is furnished to the
-holders of each class or series of its shares between the end of the period and the next such
-financial statement, and in any event to all its shareholders within six months of the date of
-the reduction of capital.
-(7) Shares cancelled under this section shall be restored to the status of authorized
-but unissued shares, except that if the articles of incorporation prohibit the reissue of any
-shares required or permitted to be cancelled under this section, the board shall approve and
-deliver to the Registrar of Companies articles of amendment under Part IX eliminating
-such shares from the number of authorized shares.
+Restriction on transfer of shares.
+42.
+(1) A restriction on the transfer of shares of a corporation may be imposed
+either by the Articles of Incorporation or by the Bylaws or by an agreement among
+any number of shareholders or among such shareholders and the corporation.
+
+(2) A restriction imposed pursuant to subsection (1) shall not be binding with
+respect to shares issued prior to the adoption of the restriction unless the holders of
+such shares are parties to an agreement or voted in favour of the restriction.
+
+(3) A restriction which absolutely prohibits the transfer of shares shall be null
+and void.
+
+(4) Restrictions on the transfer of shares include those which—
+(a) obligate the holder of the restricted shares to offer to the corporation or
+to any other holders of securities of the corporation or to any person or
+to any combination of the foregoing, a prior opportunity, to be
+exercised within a reasonable time, to acquire the restricted shares; or
+(b) obligate the corporation or any holder of shares of the corporation or
+any other person or any combination of the foregoing, to purchase at a
+specified price the shares which are the subject of an agreement
+respecting the purchase and sale of the restricted securities.
+
+(5) Any transfer restriction adopted under this section shall be noted on the
+share certificate, if any, or on any written document evidencing the share transfer, and
+in the corporation’s register of shareholders.
+
+(6) A person becoming entitled by operation of law or otherwise to a share or
+shares in consequence of the death, insanity or bankruptcy of any shareholder of a
+corporation incorporated under this Ordinance may be registered as a shareholder
+upon such evidence being produced as may reasonably be required by the directors.
+
+(7) An application by a person, who becomes entitled under subsection (6), to
+be registered as a shareholder, shall for all purposes be deemed a transfer of shares of
+the deceased, insane or bankrupt shareholder and the directors shall treat it as such.
