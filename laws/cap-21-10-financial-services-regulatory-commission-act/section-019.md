@@ -1,4 +1,6 @@
+Terrorism and the Financing of Terrorist Activity
 19.
-Duration of appointment.
-The appointment of a Commissioner shall be for a period not exceeding three years,
-subject to reappointment for any further period and to staggering of appointments.
+Terrorists often control funds from a variety of sources around the world and
+employ increasingly sophisticated techniques to move these funds between
+jurisdictions. In doing so, they require the services of skilled professionals
+such as accountants, bankers and lawyers.

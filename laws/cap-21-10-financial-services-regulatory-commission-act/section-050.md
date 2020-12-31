@@ -1,3 +1,5 @@
 50.
-Amendment of Schedules.
-The Minister may by Order published in the Gazette amend Schedules 1, 2 and 3.
+Subject to paragraphs 61 and 62, if documentation is to be in the
+intermediary’s name, or if documentation is to be in the customer’s name but
+the intermediary has power to operate any bank, securities or investment
+account, the intermediary shall also be treated as a verification subject.

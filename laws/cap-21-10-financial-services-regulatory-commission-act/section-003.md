@@ -1,36 +1,71 @@
+The Financial Services Regulatory Commission Act, Cap. 21.10
 3.
-Establishment and objectives of the Commission.
-(1) There is established a Commission to be known as the Financial Services
-Regulatory Commission.
-(2) The Commission shall be a body corporate having perpetual succession and a
-common seal and may sue and be sued in its corporate name.
-(3) The affixing of the common seal of the Commission shall be in the presence of
-and witnessed by the Chairperson, or any person authorised in writing by the Chairperson.
-(4) The objects of the Commission are
-(a)
-the maintaining of public confidence in the financial system operating
-in Saint Christopher and Nevis;
-(b)
-the promoting of public understanding
-and
-awareness
-of
-the
-financial system operating in Saint Christopher and Nevis including
-the awareness of different kinds of investments or other financial
-dealings and the provision of appropriate information and advice; and
-(c)
-the securing of the appropriate degree of protection for consumers
-having regard to
+The Commission was established under the Financial Services Regulatory
+Commission Act, Cap. 21.10 as the ultimate regulatory body for financial
+services, anti-money laundering and combating terrorist financing within the
+Federation.
 
-(i) the differing degrees of risk involved in different kinds of
-investments or other transactions;
+The Commission is responsible, amongst its other duties, for the following—
+•
+maintaining a general review of the operations of all regulated entities;
+•
+monitoring financial services business carried on in or from within Saint
+Kitts and Nevis and for taking action against persons carrying on
+unauthorised business;
+•
+monitoring compliance by regulated persons with the Proceeds of Crime
+Act, Cap. 4.28, the Anti-Terrorism Act, Cap. 4.02 and such other Acts,
+regulations, codes or guidelines relating to money laundering or the
+financing of terrorism that are set out in Schedule 1;
+The Commission is comprised of seven (7) members, including persons drawn
+from the Ministry of Finance on both islands as well as nominees from the
+Central Bank, the Ministry of Legal Affairs and the Financial Intelligence Unit.
+SAINT
+CHRISTOPHER
+AND
+NEVIS
+FINANCIAL
+SERVICES
+REGULATORY COMMISSION
+The Director,
+Financial Services Regulatory Commission,
+P O Box 846,
+Rams Complex,
+Stoney Grove
+Nevis, West Indies
+Telephone: (1 869) 469 7630
+Facsimile: (1 869) 469 7077
+E mail: fscomm@caribcable.com
+In the exercise of its functions, the Commission is guided primarily by the
+following principles:
 
-(ii) the differing degrees of experience and expertise that different
-consumers may have in relation to different kinds of regulated
-activity;
-
-Act
-
-(iii) the need that consumers may have for advice and for accurate
-information.
+•
+The reduction of risk to the public of financial loss due to dishonesty,
+incompetence or malpractice by the financial unsoundness of persons
+carrying on the business of financial services;
+•
+The protection and enhancement of the reputation and integrity of the
+Federation in commercial and financial matters; and
+•
+The best economic interests of the Federation.
+Regulated businesses carrying on financial services are required to submit
+reports to the Commission. These include a certificate of compliance with anti-
+money laundering regulations, to be submitted annually together with the
+audited financial statements (See Appendix L).
+The Commission, as the body set up under Federal law “to take such steps as
+the Commission considers necessary or expedient for the development and
+effective regulation and supervision of finance business in Saint Christopher
+and Nevis” and to “have regard to the protection and enhancement of the
+reputation and integrity of Saint Christopher and Nevis in commercial and
+financial matters”, takes the following view—
+•
+A critical factor in the success of our anti-money laundering and counter
+financing of terrorism initiatives is the establishment of a culture of
+compliance and due diligence throughout the entire business community,
+both regulated and unregulated. In order to demonstrate compliance with
+the 2003 revised forty recommendations of the Financial Action Task Force
+(FATF) in reference to money laundering and the nine special
+recommendations on combating terrorist financing, the Regulators
+appointed by the Commission will regularly conduct a programme of on-
+site examinations to monitor compliance of all businesses engaged in
+financial services with these Guidance Notes.

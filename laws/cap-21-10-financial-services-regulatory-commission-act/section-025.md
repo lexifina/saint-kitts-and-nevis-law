@@ -1,13 +1,14 @@
 25.
-Financial year, budget and plan of action.
-(1) The financial year of the Commission commences on 1st January and ends on
-31st December in each year.
-(2) The Commission shall not later than October 31st in each year cause to be
-prepared and shall adopt and submit to the Minister
-(a)
-a budget with the estimates of its income and expenditure; and
-(b)
-a plan of action,
+A regulated business must implement its AML/CFT/CPF policies and
+procedures manual and update it as required to take into account new and
+emerging risks and amendments to relevant legislation. The manual must have
+regard to—
 
-Act
-for each operational department of the Commission in respect of the next financial year.
+(a) the nature and level of ML/TF/PF risks that the regulated business
+may reasonably expect to face in the course of its business;
+
+(b) the legislative requirements; and
+
+(c) the nature, size and complexity of the business and regulated
+business.
+(Substituted by S.R.O. 41/2020)

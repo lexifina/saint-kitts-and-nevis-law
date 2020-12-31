@@ -1,11 +1,10 @@
+Other Institutions
 47.
-Appeal.
-(1) There is hereby established an Appeals Tribunal for the purpose of hearing
-appeals pursuant to this section.
-(2) The Appeals Tribunal appointed pursuant to subsection (1) shall comprise three
-persons appointed by the Minister.
-(3) An appeal against the decision of the Commission pursuant to this Act or an
-enactment specified in Schedule 1 shall lie to the Appeals Tribunal appointed pursuant to
-subsection (1) except where an enactment specified in Schedule 1 provides otherwise.
-(4) The Appeals Tribunal appointed pursuant to subsection (1) shall regulate its
-own procedure.
+Where an applicant for business is a regulated business but not a firm or
+company (such as an association, institute, foundation, charity, etc), all
+signatories who customarily operate the account shall be treated as verification
+subjects. In the case of clubs, societies and charities any signatories on
+accounts both existing and new, should be treated as verification subjects.
+However, where the purpose is, for example, an investment club or similar to
+purchase investments, all members should be identified in line with the
+requirements for individuals.

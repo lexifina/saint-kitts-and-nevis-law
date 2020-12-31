@@ -1,55 +1,35 @@
 40.
-Sanction of the Commission.
-(1) Subject to sections 38 and 39, if the Commission is of the opinion that a
-financial service business or a regulated business is operating in a manner that
-(a)
-is, or is likely to be financially unsound and prejudicial to the
-provisions set out in the Proceeds of Crime Act, the Anti-terrorism
-Act or any other enactment or guidelines regulating the conduct of
-financial services or regulated businesses for the purposes of
-combating money laundering or the financing of terrorism; or
-(b)
-may jeopardise the reputation and integrity of Saint Christopher and
-Nevis in commercial and financial matters,
-the Commission may take one or more of the following actions:
+(a) A regulated business shall primarily carry out verification in respect of
+the parties operating the account or carrying out one-off transactions.
+Where there are underlying principals, however, the true nature of the
+relationship between the principals and the account signatories must also
+be established and appropriate enquiries performed on the former,
+especially if the signatories are accustomed to acting on their instruction.
+In this context “principals” should be understood in its widest sense to
+include, for example, beneficial owners, settlors, controlling shareholders,
+directors, major beneficiaries etc. but the standard of due diligence will
+depend on the exact nature of the relationship. The source of funds must
+be established even in cases where a politically exposed person is found
+to be the beneficial owner in a transaction and not the actual customer
+with whom the financial institution is transacting.
+(b) Source of funds and wealth - The ability to follow the audit trail for
+criminal funds and transactions flowing through the financial sector is a
 
-(i) issue a written warning to the financial services or regulated
-business;
-
-(ii) conclude a written agreement with the financial service business
-or regulated business, providing for a program of remedial
-action; or
-
-(iii) issue a cease and desist order that requires the financial services
-business or a regulated business or the person responsible for its
-management to cease and desist from the practice or violations
-specified in the order.
-(2) Where the Commission has imposed the relevant measures pursuant to
-subsection (1) and there has been no material change in the conduct in question, then the
-Commission may, after exhausting the measures in subsection (1), recommend that the
-Licensing Committee take appropriate action as follows:
-(a)
-restricting or varying the operation of a licence;
-(b)
-revoking the relevant licence of the financial services business or
-regulated business to do finance business;
-(3) A regulated entity served with a cease and desist order issued under subsection
-(1) may apply to the High Court for an order setting aside, varying or suspending the
-operation of the cease and desist order.
-(4) A regulated entity, its affiliate, or any director, officer, employee or significant
-shareholder of a licensed regulated entity who fails to comply with any requirement or
-contravenes any prohibition imposed on that business under this section commits an
-offence and is liable, on summary conviction,
-
-Act
-(a)
-in the case of a body corporate that is a regulated entity or its affiliate,
-to a fine of one hundred thousand dollars and in the case of a
-continuing offence, to a further penalty of five thousand dollars for
-each day on which the offence continues after conviction thereof;
-(b)
-in the case of an individual specified in this section, to a fine of
-twenty-five thousand dollars, and in the case of a continuing offence,
-to a further penalty of one thousand dollars for each day on which the
-offence is continued after conviction thereof.”.
-PART 4 — MISCELLANEOUS
+vital law enforcement tool in money laundering and financing of
+terrorism investigations. Understanding the source of funds and, in higher
+risk relationships, the customer’s source of wealth is also an important
+aspect of customer due diligence.
+Guidance Notes
+A relevant person must be able to demonstrate that it has collected relevant
+relationship information by—
+Lower and standard risk • Taking reasonable measures to establish source of
+funds for each applicant and, when third party funding is involved, making
+further enquires as to the relationship between the person providing the funds
+and the applicant.
+Higher risk:
+additional measures •
+Taking reasonable measures to establish a customer’s
+source of wealth.
+•
+Considering whether it is appropriate to take measures to
+verify source of funds and wealth.

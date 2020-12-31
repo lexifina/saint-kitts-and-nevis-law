@@ -1,15 +1,10 @@
+Outsourcing
 11.
-Powers of the Commission.
-The Commission shall have the power to do all things necessary or incidental to the
-objects of the Commission including, without limitation, the power to
-(a)
-acquire, hold and dispose of real and personal property;
-(b)
-enter into contracts;
-(c)
-conduct investigations and apply sanctions where persons are found
-to be in violation of the provisions of this Act or any other legislation
-falling under the jurisdiction of this Act; and
-(d)
-to do all such other things as may be necessary or incidental to the
-performance of its powers, duties and functions.
+Where regulated businesses outsource activities to another jurisdiction, and a
+suspicion is raised by staff in that jurisdiction over those activities, it is
+expected that the matter will be discussed with the regulated business’ key
+staff in Saint Christopher and Nevis. If a suspicion remains after such
+discussion the Saint Christopher and Nevis key staff are expected to report that
+suspicion to the FIU (and any key staff in the other jurisdiction are also likely
+to be expected to report the suspicion to the appropriate authorities in their
+jurisdiction).
