@@ -1,6 +1,4 @@
 46.
-Powers under other enactments.
-The powers conferred on the Commission pursuant to this Act are in addition to any
-other powers conferred on the Commission pursuant to any other enactment.
-
-Act
+The expression “underlying beneficial owner(s)” includes any person(s) on
+whose instructions the signatories of an account, or any intermediaries
+instructing such signatories, are for the time being accustomed to act.

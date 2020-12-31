@@ -1,66 +1,47 @@
 4.
-Functions of the Commission.
-(1) The Commission shall be responsible for the administration of this Act and the
-enactments specified in Schedule 1 and shall have the powers, duties and functions
-assigned to it by this Act and the enactments specified in Schedule 1.
-(2) The Commission, without limiting the generality of subsection (1), shall
-(a)
-be the ultimate regulatory body for financial services and for anti-
-money laundering for Saint Christopher and Nevis;
-(b)
-maintain a general review of the operations of all regulated entities;
-(c)
-monitor financial services business carried on in or from within Saint
-Kitts and Nevis and to take action against persons carrying on
-unauthorised business;
-(d)
-monitor compliance by regulated persons with the Proceeds of Crime
-Act, the Anti-Terrorism Act and such other Acts, regulations, codes
-or guidelines relating to money laundering or the financing of
-terrorism;
+These Guidance Notes are a statement of the standard expected by the
+Commission of all regulated businesses under the Proceeds of Crime Act, Cap.
+4.28, the Anti-Terrorism Act, Cap. 4.02 and the Financial Services Regulatory
+Commission Act, Cap. 21.10 in the Federation of Saint Christopher and Nevis.
+The Commission actively encourages all regulated businesses to develop and
+maintain links with the Departments established under it in both Saint
+Christopher and Nevis to ensure that its policies, and systems of procedures and
+controls (vigilance systems) to guard against money laundering and terrorist
+financing, are effective and up to date.
+REGULATORY DEPARTMENTS
+Saint Christopher
 
-(Replaced by Act 10/2010)
-(e)
-monitor the effectiveness of the relevant enactments in providing for
-the supervision and regulation of financial services business carried
-on in or from Saint Kitts and Nevis in accordance with internationally
-accepted standards;
-(f)
-receive any reports that may be required from the Regulator in St.
-Kitts and the Regulator in Nevis;
-(g)
-authorise and examine the affairs or business of a regulated entity for
-the purpose of satisfying itself that the provisions of this Act and the
-enactments specified in Schedule 1 are being complied with and that
-a regulated entity is in a sound financial position and is managing its
-business in a prudent manner;
-(h)
-assist any authorised authority in the investigation of any offence
-against the Laws of Saint Christopher and Nevis which it has
-reasonable grounds to believe has or may have been committed by a
-regulated entity; and cooperate with the Financial Intelligence Unit in
-the supervision of a regulated entity;
-(i)
-give general advice and guidance to the Regulators;
-(j)
-to maintain contact and develop relations with persons engaged in
-financial services business in or from within St. Kitts and Nevis with
-a view to
+Nevis
+The Director,
 
-(i) encouraging the development of high professional standards
-within the financial services industry; and
+The Director,
+Financial Services Department,
+Financial Services Regulatory and
+Ministry of Finance,
 
-(ii) promoting industry codes of conduct;
+Supervisory Department
+Liverpool Row,
 
-Act
+Ministry of Finance,
+Bay Road,
 
-(iii) to maintain contact and develop relations with foreign
-regulatory authorities, international associations of regulatory
-authorities and other international associations or groups
-relevant to its functions and to provide regulatory assistance to
-foreign regulatory authorities in accordance with this or any
-other Act;
-(k)
-take such steps as the Commission considers necessary or expedient
-for the development and effective regulation and supervision of
-finance business in Saint Christopher and Nevis.
+P. O. Box 689,
+Basseterre.
+
+Main Street,
+
+Charlestown.
+Telephone: (1 869) 466 5048
+
+Telephone: (1 869) 469 1469
+(1 869) 465 2521 Ext. 1019
+
+   (1 869) 469 5521 Ext. 2150
+Facsimile: (1 869) 466 5317
+
+Facsimile:  (1 869) 469 7739
+E mail: skanfsd@sisterisles.kn
+
+E mail: nevfin@sisterisles.kn
+
+Website:www.skbfinancialservices.com

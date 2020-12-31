@@ -1,14 +1,9 @@
+International and Regional Initiatives
 13.
-Staff.
-(1) The Commission may employ, at such remuneration and on such terms and
-conditions as may be approved by the Commission, such persons as the Commission
-
-Act
-considers necessary for the performance of the powers, duties and functions of the
-Commission.
-(2) Notwithstanding the Insurance Act, Cap. 21.11 the Commission may, with the
-approval of and subject to any general direction given by the Minister, provide for the
-establishment and maintenance of a pension plan and medical insurance for the benefit of
-its officers and employees.
-(3) A person appointed pursuant to subsection (1) shall perform the duties assigned
-to him or her by a Director.
+The Financial Action Task Force (FATF) set up by the seven major industrial
+nations and other developed countries to combat money laundering and
+terrorist financing, supports various regional organisations in implementing its
+recommendations. Saint Kitts and Nevis is a member of the Caribbean
+Financial Action Task Force (CFATF), which is the FATF-styled regional
+body of the Caribbean, and the Inter-American Drug Control Commission
+(CICAD).
