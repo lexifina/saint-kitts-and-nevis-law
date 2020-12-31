@@ -1,24 +1,43 @@
+The Anti-Terrorism Act, Cap. 4.02
 8.
-Appointment of Directors.
-(1) For each operational department, the Commission shall appoint a person with
-the prescribed qualifications as a Director to manage the affairs of the operational
-department on such terms and conditions as the Commission determines.
-(2) Except in the case of an appointment under subsection (3), a Director shall
-render his or her services exclusively to the Commission and shall be answerable to the
-Commission for his or her acts and decisions.
-(3) Where the office of a Director is vacant or a Director is absent or incapacitated,
-the Commission may appoint, for a period not exceeding ninety days or for the duration of
-the absence or incapacitation, whichever is less, a person, who may be a Commissioner, as
-a temporary Director.
-(4) A Director shall perform all the functions entrusted to him or her under this Act.
-(5) Subject to subsection (6), a Director shall attend all meetings of the Commission
-unless the Director
-(a)
-is instructed by the Chairperson of a meeting to withdraw;
+The Anti-Terrorism Act, Cap. 4.02 applies to all persons and covers, inter alia,
+the following—
+•
+The designation of terrorist groups and offences of belonging to, supporting
+or wearing the uniform of a terrorist group.
+•
+The offences of terrorist financing, the using of property for terrorist
+activity, and engaging in money laundering for terrorist purposes.
+•
+The offences of participating in terrorist activities, training of terrorists,
+possession of articles for terrorist purposes and inciting terrorism abroad.
+•
+The power of the authorities to freeze property related to terrorist activity or
+the property of a person convicted of a terrorist offence;
+•
+Investigative powers that should be used by the police in the investigation
+of terrorist offences or activities.
 
-Act
-(b)
-has obtained leave of absence or is prevented from attending for good
-cause.
-(6) A Director attending a meeting of the Commission in accordance with
-subsection (5) has no voting rights.
+Part III of the Act specifically covers terrorist financing and creates certain
+specific offences as follows—
+•
+Fund Raising - Section 12 makes it an offence to raise funds for the purpose
+of terrorist activities.
+•
+Property - Section 13 makes it an offence to use and possess property for
+terrorist purposes.
+•
+Funding Arrangements - Section 14 makes it an offence to enter into
+funding arrangements for terrorist purposes.
+•
+Money Laundering- Section 15 makes it an offence to engage in money
+laundering for terrorist purposes.
+•
+Disclosure of Information - Section 17 makes it a duty to disclose
+information relating to a person who is suspected of committing a terrorist
+financing offence. Section 19 makes it a duty to disclose information
+relating to the possession or control of terrorist property.
+Persons who commit any of the offences in Part II of the Act are liable on
+conviction on indictment, to imprisonment for a term not exceeding fourteen
+years or to a fine or both; or on summary conviction, to imprisonment for a term
+ranging from six months to ten years or to a fine or both.
