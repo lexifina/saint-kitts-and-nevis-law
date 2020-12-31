@@ -41,3 +41,5 @@ Official text from the Law Commission of Saint Christopher and Nevis, retrieved 
 
 `tools/constitution/append.py` recreates the files and the commit from these PDFs (`--fetch DIR`, then
 `--src DIR --check`).
+
+- `schedule-7.md` to `schedule-10.md`: the four instruments the Revised Edition prints as Schedules 7 to 10 to the Constitution (Constituency Boundaries Order; Public Service Commission Regulations; Public Service Board of Appeal Regulations; Revenue Allocation Rules), from the same source. `notes.json`: the Revised Edition's three footnotes giving UK chapter numbers (sections 95 and 119(12)).
