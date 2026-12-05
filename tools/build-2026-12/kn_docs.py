@@ -24,17 +24,17 @@ def git(*a):
 
 
 def main():
-    files = git('ls-tree', '-r', '--name-only', 'main').split('\n')
+    files = git('ls-tree', '-r', '--name-only', 'HEAD').split('\n')
     laws = sorted({m.group(0) for f in files if (m := re.match(r'laws/cap-[^/]+', f))})
     nlaws = sorted({m.group(0) for f in files if (m := re.match(r'nevis/laws/cap-[^/]+', f))})
     acts = sorted({m.group(0) for f in files if (m := re.match(r'acts/\d{4}/[^/]+', f))})
     nords = sorted({m.group(0) for f in files if (m := re.match(r'nevis/ordinances/\d{4}/[^/]+', f))})
     sros = sorted({m.group(0) for f in files if (m := re.match(r'statutory-rules-and-orders/\d{4}/[^/]+', f))})
-    on_main = {x.strip() for x in git('log', '--format=%(trailers:key=Source,valueonly,separator=%x0A)', 'main').split('\n') if x.strip()}
-    status = [x for x in git('log', '--format=%(trailers:key=Source-status,valueonly)', 'main').split('\n') if x.strip()]
+    on_main = {x.strip() for x in git('log', '--format=%(trailers:key=Source,valueonly,separator=%x0A)', 'HEAD').split('\n') if x.strip()}
+    status = [x for x in git('log', '--format=%(trailers:key=Source-status,valueonly)', 'HEAD').split('\n') if x.strip()]
     official = sum(1 for s in status if s.startswith('official copy'))
     secondary = sum(1 for s in status if s.startswith('secondary copy'))
-    ocr_n = sum(1 for x in git('log', '--format=%(trailers:key=Text-source,valueonly)', 'main').split('\n') if x.startswith('OCR of the scanned'))
+    ocr_n = sum(1 for x in git('log', '--format=%(trailers:key=Text-source,valueonly)', 'HEAD').split('\n') if x.startswith('OCR of the scanned'))
     total = len(laws) + len(nlaws) + len(acts) + len(nords) + len(sros)
     years = sorted({int(a.split('/')[1]) for a in acts})
 
