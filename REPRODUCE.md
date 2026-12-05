@@ -99,3 +99,11 @@ Correction (approved 2026-11-26): `tools/build-2026-11/const_correct.py` replace
 version, in one appended `Kind: correction` commit dated, like the commit it corrects (`Corrects: 9d58598`), 19 September
 1983. Same files and layout; marginal notes, chapter headings and the preamble are still left out. The Order's own
 sections and schedule 2 (`constitution-order/`) keep the OCR text.
+
+## Build of December 2026 (official copies, Internet Archive captures, OCR)
+
+Scripts in `tools/build-2026-12/` (knfleet). `kn_wpmedia.py` lists the PDF media of the Government's WordPress sites; `kn_acquire.py` reads the FSRC Law Library's category feeds and the Nevis FSRC pages and fetches the PDFs (one request in flight per host, a stop on any 403 or challenge page); `ia_worker.py` fetches Internet Archive captures (one request every 15 s) of official files no longer online and of FAOLEX copies, which `kn_ia_merge.py` turns into records (`Source-capture` names the capture). `kn_ocr.py` reads page scans, and text layers too noisy to use, with Tesseract (eng, 300 dpi); such commits carry `Text-source: OCR of the scanned pages by Lexifina ... not proofread`. `kn_build.py` plans one commit per instrument (dating as in STRUCTURE.md); `kn_rebuild.py` merges them with the existing history in order of the day each took effect and checks that every earlier file is unchanged; `kn_push.py` publishes the result in chunks after saving the previous main under `refs/backup/`.
+
+Correction: the commit of 27 November 2026 that added the LICENSE paragraph on the official copies also deleted, by mistake, the 92 instruments added that day (87 from the FSRC Law Library, 4 from the Nevis Island Administration, 1 from gov.kn). The December rebuild replays that commit with its LICENSE change only, so those instruments are back on main with their original commits.
+
+Nothing is taken from lawcommission.gov.kn: its terms of use forbid reproducing or reusing any part of the site. The Internet Archive's list of its files (names only) is used to measure how much of the law the repository holds (`remeasure_kn.py`).
