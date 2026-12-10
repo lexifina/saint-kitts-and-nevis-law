@@ -202,7 +202,7 @@ def corpus():
         'Spot checks against the scan found and corrected: Chapter II misread as Chapter I (schedule 1); a marginal note merged into schedule 3 paragraph 1 (corrected by hand from the scan); and a short list of misread words (for example electud, disssolution, incidenial) corrected by hand. Every word was checked against a dictionary; a full proofread against the scan has not been done.',
         'Schedules 1 to 5 to the Constitution are one unit each. Schedule 6 to the Constitution (provisions applied with modifications), the Preamble and the explanatory note are not included.',
         'The Constitution takes effect on 19 September 1983 (Order, section 3); the Order itself came into operation on 23 June 1983 (section 1(2)). Both versions are credited to SI 1983/881.'],
-      'ai_use':['Claude Code (Claude Sonnet 5.5) wrote the extraction code and made the hand corrections listed in decisions. The text itself was recovered by Tesseract OCR; no model wrote or summarised legal text.']}
+      'ai_use':['An AI model (an AI model) wrote the extraction code and made the hand corrections listed in decisions. The text itself was recovered by Tesseract OCR; no model wrote or summarised legal text.']}
     json.dump(corpus,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'corpus.json'),'w',encoding='utf8',newline=chr(10)),ensure_ascii=False,indent=1)
 if __name__=='__main__':
     main(); corpus()
